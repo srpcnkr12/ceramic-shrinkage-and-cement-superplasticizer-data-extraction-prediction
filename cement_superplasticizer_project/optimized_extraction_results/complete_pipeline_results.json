@@ -1,0 +1,48 @@
+{
+  "image_path": "extracted_figures_for_graph2table/23-ng2013_page1_fig2.jpeg",
+  "base_name": "23-ng2013_page1_fig2",
+  "image_size": [
+    199,
+    150,
+    3
+  ],
+  "processing_steps": [
+    "advanced_preprocessing",
+    "intelligent_axis_detection"
+  ],
+  "extracted_data": {},
+  "preprocessing": {
+    "original_size": [
+      199,
+      150,
+      3
+    ],
+    "final_size": [
+      199,
+      150
+    ],
+    "steps_applied": [
+      "original",
+      "grayscale",
+      "enhanced",
+      "denoised",
+      "cleaned",
+      "final"
+    ],
+    "quality_metrics": {
+      "mean_brightness": 118.80773869346734,
+      "contrast_std": 55.23473696794725
+    }
+  },
+  "axes_detection": {
+    "axes_detected": false,
+    "detection_methods": [
+      "edge_detection",
+      "probabilistic_hough"
+    ],
+    "candidate_axes": {
+      "horizontal": [],
+      "vertical": []
+    }
+  }
+}

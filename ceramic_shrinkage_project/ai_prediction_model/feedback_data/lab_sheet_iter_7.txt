@@ -1,0 +1,18 @@
+LAB EXPERIMENT SHEET - Iteration 7
+Date: 2025-09-17 22:44
+==================================================
+
+PARAMETERS TO TEST:
+  Temperature: 1463°C
+  Soaking Time: 8.0 hours
+  Heating Rate: 6.8°C/min
+  Cooling Rate: 8.5°C/min
+  Particle Size: 0.10 μm
+  Green Density: 62.1%
+
+Expected Shrinkage: 2.08%
+
+ACTUAL RESULT:
+  Measured Shrinkage: _______% 
+  Date of Test: _____________ 
+  Notes: ____________________

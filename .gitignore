@@ -1,0 +1,101 @@
+# ---------------------------------------------------------------------------
+# Secrets / credentials  (NEVER commit)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env
+credentials.json
+token.pickle
+*.pickle
+service_account*.json
+
+# ---------------------------------------------------------------------------
+# Large downloaded source papers (copyrighted, regenerable via download scripts)
+# ---------------------------------------------------------------------------
+cement_superplasticizer_project/downloaded_superplasticizer_papers/
+cement_superplasticizer_project/quick_downloads/
+downloaded_enhanced_papers/
+**/downloaded_*_papers/
+*.pdf
+!data/*.pdf
+
+# ---------------------------------------------------------------------------
+# Pipeline debug output and extracted figures (regenerable, large)
+# ---------------------------------------------------------------------------
+cement_superplasticizer_project/robust_pipeline_debug/
+cement_superplasticizer_project/comprehensive_figures/
+cement_superplasticizer_project/simple_cv_test/
+cement_superplasticizer_project/cv_ocr_debug/
+cement_superplasticizer_project/optimized_pipeline_debug/
+cement_superplasticizer_project/extracted_figures_for_graph2table/
+!cement_superplasticizer_project/extracted_figures_for_graph2table/*.md
+**/*_debug/
+**/*_pipeline_debug/
+
+# Raw per-figure pixel-extraction dumps (~90 MB, regenerable from the CV pipeline)
+cement_superplasticizer_project/robust_extraction_results/
+**/*_simple_extracted.csv
+
+# Loose image artifacts
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+
+# ---------------------------------------------------------------------------
+# Generated data outputs
+# ---------------------------------------------------------------------------
+output_*/
+*/output_*/
+intermediate_*.json
+FINAL_*.csv
+COMPREHENSIVE_*.csv
+comprehensive_*.csv
+vision_*.csv
+*correlation*.csv
+*analysis*.xlsx
+*/final_extracted_data/
+*/final_hybrid_dataset/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# ---------------------------------------------------------------------------
+# IDE / OS / logs
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+
+# Temp
+/tmp/
+temp/
+*.tmp

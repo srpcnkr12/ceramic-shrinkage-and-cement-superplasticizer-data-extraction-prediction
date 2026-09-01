@@ -1,0 +1,734 @@
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113Effective sintering aids for low-temperature sintering of AlN ceramics
+Koji Watari,a)Hae J. Hwang, Motohiro Toriyama, and Shuzo Kanzaki
+National Industrial Research Institute of Nagoya, Hirate-cho, Kita-ku, Nagoya 462 Japan
+(Received 5 January 1998; accepted 5 September 1998)
+A disappearing sintering aid was used to promote densiﬁcation during the initial and
+middle stages of sintering and to be removed in gaseous form from the specimens during
+the ﬁnal stage of sintering. From thermodynamic consideration such as assessment ofGibbs free energy change of formation of Al
+2O3compounds including metal-oxide
+and evaluation of the vapor pressure of metal-oxide, Li 2O is expected to become a
+disappearing sintering aid for AlN sintering. Doping with Li 2O resulted in densiﬁcation
+of AlN ceramics with Y 2O3and CaO additives by sintering at a ﬁring temperature
+of 1600–C. The amount of Li 2O in the specimens decreased by volatilization at
+temperatures higher than 1300–C, and its amount was at a level of several ppm after
+ﬁring at 1600–C for 6 h. Low-temperature densiﬁcation of AlN specimens by addition
+of Li2O also caused the improvement of thermal conductivity and mechanical strength
+of sintered specimens. Present results indicate that a Li 2O addition is effective for AlN
+sintering. Furthermore, LiYO 2was also used as a new sintering aid instead of Li 2O and
+Y2O3, and the results of thermal conductivity and mechanical strength are shown.
+I. INTRODUCTION
+Since the type and amount of sintering aids strongly
+relates to densiﬁcation rate, microstructural develop-
+ment, and thermal, mechanical, and electrical properties
+of ceramic materials, there is considerable effort toﬁnd and optimize sintering aids for high performance
+ceramic materials. After sintering, the distribution of
+sintering additives in ceramic materials is divided into
+three categories, as seen in Fig. 1: sintering aids (a) exist
+at grainboundaries,(b)areincorporatedintotheceramicgrains, or (c) vaporize. Most sintering aids remain as an
+intergranular crystalline or glassy phase in the sintered
+materials, as shown in Fig. 1(a). The chemical compo-sition and amount of grain boundary phase frequently
+control mechanical,
+1,2electrical,3thermal, and chemical
+properties4of ceramic materials. On the other hand,
+certain sintering aids promote densiﬁcation at the initial
+and middle stages of sintering, and subsequently areincorporated into ceramic grains [see Fig. 1(b)]. In this
+case, it is possible to decrease the amount of the grain
+boundary phase. Signiﬁcant decrease in the quantityof the grain boundary phase in sintered materials has
+been found in sintering of silicon nitride solid solutions
+(sialon), whichexhibitedexcellentmechanicalproperties
+at elevated temperatures.
+5,6
+In this work, we concentrate on using a disappearing
+sintering aid to enhance densiﬁcation during the initial
+and middle stages of sintering. This sintering aid differs
+fromtheprevioustwoexamplesinthatitcanberemoved
+a)Address all correspondence to this author.in gaseous form from the specimens during the ﬁnal
+stage of sintering, as shown in Fig. 1(c). By use of this
+sintering aid, the amount of grain boundary phase insintered materials can be reduced without incorporation
+of aid elements into the ceramic grains. In the present
+work, a disappearing sintering aid was employed for
+improving sinterability, thermal, and mechanical prop-
+erties of sintered AlN. We have successfully fabricateddense AlN ceramic materials with high thermal conduc-
+tivity and high mechanical strength at a low processing
+temperature of 1600
+–C.
+II. BACKGROUND ON AlN SINTERING
+AlN has attracted much attention as a substrate and
+package material for high power integrated circuits due
+to a unique combination of properties. The properties
+includehightheoreticalthermalconductivity(320Wm21
+K21at room temperature7), thermal expansion coefﬁ-
+cient close to that of silicon, high electrical resistivity,
+and low dielectric constant and loss.8However, due to
+the high covalent bonding of AlN, full densiﬁcation
+is difﬁcult. Also, signiﬁcant reduction in thermal con-ductivities of AlN ceramics occurs through the oxygen
+impurities always found in the raw powders. During
+ﬁring, these impurities are incorporated into the AlNlattice by substitutional solution in the nitrogen site,
+creating aluminum vacancies. The mass difference and
+vacanciescauseaphonon-defectscattering,whichresults
+in a decrease of thermal conductivity.
+7,9,10
+Enhancement of thermal conductivity of AlN ce-
+ramics is achieved by elimination of pores in sintered
+specimens andbyincreasedperfectionoftheAlNlattice.
+J. Mater. Res., Vol. 14, No. 4, Apr 1999 1999 Materials Research Society 1409Help Comments WelcomeJournal of
+MATERIALS RESEARCH
+
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+FIG. 1. Distribution of sintering aids in sintered materials.
+In the latter case, removal of the oxygen-related defects,
+as mentioned above, are the most important. In order tosolveproblemsconcerningremovalofporesandoxygen-
+related defects, sintering aids are always used. Y
+2O3and
+CaO arereportedto beuseful sintering aidsfor obtainingAlN specimens with thermal conductivities higher than
+150 Wm
+21K21.11–14When these sintering aids react
+with Al 2O3on the surface of AlN particles, a liquid
+phase forms, promoting densiﬁcation.15,16Furthermore,
+these additives lower the amount of oxygen in the AlNlattice through the precipitation of Y- and Ca-Al
+2O3
+compounds in the grain boundaries, thus improving thethermal conductivity.
+12,13
+Arinagaet al.17reported that the lowest liquidus
+temperatures in the AlN–Al 2O3–Y2O3and AlN–
+Al2O3–CaO systems are 1686 and 1265–C, respec-
+tively. In the case of sintering of AlN ceramics with a
+Y2O3addition, puriﬁcation of the AlN lattice initiates
+at temperatures higher than 1800–C.18Therefore, ﬁring
+temperatures higher than 1800–C are always required to
+fabricate AlN ceramics with high thermal conductivity,thus increasing its production cost. Furthermore, such
+a high ﬁring temperature promotes signiﬁcant grain
+growth, causing a reduction of mechanical strength.
+Consequently, research in AlN ceramics is oriented
+toward reduction of ﬁring temperature for densiﬁcation.
+Two possible approaches to enhance AlN densi-
+ﬁcation at a low processing temperature have been
+considered. One is to use ﬁne AlN powder with highpurity. But it has been found that ﬁne AlN powders
+with speciﬁc surface area larger than 5 m
+2g21resulted
+in agglomeration during processing before ﬁring, caus-ing intra-agglomerate sintering. In this case, its thermalconductivities were less than 100 Wm
+21K21, even
+though a high ﬁring temperature of 1800–C was used.18
+On the other hand, Li et al.19investigated the effect of
+an addition of ultraﬁne AlN yAl powder with an average
+size of 300 nm on sinterability and thermal diffusivity
+of AlN with Y 2O3additive, and they reported that the
+addition of ultraﬁne AlN yAl powders reduced the sin-
+tering temperature and enhanced the thermal diffusivity.
+However, in order to obtain dense AlN materials, Li
+et al.used sintering temperatures higher than 1800–C.
+A second approach to decrease the processing
+temperature is to seek new sintering aids. Troczynskiand Nicholson
+20have successfully produced dense
+AlN with a room-temperature thermal conductivity
+of 92 Wm21K21by concurrent addition of Y 2O3,
+CaO, SiO 2,L a2O3, and CeO 2, and by sintering at a
+ﬁring temperature of 1600–C. Uchiyama and Terao21
+reported that an AlN sample with concurrent additionof Y
+2O3and CaO indicated a room-temperature thermal
+conductivity of about 100 Wm21K21, when sintered
+at 1600–C. Previous work19–21on low temperature
+(,1600–C) sintering of AlN ceramics produced much
+lower thermal conductivity.
+Jarrigeet al.22have examined the sinterability of
+AlNwith12CaO ?7Al2O3andCaYO 4assinteringaidsat
+a ﬁring temperature of 1600–C, and they obtained AlN
+specimens with 97% of theoretical density. Chiao and
+Copus23concentrated on the effect of adding sintering
+aidsin theAl–Ca–Y system tohelp thesinteringof AlN
+ceramics. They noted that the composition with a higher
+fraction of Ca resulted in lowering of onset temperatureof liquid-phase sintering and in higher sinterability of
+AlN specimens. On the other hand, Yasumoto et al.
+24
+1410 J. Mater. Res., Vol. 14, No. 4, Apr 1999
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+examined the effect of various sintering aids on the mor-
+phological change of the surface of AlN substrates after
+metallization processes. They pointed out that adding alarge amount of CaO resulted in removal of AlN grains
+through dissolution of Ca–Al–O compounds as grain
+boundary phases during metallization processes, thuscausing signiﬁcant morphological change on the surface
+of substrates. Therefore, addition of a large amount of
+CaO should be noted. At present, no effective sintering
+aids for low-temperature sintering of AlN ceramics have
+been found yet.
+III. SEARCH FOR SINTERING AIDS
+To ﬁnd effective sintering aids, we have investi-
+gated the effect of adding sintering aids on densiﬁcation
+and thermal conductivity of AlN ceramics. However,there are few kinetic data relating to densiﬁcation of
+AlN ceramics containing sintering aids such as liquidus
+temperature, wettability of liquid to the AlN grains,
+liquid viscosity, and solubility/diffusivity of AlN in the
+liquid, and oxygen removal from the AlN lattice. Onthe other hand, necessary and sufﬁcient conditions for
+fabrication of high thermal conductivity of AlN may be
+deduced through the following thermodynamic consid-eration. One of the necessary conditions is that effective
+sinteringaidsdonotinducedecompositionandoxidation
+of AlN during ﬁring. When the formation of Al
+2O3or
+AlON occurs because of a reaction between AlN and
+an oxide additive during ﬁring, thermal conductivity ofthe sintered materials will decrease signiﬁcantly. Watari
+et al.
+25,26have investigated the possibility of the reaction
+between AlN and various metal-oxides by assessing thechange in standard Gibbs free energy of an oxidation
+reaction of AlN with formation of metal or metal-nitride.
+They reported that Y
+2O3, CaO, Li 2O, BaO, SrO, MgO,
+La2O3,HfO2,andCe 2O3becomeeffectivesinteringaids,
+which do not cause decomposition and oxidation of AlN
+ceramics during ﬁring.
+In order to increase thermal conductivity of AlN ce-
+ramics, the oxygen content in the AlN lattice shouldbe decreased by precipitation of Al
+2O3compounds in
+grain boundaries.12,13In this case, a sintering aid to form
+Al2O3compounds in grain boundaries is preferable, as
+suggested in Fig. 1(a). The thermodynamic process for
+removingoxygeninanAlNlatticehasbeenexaminedby
+assessing changes in the standard Gibbs free energy of
+formation, DG0
+f, of the respective Al 2O3compounds.13
+If oxygen impurities in raw powders react with sintering
+aidstoformstableAl 2O3compoundsingrainboundaries
+of sintered AlN, oxygen impurities do not diffuse into
+AlN lattices and crystal defects in AlN lattice are not
+produced. This is a sufﬁcient condition to enhance ther-mal conductivity of AlN ceramics. Table I presents the
+change in the standard Gibbs free energy of formation,DG
+0
+f, of the respective Al 2O3compounds with various
+metal-oxides at a temperature of 1530–C. The values
+ofDG0
+fwere obtained from Refs. 27–30. The DG0
+fof
+an Al2O3–Y2O3compound is smaller than that of ones
+with other metal-oxides, indicating thatthe Al 2O3–Y2O3
+compound is thermodynamically stable compared toones with other metal-oxides. Therefore, Y
+2O3could be
+used as an effective sintering aid; however, the addition
+of Y2O3alone requires ﬁring temperatures higher than
+1800–C, as mentioned previously.
+Aside from the Y 2O3additive, we have identiﬁed
+CaO and BaO as potential sintering additives to formstable Al
+2O3compounds at grain boundaries, as shown
+in Table I. The reactions of these compounds with Al 2O3
+have equivalent values of DG0
+f. According to previ-
+ous papers,31,32minimum eutectic temperatures for the
+Al2O3–CaO and the Al 2O3–BaO systems are 1360 and
+1425–C, respectively. To produce dense AlN ceramics
+at lower temperatures, a sintering aid that forms a liquidphase at lower temperatures should be selected. One
+example that we have selected is CaO. Though we focus
+on concurrent addition of Y
+2O3and CaO additives, it
+was desired to have sintering temperatures higher than
+1650–C for AlN densiﬁcation.21Also the materials with
+concurrent addition of these additives ﬁred at 1650–C
+showed poor thermal conductivity ( ,120 Wm21K21).21
+ToobtaindenseAlNceramicswithhighthermalconduc-
+tivityatlowﬁringtemperatures,aneffectivesinteringaid
+besides Y 2O3and CaO should be found.
+It has been reported that the electrical resistivity
+of AlN substrates can be controlled by a difference
+in the size and partial solid solubility of cations invarious oxide sintering aids.
+3Furthermore, depending
+on the type and quantity of sintering aid, AlN grains
+are frequently removed through dissolution of its grainboundary during metallization processes, such as chemi-
+cal etching and plating. This dissolution causes sig-
+niﬁcant morphological changes on the surface of AlNsubstrates.
+24Consequently, it is important to decrease
+the type and amount of sintering aids for developing
+AlN substrate with high reliability.
+TABLE I. The change in standard Gibbs free energies of formation,
+DG0
+f,o fA l 2O3compounds with various metal oxides at 1530–C.
+Al2O3compounds DG0
+fykJ mol21
+Y4Al2O9 21980
+CaAl2O4 21620
+BaAl2O4 21617
+BeAl2O4 21550
+MgAl2O4 21492
+MnAl2O4 21417
+FeAl2O4 21290
+LiAlO2 2779
+NaAlO 2 2686
+J. Mater. Res., Vol. 14, No. 4, Apr 1999 1411
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+In order to avoid the problems associated with resid-
+ual sintering aids in the grain boundaries, we have been
+examining the use of sintering aids as seen in Figs. 1(b)
+and 1(c). As for the sintering aid of Fig. 1(b), elements
+incorporatedintotheAlN latticeproducephononscatter-
+ing sites, which greatly reduce the thermal conductivity
+of sintered AlN. For examples, it is reported that when
+SiO2is introduced into the AlN lattice, Al vacancies are
+formed.33,34Consequently, it is preferable to select the
+disappearing additive that promotes AlN densiﬁcationduring the initial and middle stages of sintering, but is
+removed in gaseous form from the specimens during the
+ﬁnal stage of sintering, as seen in Fig. 1(c).
+In the present work, the desired target temperature
+to obtain dense AlN ceramics is 1600
+–C. (If dense
+AlN specimens are obtained at ﬁring temperatures below
+1600–C, MoSi 2can be used as a heater element for the
+sintering furnace. In this case, size and structure of the
+sintering furnace become smaller and simpler, respec-
+tively, and continuous ﬁring is then possible for mass
+production.)Inthiscase,wemustﬁndasinteringaidthatevaporates from the specimen at around 1600
+–C. Ac-
+cordingtovaporpressureofvariousoxides,35MgO,SrO,
+and CaO have similar vapor pressure at temperatures
+between 1000 and 2400–C, and have vapor pressure
+of about 1022at 1600–C and about 1 Pa at 1800–C.
+Kuramoto et al.16indicated that CaO evaporates from
+specimens above 1800–C, and its content decreases
+with increasing the sintering time at 1800–C. Since the
+vapor pressure of MgO and SrO is almost equivalent
+to that of CaO, it is unlikely that MgO and SrO will
+become disappearing sintering aids for AlN sintering ata ﬁring temperature of only 1600
+–C. Fortunately, the
+oxides such as Li 2O and BaO have high vapor pressure
+(.10 Pa) at 1600–C. However, when BaO is employed
+as a sintering aid, stable BaAl 2O4may form due to
+reaction between Al 2O3(on the surface of raw AlN
+particles) and BaO, as shown in Table I. In this case,
+BaO will not become a disappearing sintering aid, and
+will remain at grain boundaries of sintered AlN.
+From the published data concerning vapor pressure
+of oxide, we focus on Li 2O as a disappearing sintering
+aid. The vapor pressure of Li 2Oi s1 021Pa at 1300–C,
+1 Pa at 1500–C, and 10 Pa at 1600–C.35It is assumed
+that added Li 2O is volatilized at temperatures from 1300
+to 1600–C, and is removed from specimens after ﬁr-
+ing at 1600–C, if Li 2O does not produce stable Li
+compounds at these temperatures. The decomposition of
+Li2O–Al2O3compounds to produce Li 2O and Al 2O3is
+postulated from a value of DG0
+fof LiAlO 2at 1530–C,
+as shown in Table I. Therefore, Li 2O is expected to be
+a disappearing sintering aid. When the added Li 2Oi s
+removed from AlN samples, it is anticipated that the
+addition of Li 2O does not inﬂuence electrical resistivityof AlN specimens, and does not derive morphological
+changes on the surface of AlN substrates during met-
+allization processes. An improvement of sinterabilityat low ﬁring temperatures will also be possible by its
+addition. From thermodynamic considerations, sintering
+aids in the Y
+2O3–CaO–Li 2O system are employed in
+this work.
+It is observed that raw Y 2O3used as a sintering aid
+remains up to 1400–C, while all of the raw CaO reacts
+withAl 2O3onthesurfaceoftheAlNparticlesat1100–C
+during sintering of AlN.18If all of the Y 2O3reacts with
+Al2O3on the surface of AlN particles to form a liquid
+phase in the Y–Al–O system at lower temperatures,
+improvement ofsinterability andoxygen removalin AlNlattices due to precipitationof Y–Al–O compounds may
+be possible at low ﬁring temperatures. It is, on the
+other hand, reported that addition of a small of Li
+2O
+reduces signiﬁcantly the eutectic temperature of Al 2O3-
+metal oxide compounds.25The authors concentrate the
+sintering aids of Y 2O3and Li 2O, and consider the
+addition of LiYO 2(Li2O?Y2O3) as a useful sintering
+aid.Inthiscase,thediffusiondistancebetweenY 2O3and
+Li2O is shortened. It is anticipated that the precipitation
+of Y–Li–Al–O compounds occurs at a lower sintering
+temperature. Furthermore, control of the vapor pressureof Li
+2O may be possible due to the addition of LiYO 2.
+Consequently, LiYO 2is also used as a sintering aid
+instead of Li 2O and Y 2O3.
+IV. EXPERIMENTAL PROCEDURE
+From the above discussion, combinations of sinter-
+ingaidsintheLi 2O–Y2O3–CaOandintheLiYO 2–CaO
+systems were selected. For comparison, sintering ex-
+periments with single addition of Y 2O3and CaO and
+concurrent addition of Y 2O3–CaO were performed. The
+commercially available AlN powder (F type, Tokuyama,Tokyo, Japan)with aspeciﬁc surface area of 3.3 m
+2g21,
+particle size (D 50) of 0.89 mm and an oxygen impu-
+rity content of 0.8 wt%, and Y 2O3powder (ShinEtsu
+Chemical, Tokyo, Japan) with purity of 99.99% and
+with particle size (D 50) of 1.06 mm were used as
+starting powders. The Li 2O and CaO sintering additives
+were added in Li 2CO3(purity 99.99%, Kanto Chemical,
+Tokyo, Japan) and CaCO 3(purity 99.999%, Nippon Set-
+sukai Industries, Yamaguchi, Japan) form, respectively.
+The LiYO 2powder was synthesized by mixing as-
+received Y 2O3and Li 2CO3powders, and by calcining at
+1400–C for 4 h. The synthesized powder was planetary
+milled for 6 h using methanol as a medium, then dried
+and passed through a 100-mesh sieve. Identiﬁcation of
+the crystalline phase of the synthesized powders was
+conducted using x-ray diffraction (XRD) with CuK ara-
+diation (RAD-B, Rigaku Denki, Tokyo, Japan) at 40 kV
+1412 J. Mater. Res., Vol. 14, No. 4, Apr 1999
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+and 100 mA, and its powders consisted of a single
+LiYO2phase. The particle size (D 50) of the obtained
+LiYO2powders was measured by a Microtac particle-
+size analyzer (Leeds & Northrup, St. Petersburg, FL),
+and was 1.09 mm.
+The powder composition is indicated in Table II.
+Here, the elementary composition in the AlN–Li 2O–
+Y2O3–CaO system is equal to that in the AlN–LiYO 2–
+CaO system. Powders of AlN with additives were mixed
+by planetary milling fo r 6 h using ethanol as a mixing
+medium. Ethanol was evaporated at 70–C in a vacuum,
+and the mixed powder was passed through a 100-mesh
+sieve. After drying at 800–C for 1 h in N 2gas with
+5% H2, granules were uniaxially pressed at 20 MPa in a
+steel die to make pellets of 14 mm diameter and 8 mm
+height and blocks of 45 34038 mm size. Both pellets
+and blocks were cold isostatically pressed (CIPed) under
+400 MPa for 60 s. The CIPed samples were placed in
+AlN crucibles, and were ﬁred at temperatures from 800to1600
+–Cwithaheatingrateof2–Cmin21inaﬂowing
+N2gas, then quenching. The CIPed specimens were also
+sintered at a temperature of 1600–C for 1, 2, 4, 6, 8,
+and 10 h.
+In order to understand the effect of Li 2O addition
+on densiﬁcation, the melting behavior of materials inthe AlN–Al
+2O3–Y2O3–CaO system with and without
+Li2O was studied by differential thermal analysis (DTA)
+and a sessile drop technique. The investigation will be
+described in more detail in appropriate places in the next
+section.
+Bulk density was measured by the liquid displace-
+ment technique. The crystalline phases present in the
+samples were identiﬁed using XRD. The amount of Liin the samples was analyzed using inductively coupled
+plasma-atomic emission spectrometry (ICP-AES, Model
+ICAP-1000s, Nippon Jarrell.Ash, Tokyo, Japan).
+36The
+oxygen content in the sintered materials was measured
+by an oxygen analyzer (Model TC-136, LECO Co.,St. Joseph, MO). The microstructure of fracture surfaces
+was observed by scanning electron microscopy (SEM,
+T-330AS, JEOL, Tokyo, Japan). The thermal conductiv-ity at room temperature was determined from thermal
+diffusivity and heat capacity measured by a laser ﬂash
+technique and bulk density.
+37The three-point bending
+strength was tested with 3 34340 mm rectangularbars, using a 30 mm support span and a crosshead speed
+of 0.5 mms21.
+V. RESULTS AND DISCUSSION
+A. Densiﬁcation and Li behavior
+The bulk density of AlN specimens ﬁred is shown
+in Fig. 2. For sintering aids in the Li 2O–Y2O3–CaO
+and in the LiYO 2–CaO systems, their density increases
+when the sintering temperature is increased from 1300
+to 1600–C and the sintering time is increased from
+0 to 1 h at 1600–C. When sintered at 1600–C for
+2 h, the measured density of specimens with sintering
+aids in the Li 2O–Y2O3–CaO and in the LiYO 2–CaO
+systemsreachesthetheoreticaldensityofAlNwithY 2O3
+and CaO (3310 kgm23). The densities of specimens
+with sintering aids in the Li 2O–Y2O3–CaO and in
+the LiYO 2–CaO systems are almost equal, and the
+difference in bulk densities due to the manner of Li 2O
+addition is not found in the present sintering study.
+On the other hand, densities of materials with sintering
+aids in the Y 2O3–CaO system are less than those of
+ones with sintering aids in the Li 2O–Y2O3–CaO and
+in the LiYO 2–CaO systems, and do not reach the the-
+oretical density of AlN with Y 2O3and CaO under the
+chosen sintering conditions. The results of bulk density
+measurements reveal that the addition of Li 2O greatly
+improvesthesinterabilityofAlN ceramics.Thedensities
+of AlN specimens with Y 2O3alone and with CaO alone
+ﬁred at 1600–C for 6 h were 2280 and 2410 kgm23,
+respectively; they are not almost densiﬁed.
+In order to understand the beneﬁcial effect of Li 2O
+addition on AlN densiﬁcation, we investigated the melt-
+ing behavior in the Y 2O3–CaO–Al 2O3–AlN systems
+with and without Li 2O. The chemical composition of
+quasi-melt materialsis estimated from amountsofmetal-
+oxides as sintering aids and Al 2O3impurities contained
+in raw AlN powders. It is found that AlN powderdissolves into liquid during ﬁring.
+17Therefore the raw
+AlN is added to composition of quasi-melt materials.
+The chemical composition of quasi-melt materials is
+indicated in Table III. Differential thermal analysis was
+used to investigate the formation of a liquid phaseduring ﬁring. The analysis was carried out under an
+N
+2atmosphere at a heating rate of 5–C min21from
+TABLE II. Chemical composition of the starting materials.
+AlN (mass%) Li 2O (mass%) Y 2O3(mass%) LiYO 2(mass%) CaO (mass%)
+AlN–Li 2O–Y2O3–CaO 95.5 0.47 3.53 ´´´ 0.5
+AlN–LiYO 2–CaO 95.5 ´´´ ´´´ 4.0 0.5
+AlN–Y 2O3–CaO 95.97 ´´´ 3.53 ´´´ 0.5
+AlN–Y 2O3 96.47 ´´´ 3.53 ´´´ ´´´
+AlN–CaO 99.0 ´´´ ´´´ ´´´ 1.0
+J. Mater. Res., Vol. 14, No. 4, Apr 1999 1413
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+FIG. 2. Bulk density of AlN specimens as a function of sintering
+temperature and sintering time.
+room temperature to 1500–C. The DTA results of Li 2O-
+doped and undoped materials are indicated in Fig. 3. Inthe case of Li
+2O addition, endotherms occur at 1270,
+1330, 1410, 1430, and 1470–C, and in the case of no
+Li2O, endotherms occur at 1360, 1420, and 1470–C.
+Such endotherm associates with partial reactions be-
+tween metal oxide and metal oxide and between metaloxide and metal nitride to form a liquid phase, because
+we found a partial melting of quasi-melt material with
+Li
+2O after ﬁring at 1350–C and subsequent quenching.
+The DTA results indicate that addition of Li 2O lowers
+the temperature for formation of the liquid phase.
+The wettability of liquid with and without Li 2Ot o
+AlN materials wasexamined by asessile droptechnique.
+A mixture of powdered quasi-melt materials was placedatop a substrate of fully densiﬁed AlN with oxygen
+content of 0.08 mass % and without sintering aids. They
+were heated together in an N
+2atmosphere at 1500–C
+for 10 min with a heating rate of 2–C min21followed
+by quenching. In the case of Li 2O addition, its powder
+mixture melted completely, and spread on the substrate,
+as shown in Fig. 4. On the other hand, for materials with
+no dopant, thepowder mixture compact shrank, and onlya partial melting is observed. This result reveals that an
+addition of Li
+2O greatly improves wettability of the melt
+to AlN materials.
+Figure 5 shows the variation in Li content of AlN
+specimens as a function of sintering temperature and
+sintering time at 1600–C. There is no signiﬁcant change
+in residual Li content with either of the two sinteringaids(LiYO 2–CaO orLi 2O–Y2O3–CaO).TheLicontent
+begins to decrease at 1300–C, and drops to a level of
+only several ppm after ﬁring at 1600–C for 1 h. This
+lowLicontentisconsideredtohavenoharmful effecton
+the properties of AlN substrates. After ﬁring of the AlN
+specimen containing LiYO 2–CaO addition at 1600–C
+for 6 h, the total oxygen content was 1.50 mass%.
+B. Thermal conductivity and strength
+The thermal conductivity and mechanical strength
+of AlN ceramics with various sintering aids ﬁred at
+1600–C for 6 h are summarized in Fig. 6. Li-doped AlN
+materials show higher thermal conductivity compared
+to materials with single additions of Y 2O3and CaO,
+or concurrent additions of Y 2O3and CaO. The low
+thermal conductivities of AlN specimens with addition,
+concurrent or single, Y 2O3and CaO are ascribed to the
+low densities.
+The AlN specimen containing LiYO 2and CaO addi-
+tion indicates a thermal conductivity of 172 Wm21K21,
+whichishigherthanthatoftheAlNspecimenwithLi 2O,
+Y2O3, and CaO additions. It is reported that the amount
+of oxygen atoms in AlN lattices is a signiﬁcant control-
+ling factor of thermal conductivity of AlN ceramics.7,9,10
+The oxygen content in AlN lattices is closely related to
+the type and amount of intergranular phase in sintered
+AlN specimens.9,12–14For concurrent addition of Li 2O,
+Y2O3, and CaO, the Ca 3Al2O6and Y 4Al2O9phases ap-
+pear in specimens ﬁred at 1600–C for 6 h, while YAlO 3,
+in addition to these crystalline phases, is observed for
+LiYO2and CaO addition. Since the oxygen content in
+raw AlN powders is equal in the case of AlN sintering
+with sintering aids in the Li 2O–Y2O3–CaO and in the
+LiYO2–CaO systems, precipitation of a large amount of
+grain boundary phases due to LiYO 2addition may lower
+oxygen content in AlN grains.
+The AlN specimens with sintering aids in the
+Y2O3–CaO–Li 2O and in the LiYO 2–CaO systems ﬁred
+at 1600–C for 6 h indicate high mechanical strengths
+of 320 and 450 MPa, respectively, but the specimens
+with other sintering aids have low mechanical strength,as seen in Fig. 6. Figure 7 shows a SEM micrograph
+of a fractured surface of the AlN specimen with LiYO
+2
+and CaO additives. The microstructure consists of ﬁne
+and homogeneous grains with particle size less than
+2mm. The grain size is much smaller than AlN grain
+size seen in conventionally processed materials.13,16,18It
+is well known that smaller grain size results in higher
+TABLE III. Chemical composition of quasi-melt materials.
+Y2O3(mass%) CaO (mass%) Al 2O3(mass%) AlN (mass%) Li 2O (mass%)
+Y2O3–CaO–Al 2O3–AlN 58.56 8.27 28.23 4.94 ´´´
+Li2O–Y2O3–CaO–Al 2O3–AlN 52.70 7.44 25.41 4.45 10.00
+1414 J. Mater. Res., Vol. 14, No. 4, Apr 1999
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+FIG. 3. DTA curve of Y 2O3–CaO–Al 2O3–AlN materials (a) doped
+with Li 2O and (b) undoped.
+FIG. 4. Photograph showing the Y 2O3–CaO–Al 2O3–AlN materials
+with (a) dopant and (b) undopant of Li 2O placed on AlN substrate
+after ﬁring at 1500–C and subsequent quenching.
+strength of sintered materials, because ﬂow size relating
+to fracture becomes smaller. The presence of such ﬁne
+and homogeneous grains is considered to result in higher
+strength.
+Numerous researchers investigated the effect of
+grain size on the thermal conductivity of sintered AlN,
+and mentioned that thermal conductivity is inﬂuenced
+by grain size and number of grain boundary.38If that
+hypothesis is correct, a higher sintering temperatureand a longer holding period, which would cause grain
+growth and reduce the number of grain boundaries
+FIG. 5. The change of Li content in specimens as a function of
+sintering temperature and sintering time.
+FIG. 6. The thermal conductivity and mechanical strength of AlNsamples with various sintering aids ﬁred at 1600
+–Cf o r6h .
+in the sintered AlN, are desirable in order to obtain
+high thermal conductivity materials. If the grain size
+is increased, however, the mechanical strength of the
+sintered materials will decrease, as mentioned above.High thermal conductivity AlN thus cannot be strong
+mechanically. But, in this work, small grain size AlN
+ceramics could be obtained, and it was possible to be
+compatible in the high thermal conductivity and high
+mechanical strength. Therefore, it is postulated throughsynthesis of our materials that the thermal conductivities
+below 172 Wm
+21K21are independent of AlN grain size
+and number of grain boundaries. The relation supportsprevious work on thermal conduction mechanism of
+sintered AlN.
+9However, it is not clariﬁed whether
+small grain size AlN with thermal conductivities of
+.200 Wm21K21can be obtained, since the number of
+grain boundary and its volume, in addition to crystaldefects in the AlN lattice, may signiﬁcantly inﬂuence
+the thermal conductivities above 200 Wm
+21K21.
+J. Mater. Res., Vol. 14, No. 4, Apr 1999 1415
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+FIG. 7. SEM micrograph of fractured surface of AlN specimen with
+concurrent additions of LiYO 2and CaO ﬁred at 1600–C for 6 h.
+Puriﬁcation of the AlN lattice and grain growth
+occur concurrently in the solution-precipitation stage
+of liquid phase sintering. In this work, we observedpuriﬁcation of the AlN lattice in the sintered materials
+without formation of large grains. The progress of such
+process will depend on temperature to remove crystaldefects, relating to the type of sintering additive. In
+the previous work, Watari et al.
+18reported from the
+measurement of the lattice parameters of AlN with
+aY2O3additive that the oxygen-related defects form
+at temperatures between 1400 and 1800–C, and at
+temperatures higher than 1800–C oxygen impurity in
+the AlN lattice is trapped at the grain boundary by
+formation of a large amount of Y–Al–O compounds.In the case of AlN specimens with sintering aids in the
+Li
+2O–Y2O3–CaOandintheLiYO 2–CaOsystems,there
+exists quite enough of liquid phase at a temperature of
+1500–C, as shown in Fig. 4. The solution-precipitation
+to purify the AlN lattice will be active at a temperatureof 1500
+–C, judging from the fact that small grain
+size AlN ceramics with high thermal conductivity and
+high strength were successfully obtained by the low-temperature sintering.
+Different manners of Li
+2O addition resulted in di-
+verse thermal conductivities of sintered materials, as
+shown in Fig. 6. Since the thermal conductivity of
+sintered AlN is changed by removal of oxygen-relateddefects in the solution-precipitation process of liquid
+phase sintering, different manners of LiO
+2addition will
+strongly inﬂuence the removal process of oxygen-relateddefects in the AlN lattice. This clariﬁcation remains for
+a future work.
+From these experimental results, it was shown that
+Li
+2O addition resulted in densiﬁcation of AlN ceramics
+with Y 2O3and CaO additives by sintering at a ﬁring
+temperature of 1600–C. Moreover, the Li 2O addition
+signiﬁcantly improved the thermal conductivity and me-chanical strength. The added Li 2O was volatilized at
+temperatures above 1300–C, and the Li concentration
+was reduced to a level of only several ppm after ﬁringat 1600
+–C for 6 h. Consequently, Li 2O has been shown
+to be a disappearing sintering aid for improving sinter-
+ability, thermal, and mechanical properties of sinteredAlN materials.
+VI. CONCLUSION
+Thermodynamic consideration such as assessment
+of Gibbs free energy change of formation of Al 2O3
+compounds including various metal-oxides indicates thataddition of Y
+2O3and CaO to AlN ceramics forms
+effective grain boundary phases such as Y–Al–O andCa–Al–O compounds to decrease the amount of oxy-
+gen impurity in the AlN lattice, which is a signiﬁcant
+factor on thermal conductivity of sintered AlN. On theother hand, the Li
+2O is expected to be a disappearing
+sintering aid that is removed in gaseous form from the
+specimens at a ﬁring temperature of 1600–C, because
+of its high vapor pressure around 1600–C. From these
+considerations, sintering aids in the Li 2O–Y2O3–CaO
+andLiYO 2–CaOsystemswereemployedtoobtaindense
+AlN ceramics at a low ﬁring temperature. Doping with
+Li2O caused densiﬁcation of AlN ceramics at a ﬁring
+temperature of 1600–C. This is due to reduction of
+liquidus temperature in the Y 2O3–CaO–Al 2O3–AlN
+system and toimprovement ofwettability betweenliquid
+and AlN. The added Li 2O was removed by volatilization
+at ﬁring temperatures between 1300 and 1600–C, and
+its content decreased several ppm after ﬁring at 1600–C.
+Among the specimens tested, AlN specimen with LiYO 2
+and CaO addition obtained at 1600–C for 6 h indicated
+a high thermal conductivity of 172 Wm21K21and a
+high strength of 450 MPa. Its high thermal conductivity
+wasrelatedtoprecipitationofalargeamountofeffectivegrain boundary phases, and its high mechanical strength
+wasdue toﬁneand homogenousAlNgrains. Theexperi-
+mental result reveals that LiYO
+2and CaO additives are
+beneﬁcial for low-temperature sintering of AlN ceramics
+having high thermal conductivity and high mechani-cal strength.
+ACKNOWLEDGMENT
+The authors would like to thank Dr. Uwamino,
+NIRIN, for ICP analysis.
+REFERENCES
+1. F.F. Lange, J. Am. Ceram. Soc. 57, 84 (1974).
+2. R.L. Tsai and R. Raj, J. Am. Ceram. Soc. 63, 513 (1980).
+3. S-A. Jang and G.M. Choi, J. Am. Ceram. Soc. 76, 957 (1993).
+4. U. Umebayashi, Ceramics (Bull. Ceram. Soc. Jpn.) 25, 117
+(1990).
+5. K. Watari, M. Yasuoka, M.C. Valecillos, and S. Kanzaki, J. Euro.
+Ceram. Soc. 15, 173 (1995).
+1416 J. Mater. Res., Vol. 14, No. 4, Apr 1999
+http://journals.cambridge.org Downloaded: 02 Jun 2014 IP address: 138.37.211.113K. Watari et al.:Effective sintering aids for low-temperature sintering of AlN ceramics
+6. K. Watari, S. Sakaguchi, S. Kanzaki, T. Hamasaki, and
+K. Ishizaki, J. Mater. Res. 9, 2741 (1994).
+7. G.A. Slack, R.A. Tanzilli, R.O. Pohl, and J.W. Vandersande,
+J. Phys. Chem. Solids 48, 641 (1987).
+8. W. Werdecker and F. Aldinger, IEE, Trans. Compound., Hybrids,
+Manuf. Technol. CHMT-7 , 399 (1984).
+9. K. Watari, K. Ishizaki, and T. Fujikawa, J. Mater. Sci. 27, 2627
+(1992).
+10. K Watari, K. Ishizaki, and F. Tsuchiya, J. Mater. Sci. 28, 3709
+(1993).
+11. K. Komeya, H. Inoue, and A. Tsuge, Yogyo-Kyokai-Shi 89,5 8
+(1981).
+12. K. Shinozaki and A. Tsuge, Ceramics (Bull. Ceram. Soc. Jpn.)
+21, 1130 (1986).
+13. A.F. Virkar, T.B. Jackson, and R.A. Cutler, J. Am. Ceram. Soc.
+72, 2031 (1989).
+14. K. Watari, M. Kawamoto, and K. Ishizaki, J. Mater. Sci. 26, 4724
+(1991).
+15. K. Komeya, A. Tsuge, H. Inoue, and H. Ohta, J. Mater. Sci. Lett.
+1, 325 (1982).
+16. N. Kuramoto, H. Taniguchi, Y. Numata, and I. Aso, Yogyo-
+Kyokai-Shi 93, 41 (1985).
+17. S. Arinaga, K. Shinozaki, and N. Mizutani, in Proc. of Annual
+Meeting of the Ceramics Society of Japan (Ceramics Society of
+Japan, Nagoya, Japan, 1994), p. 349.
+18. K. Watari, M.E. Brito, M. Yasuoka, M.C. Valecillos, and
+S. Kanzaki, J. Ceram. Soc. Jpn. 103, 891 (1995).
+19. F.G. Li, K. Ohasaki, M. Uda, and A. Chiba, J. Jpn. Inst. Met.
+60, 128 (1996).
+20. T.B. Troczynski and P.S. Nicholson, J. Am. Ceram. Soc. 72,
+1488 (1989).
+21. I. Uchiyama and K. Terao, in Proc. of Annual Meeting of the
+Ceramics Society of Japan (Ceramics Society of Japan, Tokyo,
+Japan, 1993), p. 5.
+22. J. Jarrige, K. Bouzouita, C. Doradox,and M. Billy, J. Eur. Ceram.
+Soc.12, 279 (1993).23. Y-H. Chiao and K.A. Copus, in Proc. of the 1993 Int. Symp. on
+Microelectronics (Yokohama, Japan), p. 407.
+24. T.Yasumoto,J.Monma,H.Asai,andN.Iwase,in Proc.ofAnnual
+Meeting of the Ceramics Society of Japan (Ceramics Society of
+Japan, Tokyo, Japan, 1995), p. 521.
+25. K. Watari, M.C. Valecillos, M.E. Brito, M. Toriyama, and
+S. Kanzaki, J. Am. Ceram. Soc. 76, 3103 (1996).
+26. K. Watari, H.J. Hwang, M. Toriyama, and S. Kanzaki, J. Am.
+Ceram. Soc. 79, 1979 (1996).
+27. D.R. Stull and H. Prophet, JANAF Thermochemical Tables, 2nd
+ed., Nat. Stand. Ref. Data Ser. Nat. Bur. Stand. (1971).
+28. M.W. Chase, C.A. Davis, J.R. Downney, D.J. Frurip, R.A.
+McDonald, and A.N. Syverud, J. Phys. Chem. Reference Data,14, Supplement No. 1 (1985).
+29. Malt 2, Materials-oriented little Thermodynamic Database for
+Personal Computer, Nihon Netu Sokutei Galtukai, Tokyo, Japan.
+30. K. Watari and K. Nakamura, unpublished.31. R.W. Nurse,J.H.Welch,and A.J.Majumdar,Trans.Brit.Ceram.
+Soc.64, 416 (1965).
+32. N.A. Toropov and F.Y. Galakhov, Doklady Akad. Nauk S.S.S.R.
+82, 70 (1952).
+33. T. Yagi, K. Shinozaki, N. Ishizawa, N. Mizutani, and K. Kato,
+J. Am. Ceram. Soc. 71, C334 (1988).
+34. P.S. Baranda, A.K. Knudsen, and E. Ruh, J. Am. Ceram. Soc.
+76, 1761 (1993).
+35. G.V. Samsonov, Fiziko-Kimicheskie Svojstva Okislov (Metal-
+lurgiya, Moskva, 1969).
+36. K. Nakane, Y. Uwamino, H. Morikawa, A. Tsuge, Y. Iida, and
+T. Ishizuka, Bunseki Kagaku 44, 319 (1995).
+37. K. Watari, Y. Seki, and K. Ishizaki, J. Ceram. Soc. Jpn. 97, 174
+(1989).
+38. M. Okamoto, H. Arakawa, M. Oohashi, and S. Ogihara, J. Ceram.
+Soc. Jpn. 97, 1478 (1989).
+J. Mater. Res., Vol. 14, No. 4, Apr 1999 1417

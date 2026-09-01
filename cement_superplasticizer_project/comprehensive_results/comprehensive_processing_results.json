@@ -1,0 +1,2376 @@
+{
+  "total_figures": 263,
+  "successfully_processed": 263,
+  "axes_detected": 240,
+  "data_extracted": 240,
+  "csv_files_created": 240,
+  "processing_details": [
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1680,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1680 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 9808,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 9808 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 4724,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 4724 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1581,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1581 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 954,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 954 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page4_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3647,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3647 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page5_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 9927,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 9927 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2055,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2055 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31145,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31145 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1610,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1610 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25264,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25264 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 15571,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 15571 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page3_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 64,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 64 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 24832,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 24832 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page2_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 8583,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 8583 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page1_fig3.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1722,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1722 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "18-materials-18-03416_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 30828,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 30828 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1568,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1568 points \u2192 CSV"
+    },
+    {
+      "figure": "18-materials-18-03416_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 11523,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 11523 points \u2192 CSV"
+    },
+    {
+      "figure": "8-lange2015_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 15644,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 15644 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page5_fig2.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 7041,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 7041 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page4_fig2.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 7824,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 7824 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 24955,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 24955 points \u2192 CSV"
+    },
+    {
+      "figure": "8-lange2015_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 19233,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 19233 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 704,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 704 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1107,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1107 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 708,
+      "confidence": 0.6,
+      "summary": "\u2705 SUCCESS: 708 points \u2192 CSV"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 935,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 935 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 515,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 515 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 715,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 715 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 4166,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 4166 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page2_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2424,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2424 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26324,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26324 points \u2192 CSV"
+    },
+    {
+      "figure": "18-materials-18-03416_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 21596,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 21596 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 22707,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 22707 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 16184,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 16184 points \u2192 CSV"
+    },
+    {
+      "figure": "18-materials-18-03416_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 29875,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 29875 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1881,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1881 points \u2192 CSV"
+    },
+    {
+      "figure": "8-lange2015_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 14968,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 14968 points \u2192 CSV"
+    },
+    {
+      "figure": "8-lange2015_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 17607,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 17607 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 24370,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 24370 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 35018,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 35018 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25593,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25593 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 20280,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 20280 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_fig2.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 440,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 440 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_fig2.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 385,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 385 points \u2192 CSV"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1603,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1603 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 10614,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 10614 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31906,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31906 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26626,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26626 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 4546,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 4546 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 939,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 939 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 8048,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 8048 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 11143,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 11143 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 33341,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 33341 points \u2192 CSV"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25702,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25702 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3265,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3265 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27742,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27742 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 29137,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 29137 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26109,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26109 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23438,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23438 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5619,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5619 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27120,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27120 points \u2192 CSV"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 22553,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 22553 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25754,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25754 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3245,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3245 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31583,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31583 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 24359,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 24359 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3557,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3557 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page3_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 181,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 181 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page2_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 832,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 832 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2843,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2843 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 7128,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 7128 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 33053,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 33053 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page4_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3136,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3136 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 33527,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 33527 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25421,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25421 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2020,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2020 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 586,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 586 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 36449,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 36449 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 32538,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 32538 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 555,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 555 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 708,
+      "confidence": 0.6,
+      "summary": "\u2705 SUCCESS: 708 points \u2192 CSV"
+    },
+    {
+      "figure": "8-lange2015_page5_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 685,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 685 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 38846,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 38846 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page2_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2936,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2936 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page1_fig1.jpeg",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 15291,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 15291 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page1_fig1.jpeg",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "7-c3sm51030a_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 4963,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 4963 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26036,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26036 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3871,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3871 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2398,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2398 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25434,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25434 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25432,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25432 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page1_fig3.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1722,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1722 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 18154,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 18154 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 35001,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 35001 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page2_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2136,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2136 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 20869,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 20869 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 150,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 150 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 30852,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 30852 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 6815,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 6815 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23913,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23913 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 22425,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 22425 points \u2192 CSV"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page5_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1104,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1104 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page1_fig1.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26338,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26338 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23158,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23158 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25498,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25498 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page1_fig3.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 422,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 422 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page3_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5633,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5633 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27068,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27068 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25972,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25972 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 35943,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 35943 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 10410,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 10410 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27658,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27658 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2716,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2716 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page4_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2921,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2921 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 34458,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 34458 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 33669,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 33669 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2044,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2044 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3691,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3691 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 9337,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 9337 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 28593,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 28593 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 14794,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 14794 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3657,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3657 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 33252,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 33252 points \u2192 CSV"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 10714,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 10714 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 21493,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 21493 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 34355,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 34355 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5037,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5037 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 55371,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 55371 points \u2192 CSV"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 21508,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 21508 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 40869,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 40869 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 11323,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 11323 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 32144,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 32144 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 29281,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 29281 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page1_fig3.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 704,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 704 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27907,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27907 points \u2192 CSV"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23497,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23497 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 32409,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 32409 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1140,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1140 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23833,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23833 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3700,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3700 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 4588,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 4588 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1228,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1228 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page1_fig3.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 704,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 704 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 7836,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 7836 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 33436,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 33436 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 14697,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 14697 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 30153,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 30153 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23156,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23156 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page4_fig3.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3939,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3939 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31121,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31121 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23142,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23142 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page2_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 126,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 126 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5022,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5022 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 32896,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 32896 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page5_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5072,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5072 points \u2192 CSV"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 42305,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 42305 points \u2192 CSV"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 28005,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 28005 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "7-c3sm51030a_page5_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26340,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26340 points \u2192 CSV"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 22492,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 22492 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 7021,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 7021 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 22278,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 22278 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page1_fig3.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 122,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 122 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 15069,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 15069 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2378,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2378 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27769,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27769 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3871,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3871 points \u2192 CSV"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page1_fig2.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31157,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31157 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 19910,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 19910 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page1_fig1.jpeg",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page4_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3164,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3164 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31983,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31983 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page2_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3170,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3170 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 32101,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 32101 points \u2192 CSV"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 31252,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 31252 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page1_fig2.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 174,
+      "confidence": 0.6,
+      "summary": "\u2705 SUCCESS: 174 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 30699,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 30699 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3700,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3700 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page2_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 604,
+      "confidence": 0.6,
+      "summary": "\u2705 SUCCESS: 604 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 36724,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 36724 points \u2192 CSV"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 9418,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 9418 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page4_fig2.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25359,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25359 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page1_fig3.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 704,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 704 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5099,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5099 points \u2192 CSV"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 18702,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 18702 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3700,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3700 points \u2192 CSV"
+    },
+    {
+      "figure": "13-1-s2.0-S2352710220302795-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 35694,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 35694 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25430,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25430 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 35109,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 35109 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 14922,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 14922 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 15096,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 15096 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 4360,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 4360 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page1_fig1.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "12-alonso2013_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26667,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26667 points \u2192 CSV"
+    },
+    {
+      "figure": "3-1-s2.0-S1359836821004613-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1202,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1202 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27757,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27757 points \u2192 CSV"
+    },
+    {
+      "figure": "22-tian2019_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 19026,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 19026 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 28274,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 28274 points \u2192 CSV"
+    },
+    {
+      "figure": "12-alonso2013_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 22404,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 22404 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page4_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 707,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 707 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27821,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27821 points \u2192 CSV"
+    },
+    {
+      "figure": "25-1-s2.0-S0008884620316239-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "22-tian2019_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3236,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3236 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page2_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 35263,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 35263 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 21789,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 21789 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25827,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25827 points \u2192 CSV"
+    },
+    {
+      "figure": "4-schmid2021_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1378,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1378 points \u2192 CSV"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "6-1-s2.0-S0008884618307907-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 27515,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 27515 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 5776,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 5776 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page3_fig2.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "7-c3sm51030a_page2_fig2.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page2_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2171,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2171 points \u2192 CSV"
+    },
+    {
+      "figure": "8-lange2015_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 18057,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 18057 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 17807,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 17807 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page4_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 21392,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 21392 points \u2192 CSV"
+    },
+    {
+      "figure": "10-1-s2.0-S0008884614000593-main_page1_fig1.jpeg",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23582,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23582 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page2_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2124,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2124 points \u2192 CSV"
+    },
+    {
+      "figure": "7-c3sm51030a_page3_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2351,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2351 points \u2192 CSV"
+    },
+    {
+      "figure": "16-1-s2.0-S0008884620316148-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1140,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1140 points \u2192 CSV"
+    },
+    {
+      "figure": "14-1-s2.0-S0958946524003585-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1021,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1021 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 30450,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 30450 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 28599,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 28599 points \u2192 CSV"
+    },
+    {
+      "figure": "1-1-s2.0-S0950061820315816-main_page5_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 1935,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 1935 points \u2192 CSV"
+    },
+    {
+      "figure": "17-1-s2.0-S095006181631769X-main_page3_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 26421,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 26421 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 705,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 705 points \u2192 CSV"
+    },
+    {
+      "figure": "9-1-s2.0-S0008884617301795-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3608,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3608 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page4_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2983,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2983 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page1_fig2.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 174,
+      "confidence": 0.6,
+      "summary": "\u2705 SUCCESS: 174 points \u2192 CSV"
+    },
+    {
+      "figure": "20-1-s2.0-S0950061818332161-main_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3700,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3700 points \u2192 CSV"
+    },
+    {
+      "figure": "11-1-s2.0-S002197971200433X-main_page1_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 536,
+      "confidence": 0.6,
+      "summary": "\u2705 SUCCESS: 536 points \u2192 CSV"
+    },
+    {
+      "figure": "21-1-s2.0-S0950061817314885-main_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 18663,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 18663 points \u2192 CSV"
+    },
+    {
+      "figure": "2-1-s2.0-S095894651930558X-main_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 3077,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 3077 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page1_fig1.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 904,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 904 points \u2192 CSV"
+    },
+    {
+      "figure": "23-ng2013_page5_fig2.jpeg",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 2056,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 2056 points \u2192 CSV"
+    },
+    {
+      "figure": "19-1-s2.0-S0950061823008905-main_page3_fig1.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 9017,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 9017 points \u2192 CSV"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page5_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 23831,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 23831 points \u2192 CSV"
+    },
+    {
+      "figure": "15-1-s2.0-S2352710221016442-main-2_page1_fig3.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    },
+    {
+      "figure": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page2_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 32681,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 32681 points \u2192 CSV"
+    },
+    {
+      "figure": "18-materials-18-03416_page1_rendered.png",
+      "axes_detected": true,
+      "data_extracted": true,
+      "csv_created": true,
+      "data_points_count": 25933,
+      "confidence": 1.0,
+      "summary": "\u2705 SUCCESS: 25933 points \u2192 CSV"
+    },
+    {
+      "figure": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page1_fig1.png",
+      "axes_detected": false,
+      "data_extracted": false,
+      "csv_created": false,
+      "data_points_count": 0,
+      "confidence": 0.2,
+      "summary": "\u274c FAILED: no axes detected"
+    }
+  ]
+}

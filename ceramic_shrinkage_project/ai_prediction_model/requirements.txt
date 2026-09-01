@@ -1,0 +1,23 @@
+# AI Shrinkage Prediction Model Requirements
+
+# Core ML Libraries
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+joblib>=1.3.0
+
+# Optional (install if needed)
+# lightgbm>=3.3.0  # Remove due to CMake issues
+# optuna>=3.0.0    # For hyperparameter tuning
+# plotly>=5.0.0    # For interactive plots
+# shap>=0.41.0     # For model interpretability

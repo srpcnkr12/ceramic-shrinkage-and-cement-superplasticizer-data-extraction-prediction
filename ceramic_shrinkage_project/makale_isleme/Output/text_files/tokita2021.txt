@@ -1,0 +1,2439 @@
+ceramics 
+Article
+Progress of Spark Plasma Sintering (SPS) Method, Systems,
+Ceramics Applications and Industrialization
+Masao Tokita
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045 /gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Citation: Tokita, M. Progress of
+Spark Plasma Sintering (SPS) Method,
+Systems, Ceramics Applications and
+Industrialization. Ceramics 2021 ,4,
+160–198. https://doi.org/10.3390/
+ceramics4020014
+Academic Editors: Manuel Belmonte,
+Gilbert Fantozzi, Claude Estournes,
+Angel L. Ortiz and Koji Morita
+Received: 7 December 2020
+Accepted: 16 March 2021
+Published: 25 April 2021
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2021 by the author.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).NJS Co., Ltd., 301 Ofﬁce Shinyokohama, 2-14-8, Shinyokohama, Kouhoku-ku, Yokohama,
+Kanagawa 222-0033, Japan; tokita@njs-japan.co.jp; Tel.: +81-45-475-1611
+Abstract: The spark plasma sintering (SPS) method is of great interest to the powder and powder
+metallurgy industry and material researchers of academia for both product manufacturing and
+advanced material research and development. Today in Japan, a number of SPS products for different
+industries have already been realized. Today’s ﬁfth-generation SPS systems are capable of producing
+parts of increasing size, offering improved functionality, reproducibility, productivity, and cost. For
+instance, pure nano-Tungsten Carbide WC powder (no additives) is fully densiﬁed with a nano-
+grain-sized structure for glass lens application in the optics industry. The SPS is now moving from
+scientiﬁc academia and/or R&D proto-type materials level usage to practical industry use product
+stage utilizing in the ﬁeld of electronics, automotive, mold and die, cutting tools, ﬁne ceramics,
+clean energy, biomaterials industries, and others. This paper reviews and introduces the peculiar
+phenomenon of SPS and the progress of SPS technology, method, development of SPS systems, and
+its industrial product applications.
+Keywords: spark plasma sintering; SPS; nanoceramics; functionally graded materials; FGMs; ceram-
+ics matrix composite materials; production system; industrialization
+1. Introduction
+During the past three decades, the spark plasma sintering (SPS) method has been ex-
+panding remarkably in the ﬁeld of R&D on ceramics materials, in both scientiﬁc academia
+and industry. Especially, for the fabrication of advanced ceramics materials such as nano-
+structural ceramics, functionally graded materials (FGMs), and ceramic matrix composite
+materials, and so on, SPS ensures to attain homogenous highly dense sintered compacts
+faster and lower temperature with ﬁner microstructure than conventional sintering meth-
+ods. It should be noted that the progress of SPS technology was dependant on various
+improvements of hardware systems of SPS apparatus, DC pulse generators, materials
+processing know-how, and applications, along with market demands. In addition, the
+progress of measuring and analyzing equipment and methods has also assisted and ac-
+celerated to expand effective usage of SPS technologies. Figure 1a photo shows the 1st
+generation of SPS apparatus, which was manufactured more than 50 years ago having an
+open-air system, and the 1(b) photo is typical current 5th generation SPS system apparatus
+for R&D use, incorporating a water-cooled vacuum chamber system and advanced DC
+pulse generator, AC servo sintering pressure mechanism, and temperature control systems
+in one-box structure as its standard speciﬁcation.
+Pulsed electric current applied sintering of SPS method was originally invented in
+Japan and its use has been spreading around the world. Figure 2a indicates the progress of
+SPS technology in materials-based keyword and (b) Industrialization, SPS apparatus man-
+ufacturers, hardware/applications/objectives and features. As of January 2020, in Japan,
+more than 600 units of SPS apparatus have been working among universities, technical
+colleges, national institutes, and private companies in both the R&D and manufacturing
+sectors. Using the 5th generation SPS systems indicated in Figure 2, cost-effective SPSed
+products in different industries have already been commercializing. It is estimated that
+Ceramics 2021 ,4, 160–198. https://doi.org/10.3390/ceramics4020014 https://www.mdpi.com/journal/ceramics
+Ceramics 2021 ,4 161
+approx. 1100–1300 SPS machine systems are now working around the world, including
+in Europe, the USA, Russia, China, Korea, Asian countries, and others. Therefore, SPS
+processing technology is a promising technology for innovative processing in the ﬁeld of
+advanced new materials fabrication in the 21st century [1–4].
+Ceramics  2021 , 4 FOR PEER REVIEW  2 
+ 
+   
+(a) (b) 
+Figure 1. (a) The 1st generation SPS (open -air system) and ( b) 5th generation SPS (vacuum system).  
+Pulsed electric current applied sintering of SPS m ethod was originally invented in 
+Japan and its use has been spreading around the world. Figure 2a  indicates the progress of 
+SPS t echnology in materials -based keyword and (b) Industrialization, SPS apparatus man-
+ufacturers, hardware/applications/objectives and features. As of January 2020, in Japan, 
+more than 600 units of SPS apparatus have been working among universities, technical 
+colleges, national institutes, and private companies in both the R&D and manufacturing 
+sectors. Using the 5th generation SPS systems indicated in Figure 2, cost -effective SPSed 
+products in different industries have already been commercializing. It is estima ted that 
+approx. 1100 –1300 SPS machine systems are now working around the world, including in 
+Europe, the USA, Russia, China, Korea, Asian countries, and others. Therefore, SPS pro-
+cessing technology is a promising technology for innovative processing in th e field of ad-
+vanced new materials fabrication in the 21st century [1 –4]. 
+ 
+Figure 2. Historical progress on Spark Plasma Sintering (SPS) method and technology; (a) Materials based technological Keywords -
+beginning to today; ( b) Industrialization, SPS apparatus manufacturers and h ardware/applications/objectives features.  
+Figure 1. (a) The 1st generation SPS (open-air system) and ( b) 5th generation SPS (vacuum system).
+Ceramics 2021 , 4 FOR PEER REVIEW  2 
+ 
+   
+(a) ( b) 
+Figure 1. (a) The 1st generation SPS (open-air system) and ( b) 5th generation SPS (vacuum system). 
+Pulsed electric current applied sintering of SPS method was originally invented in 
+Japan and its use has been spreading around the world. Figure 2a indicates the progress of SPS technology in materials-based keyword and (b) Industrialization, SPS apparatus man-
+ufacturers, hardware/applications/objectives and features. As of January 2020, in Japan, 
+more than 600 units of SPS apparatus have been working among universities, technical 
+colleges, national institutes, and private companies in both the R&D and manufacturing 
+sectors. Using the 5th generation SPS systems indicated in Figure 2,  cost-effective SPSed 
+products in different industries have alread y been commercializing. It is estimated that 
+approx. 1100–1300 SPS machine systems are now working around the world, including in 
+Europe, the USA, Russia, China, Korea, Asian countries, and others. Therefore, SPS pro-
+cessing technology is a promising technology for innovative processing in the field of ad-
+vanced new materials fabrication in the 21st century [1–4]. 
+ 
+ 
+(a) ( b) 
+Figure 2. Historical progress on Spark Plasma Sintering (SPS) method and technology; ( a) Materials based technological Keywords-
+beginning to today; ( b) Industrialization, SPS apparatus manufacturers and hardware/applications/objectives features. 
+Figure 2. Historical progress on Spark Plasma Sintering (SPS) method and technology; ( a) Materials based techno-
+logical Keywords-beginning to today; ( b) Industrialization, SPS apparatus manufacturers and hardware/applications/
+objectives features.
+Ceramics 2021 ,4 162
+SPS method is sometime called the pressure-assisted pulse energizing process, the
+electric current activated/assisted sintering (ECAS), pulsed electric current sintering (PECS)
+or ﬁeld-assisted sintering technology (FAST). ECAS involves a broad range of Electric
+current applied processing. SPS is a part of this group, however, SPS or SPS process is
+currently used the most popular technical term worldwide, so we commonly use “SPS” in
+this paper.
+2. Historical Background and Increase of SPS Market
+The SPS was originally born in Japan as spark sintering (SS) in early 1960 by Dr.
+Kiyoshi Inoue of JAPAX Inc., Kawasaki city, Kanagawa pref., Japan, and patented in Japan
+and the USA [ 5,6]. This was the 1st introduction of a pulsed current applied sintering
+method in the world. A similar method category to SPS was ﬁrstly studied in Germany
+around 1910, which was an electric energizing applied technique to consolidate a powder
+material. In the USA, G.F.Tayler patented the ﬁrst resistance sintering method for sheet
+metals in 1933 [ 7], and G.D.Cremer in 1944 [ 8]. They were considered as an origin of a
+usual hot pressing (HP) technique conventionally applying a high-frequency induction
+heating method. Thereafter, in 1989, the present SPS was introduced by Sumitomo Coal
+Mining Co., Ltd. (Tokyo, Japan) [ 9,10], and was developed as the third generation of
+a large DC pulse applied sintering technique to advance the ﬁrst generation of spark
+sintering (SS) and the second generation of plasma-activated sintering (PAS) from Inoue-
+JAPAX Research Inc. (Yokohama, Japan). Shown in Figure 2, the historical progress of SPS
+technology is indicated by the relationship between size effect and shape effect containing
+functionally, reproducibility and productivity. R&D for the implementation of advanced
+SPS methods and systems was initiated to design practical hardware and software for
+industrial applications. Following to the development of third generation of a small to
+medium-sized box-type experimental use of SPS systems for new material preparation
+and a single head open-type production systems, from 2001 to 2009 as the 4th generation
+technology to accommodate for the product manufacturing ﬁeld, ﬁve basic styles of SPS
+production systems to suit with medium to mass-production scale were developed [ 11,12].
+The systems performed to replace existing traditional sintering processes and to divide
+SPS technology into four kinds of SPS processing, namely the conﬁrmed availability was
+not only sintering, but also a solid phase diffusion bonding and joining [ 13], a surface
+modiﬁcation (treatment) [ 14–16], and a synthesis technique for an example of a single
+crystal fabrication and orientation [ 17] using SPS technology. After 2010, the progress of
+SPS technology is now getting into the 5th generation, advanced SPS, with customized
+SPS apparatus and more practical manufacturing applications era. In 2009, Grasso, et al.
+investigated the historical progress and relationship of electric current activated/assisted
+sintering (ECAS) technology and patents precisely [3].
+Figure 3 shows the estimated total number of SPS machine system units produced and
+installed in the world from 1989 to early 2020. In the past 30 years, the graph shows a rapid
+increase in SPS machine systems demand, particularly between 2010 and 2020. In addition,
+the appearance of the SPS afterwards, another emerging brand-new sintering technology
+such as current ﬂash sintering (FS) and/or ﬂash-SPS in the category of electric current
+activated/assisted sintering ﬁeld were introduced [ 3,18–20]. The FS sintering mechanism
+is still uncertain, as well as SPS, however, it is a well-known, innovative future technology,
+as one of the extraordinary rapid sintering methods amongst sintering and materials
+researchers. Along with these circumstances, SPS machine manufacturers internationally
+increased in recent years. At least over 20 manufacturers for SPS-type pulse energizing
+sintering machines exist in the world.
+Ceramics 2021 ,4 163
+Ceramics  2021 , 4 FOR PEER REVIEW  4 
+ 
+  
+Figure 3. Increasing use of the SPS machines in the world: the graph of right corner: estimated SPS 
+units produced and installed during October 1989 –January 2020; upper left corner: situation of 
+made in Japan SPS apparatus in 2005 . 
+3. Spark Plasma Sintering (SPS)  
+It is generally well known that SPS is an advanced processing technology to produce 
+homogenous, highly dense, nano -structural sintered compact, functionally graded mate-
+rials (FGMs), fine ceramics, composite materials, new wear -resistant materials, thermoe-
+lectric semiconductors, and biomaterials.  
+Figure 4 shows an SPS job -shop center facility in Japan, and examples of v arious 
+functionally graded materials (FGMs) and FGMs screw components for extruding ma-
+chine manufactured SPS.  
+ 
+Figure 4. Example of SPS job -shop center in Japan and SPSed compact.  
+SPS is a synthesis and processing technique that makes sintering and sinter -bonding 
+at low temperatures and in short periods possible by discharging between the power particles 
+surface, and/or secondary in gas discharge and Joule heating . Applying  continuous ON -OFF 
+DC pulsed high electric current in a low voltage, with sparking case, it effectively performs a 
+high temperature spark plasma generated at an initial stage of energizing momentarily, and 
+an electromagnetic field by DC pulsed current. As shown in Figure 5, the method is a solid 
+compressive and a large pulsed electric current energizing sintering technique that has lately 
+ 
+ 
+40 mm  40 mm  
+Figure 3. Increasing use of the SPS machines in the world: the graph of right corner: estimated SPS
+units produced and installed during October 1989–January 2020; upper left corner: situation of made
+in Japan SPS apparatus in 2005.
+3. Spark Plasma Sintering (SPS)
+It is generally well known that SPS is an advanced processing technology to produce
+homogenous, highly dense, nano-structural sintered compact, functionally graded materi-
+als (FGMs), ﬁne ceramics, composite materials, new wear-resistant materials, thermoelectric
+semiconductors, and biomaterials.
+Figure 4 shows an SPS job-shop center facility in Japan, and examples of various
+functionally graded materials (FGMs) and FGMs screw components for extruding machine
+manufactured SPS.
+Ceramics  2021 , 4 FOR PEER REVIEW  4 
+ 
+  
+Figure 3. Increasing use of the SPS machines in the world: the graph of right corner: estimated SPS 
+units produced and installed during October 1989 –January 2020; upper left corner: situation of 
+made in Japan SPS apparatus in 2005 . 
+3. Spark Plasma Sintering (SPS)  
+It is generally well known that SPS is an advanced processing technology to produce 
+homogenous, highly dense, nano -structural sintered compact, functionally graded mate-
+rials (FGMs), fine ceramics, composite materials, new wear -resistant materials, thermoe-
+lectric semiconductors, and biomaterials.  
+Figure 4 shows an SPS job -shop center facility in Japan, and examples of v arious 
+functionally graded materials (FGMs) and FGMs screw components for extruding ma-
+chine manufactured SPS.  
+ 
+Figure 4. Example of SPS job -shop center in Japan and SPSed compact.  
+SPS is a synthesis and processing technique that makes sintering and sinter -bonding 
+at low temperatures and in short periods possible by discharging between the power particles 
+surface, and/or secondary in gas discharge and Joule heating . Applying  continuous ON -OFF 
+DC pulsed high electric current in a low voltage, with sparking case, it effectively performs a 
+high temperature spark plasma generated at an initial stage of energizing momentarily, and 
+an electromagnetic field by DC pulsed current. As shown in Figure 5, the method is a solid 
+compressive and a large pulsed electric current energizing sintering technique that has lately 
+ 
+ 
+40 mm  40 mm  
+Figure 4. Example of SPS job-shop center in Japan and SPSed compact.
+SPS is a synthesis and processing technique that makes sintering and sinter-bonding at
+low temperatures and in short periods possible by discharging between the power particles
+surface, and/or secondary in gas discharge and Joule heating. Applying continuous ON-
+OFF DC pulsed high electric current in a low voltage, with sparking case, it effectively
+performs a high temperature spark plasma generated at an initial stage of energizing
+momentarily, and an electromagnetic ﬁeld by DC pulsed current. As shown in Figure 5,
+Ceramics 2021 ,4 164
+the method is a solid compressive and a large pulsed electric current energizing sintering
+technique that has lately drawn considerable attention as one of the newest rapid sintering
+methods with accurate energy density control. This is a novel sintering process featuring
+energy-saving and highspeed consolidation and has a low power consumption of between
+1/5 and 1/3 than that of conventional sintering techniques such as pressureless sintering
+(PLS), hot press sintering (HP), and hot isostatic pressing (HIP). The system outlook is
+similar to conventional hot press apparatus without the outer heating element. However,
+the SPS has demonstrated different superior sintering results, for instance, a structural
+tailoring effect, minimized grain growth, enhancement of electro-migration, and strong
+preferential orientation effect in SPS processing.
+Ceramics  2021 , 4 FOR PEER REVIEW  5 
+ 
+ drawn considerable attention as one of the newest rapid sintering methods with accurate en-
+ergy density control. This is a novel sintering process featuring energy -saving and highspeed 
+consolidation and has a low power consumption of between 1/5 and 1/3 than that of conven-
+tional sintering techniques such as pressureless sintering (PLS), hot press sintering (HP), and 
+hot isos tatic pressing (HIP). The system outlook is similar to conventional hot press apparatus 
+without the outer heating element. However, the SPS has demonstrated different superior sin-
+tering results, for instance, a structural tailoring effect, minimized grain growth, enhancement 
+of electro -migration, and strong preferential orientation effect in SPS processing.  
+Figure 5. Typical classification of sintering methods.  
+3.1. Materials for SPS  
+Table 1 represents an example of suitable materials for SPS processing. F igure 6 indi-
+cates a typical example of the SPS sintering effect on MA powder used pure nano -SiC 
+ceramic material in grain growth suppression and Al 2O3 in terms of Hv  Vickers hardness 
+prepared by different sintering methods. Table 2 shows a comparison of ch aracteristics of 
+SPS methods and conventional hot press (HP) sintering. The SPS process features very 
+high thermal efficiency because of the direct heating of the sintering graphite mold and 
+compressed powder materials by a large DC pulsed current. It can easily consolidate a 
+homogeneous, high -dense high -quality sintered compact because of the uniform heating, 
+surface purification, and activation made possible by dispersing the spark points when it 
+occurred with limited early -stage and/or joule heat points during sintering.  
+Table 1. Suitable materials for the SPS process.  
+Classification  Materials for SPS Processing  
+Metals   Fe, Cu, Al, Au, Ag, Ni,  Virtually any  
+     Cr, Mo, Sn, Ti, W, Be,    metal possible  
+Ceramics  Oxides  Al2O3, Mulite, ZrO 2, MgO, SiO 2, TiO 2, HfO 2 
+Carbides  SiC, B 4C, TaC, TiC, WC, ZrC, VC  
+Nitrides  Si3N4, TaN, TiN, AlN, ZrN, VN  
+Borides  TiB 2, HfB 2, LaB 6, ZrB 2, VB 2, MgB 2 
+Fluorides  LiF, CaF 2, MgF 2 
+Cermets  Si3N4+Ni, Al 2O3+Ni, ZrO 2+Ni 
+Al2O3+Ti, ZrO 2+SUS, Al 2O3+SUS  
+WC+Co, WC+Ni, TiC+TiN+Ni, BN+Fe,  
+Intermetalic compounds  TiAl, MoSi 2, Si 3Zr5, NiAl  
+NbCo, Nb 3Al, LaBaCuSO 4, Sm 2Co 17 
+Other materials  Organic materials (polymide, etc.),  
+FRM, FRC, CNT composite materials  
+Figure 5. Typical classiﬁcation of sintering methods.
+3.1. Materials for SPS
+Table 1 represents an example of suitable materials for SPS processing. Figure 6
+indicates a typical example of the SPS sintering effect on MA powder used pure nano-SiC
+ceramic material in grain growth suppression and Al 2O3in terms of Hv Vickers hardness
+prepared by different sintering methods. Table 2 shows a comparison of characteristics of
+SPS methods and conventional hot press (HP) sintering. The SPS process features very
+high thermal efﬁciency because of the direct heating of the sintering graphite mold and
+compressed powder materials by a large DC pulsed current. It can easily consolidate a
+homogeneous, high-dense high-quality sintered compact because of the uniform heating,
+surface puriﬁcation, and activation made possible by dispersing the spark points when it
+occurred with limited early-stage and/or joule heat points during sintering.
+Ceramics 2021 ,4 165
+Table 1. Suitable materials for the SPS process.
+Classiﬁcation Materials for SPS Processing
+MetalsFe,Cu,Al,Au,Ag,Ni,
+Cr,Mo,Sn,Ti,W,Be,Virtually any
+metal possible
+CeramicsOxides Al 2O3, Mulite, ZrO 2, MgO, SiO 2, TiO 2, HfO 2
+Carbides SiC, B 4C, TaC, TiC, WC, ZrC, VC
+Nitrides Si 3N4, TaN, TiN, AlN, ZrN, VN
+Borides TiB 2, HfB 2, LaB 6, ZrB 2, VB 2, MgB 2
+Fluorides LiF, CaF 2, MgF 2
+CermetsSi3N4+Ni, Al 2O3+Ni, ZrO 2+Ni
+Al2O3+Ti, ZrO 2+SUS, Al 2O3+SUS
+WC+Co, WC+Ni, TiC+TiN+Ni, BN+Fe,
+Intermetalic compoundsTiAl, MoSi 2, Si3Zr5, NiAl
+NbCo, Nb 3Al, LaBaCuSO 4, Sm 2Co17
+Other materialsOrganic materials (polymide, etc.),
+FRM, FRC, CNT composite materials
+Ceramics  2021 , 4 FOR PEER REVIEW  6 
+ 
+  
+ 
+Figure 6. Nano -SiC compact by SPS and Al 2O3 Hv hardness distribution behavior, sintered by 
+various sintering methods.  
+Table 2. Comparison of SPS and HP sintering characteristics.  
+ SPS Sintering  HP Sintering  
+Temperature gradient sintering  ◎ × 
+Grain boundary controlled sintering  ◎ × 
+Fine crystalline structure controlled 
+sintering  ◎ × 
+Temperature rise rate  ◎ × 
+Sintering time  Temperature rise 
+time  Fast Slow  
+Holding time  Short  Long  
+Homogeneous sintering  ○ ○ 
+Expandability  ◎ △ 
+Productivity  ◎ △ 
+Investment in equipment  ○ △ 
+Running cost  ◎ △ 
+(Symbol Remarks ◎: excellent; ○: good; △：fair; ×： difficult).  
+3.2. Basic Configuration of SPS System  
+Figure 7a  shows a schematic diagram of the basic configuration of a typical SPS sys-
+tem. The system consists of a SPS sintering press machine with a vertical single -axis pres-
+surization mechanism, specially designed punch electrodes incorporating a water cooler, 
+a wa ter-cooled vacuum chamber, a vacuum/air/argon -gas atmosphere control mecha-
+nism, a special DC -pulsed power generator, a cooling -water control unit, Z -axis position  
+ 
+ Pure nano -SiC: powder particle size 30  nm 
+R.D : 99.4%  mHV : 2380 φ20 mm 
+Grain size : after SPSed 100  nm 
+ 
+Figure 6. Nano-SiC compact by SPS and Al 2O3Hv hardness distribution behavior, sintered by
+various sintering methods.
+Ceramics 2021 ,4 166
+Table 2. Comparison of SPS and HP sintering characteristics.
+SPS Sintering HP Sintering
+Temperature gradient sintering } 
+Grain boundary controlled sintering } 
+Fine crystalline structure controlled sintering } 
+Temperature rise rate } 
+Sintering timeTemperature rise time Fast Slow
+Holding time Short Long
+Homogeneous sintering # #
+Expandability } 4
+Productivity } 4
+Investment in equipment # 4
+Running cost } 4
+(Symbol Remarks }: excellent; #: good;4: fair;: difﬁcult).
+3.2. Basic Conﬁguration of SPS System
+Figure 7a shows a schematic diagram of the basic conﬁguration of a typical SPS
+system. The system consists of a SPS sintering press machine with a vertical single-axis
+pressurization mechanism, specially designed punch electrodes incorporating a water
+cooler, a water-cooled vacuum chamber, a vacuum/air/argon-gas atmosphere control
+mechanism, a special DC-pulsed power generator, a cooling-water control unit, Z-axis
+position measuring and control unit, temperature measuring and control units, applied
+pressure display unit, data analyzing unit, and various safety interlock devices. Figure 7b,c
+photos are a front view of the water-cooled vacuum chamber and inside of the chamber
+during SPS sintering temperature at 1273 K.
+Ceramics  2021 , 4 FOR PEER REVIEW  7 
+ 
+ measuring and control unit, temperature measuring and control units, ap plied pressure 
+display  unit, data analyzing unit, and various safe ty interlock devices. Figure 7b ,c photos 
+are a front view of the water -cooled vacuum chamber and inside of the chamber during 
+SPS sintering temperature at 1273 K.  
+  
+(a) Basic SPS System configuration  (b) Chamber door and front view of  SPS 
+ 
+(c) Sintering stage and graphite mold in  SPS water cooling vacuum chamber at 1273 K  
+Figure 7. Basic SPS System configuration: ( a) System configuration; ( b) Chamber door and front view of SPS apparatus, ( c) Sinter-
+ing stage and graphite mold in  SPS water cooling vacuum chamber at 1273 K.  
+3.3. Basic Mechanism of SPS Process  
+The SPS process is dynamic non -equilibrium  processing whose phenomenon varies 
+from early -stage, mid -stage to late -stage of sintering mechanism, along with reacted ma-
+terial characteristics. Although long years of research work concerning SPS mechanism, 
+by many material researchers, the SPS effect, in other words, the effect of pulsed high 
+current on the generation of spark plasma, peculiar properties in consolidated materials 
+remains unclear [10, 21–30]. There are two major theories on SPS mechanism in discussion. 
+One is with effect of spark and plas ma at initial stage, the other is no appearance of spark 
+and plasma during entire SPS process. And, in both theories, it should be noted that met-
+als and ceramics materials show different phenomena. However, b ased on the theory of 
+with spark example, follow ing is one of the most basic proposed ideas as a mechanism of 
+SPS processing.  The ON -OFF DC pulse energizing method generates; (1) spark plasma, 
+(2) spark impact pressure, (3) Joule heating, and (4) an electrical field diffusion effect. In 
+the SPS process,  the powder particle surfaces are more easily purified and activated than 
+in conventional electrical sintering processes, and material transfers at both the micro and 
+macro levels are promoted, so a high -quality sintered compact is obtained at a lower tem-
+perature and in a shorter time than with conventional processes. Figure 8 illustrates a typ-
+ical ON -OFF DC current path and how pulse current flows through powder particles in-
+side the SPS sintering using conductive powder material, die, and punch assembly ma de 
+of graphite material.  Conventional electrical hot press processes use DC or commercial 
+Figure 7. Basic SPS System conﬁguration: ( a) System conﬁguration; ( b) Chamber door and front view of SPS apparatus,
+(c) Sintering stage and graphite mold in SPS water cooling vacuum chamber at 1273 K.
+Ceramics 2021 ,4 167
+3.3. Basic Mechanism of SPS Process
+The SPS process is dynamic non-equilibrium processing whose phenomenon varies
+from early-stage, mid-stage to late-stage of sintering mechanism, along with reacted ma-
+terial characteristics. Although long years of research work concerning SPS mechanism,
+by many material researchers, the SPS effect, in other words, the effect of pulsed high
+current on the generation of spark plasma, peculiar properties in consolidated materials
+remains unclear [ 10,21–30]. There are two major theories on SPS mechanism in discussion.
+One is with effect of spark and plasma at initial stage, the other is no appearance of spark
+and plasma during entire SPS process. And, in both theories, it should be noted that
+metals and ceramics materials show different phenomena. However, based on the theory
+of with spark example, following is one of the most basic proposed ideas as a mechanism
+of SPS processing. The ON-OFF DC pulse energizing method generates; (1) spark plasma,
+(2) spark impact pressure, (3) Joule heating, and (4) an electrical ﬁeld diffusion effect. In
+the SPS process, the powder particle surfaces are more easily puriﬁed and activated than
+in conventional electrical sintering processes, and material transfers at both the micro
+and macro levels are promoted, so a high-quality sintered compact is obtained at a lower
+temperature and in a shorter time than with conventional processes. Figure 8 illustrates a
+typical ON-OFF DC current path and how pulse current ﬂows through powder particles
+inside the SPS sintering using conductive powder material, die, and punch assembly made
+of graphite material. Conventional electrical hot press processes use DC or commercial
+AC power, and the main factors promoting sintering in these processes are the Joule heat
+generated by the power supply (I2R) or high-frequency induction heating elements and
+the plastic ﬂow of materials caused by the hydraulically or mechanically driving pressure.
+The SPS process is an electrical sintering technique that applies an ON-OFF DC pulse
+voltage and high current from a special pulse generator to a powder of particles, and in
+addition to the factors prompting sintering described above, also effectively discharges
+between particles of powder to powder and/or graphite die wall surface occurring at the
+initial stage of the pulse energizing for sintering. When sparking occurred, even one or
+two sparks, a high-temperature ﬁeld with sputtering phenomenon generated by spark
+plasma and spark impact pressure occurs. They work to eliminate adsorptive gases and
+oxide ﬁlms and impurities existing on the surface of the powder particles. The action of the
+electro-magnetic ﬁeld enhances high-speed diffusion due to the electro-migration effects
+of ions. The application of the pulse voltage induces various phenomena as shown in
+Figure 9 in terms of the effects of the ON-OFF DC pulse energizing method. In the case
+without sparking due to non-conductive material used or the pulse energizing conditions,
+it is considered that there is still the effect of ON-OFF DC pulse current energizing which
+provides enhancement of sinterability and densiﬁcation rate on the material. The large
+pulsed energy generates an electro-magnetic ﬁeld-effect such as an electro-migration and
+preferential orientation of crystalline [31,32].
+Ceramics  2021 , 4 FOR PEER REVIEW  8 
+ 
+ AC power, and the main factors promoting sintering in these processes are the Joule heat 
+generated by the power supply (I2R) or high -frequency induction heating elements and 
+the plastic flow of materials caused by the hydraulically or mechanically driving pressure. 
+The SPS process is an electrical sintering technique that applies an ON -OFF DC pulse volt-
+age and high current fr om a special pulse generator to a powder of particles, and in addi-
+tion to the factors prompting sintering described above, also effectively discharges be-
+tween particles of powder to powder and/or graphite die wall surface occurring at the 
+initial stage of the pulse energizing for sintering. When sparking occurred, even one or 
+two sparks, a high -temperature field with sputtering phenomenon generated by spark 
+plasma and spark impact pressure occurs. They work to eliminate adsorptive gases and 
+oxide films and impurities existing on the surface of the powder particles. The action of 
+the electro -magnetic field enhances high -speed diffusion due to the electro -migration ef-
+fects of ions. The application of the pulse voltage induces various phenomena as shown 
+in Figu re 9 in terms of the e ffects of the ON -OFF DC pulse energizing method. In the case 
+without sparking due to non -conductive material used or the pulse energizing conditions, 
+it is considered that there is still the effect of ON -OFF DC pulse current energizin g which 
+provides enhancement of sinterability and densification rate on the material. The large 
+pulsed energy generates an electro -magnetic field -effect such as an electro -migration and 
+preferential orientation of crystalline [31,32].  
+  
+(a) (b) 
+Figure 8. (a) ON-OFF DC pulsed current path and ( b) pulsed current flow through powder particles.  
+Figure 8. (a) ON-OFF DC pulsed current path and ( b) pulsed current ﬂow through powder particles.
+Ceramics 2021 ,4 168
+Ceramics  2021 , 4 FOR PEER REVIEW  9 
+ 
+  
+Figure 9. Effects of ON -OFF DC pulse energizing.  
+3.4. Neck Formation and Densification by SPS  
+When a spark discharge appears in a gap or at the contact point between the particles 
+of a material at an early stage of sintering, a local high temperature -state (discharge col-
+umn) of several thousands to ten thousands of degrees centigrade is generated momen-
+tarily.  This causes evaporation and melting on the surface o f powder particles in the SPS 
+process, and “necks” are formed around the area of the contact point between particles. 
+Figure 10 shows a basic mechanism of neck formation by spark plasma sintering. Figure 
+11 is an SEM micrograph showing the result of SPS ex periments performed at normal 
+atmospheric pressure (no -load) and 29 MPa applied in a vacuum, with a sintering die and 
+punches made of graphite and a spherical bronze alloy  powder (Cu90/Sn10 wt%, particle 
+size 45 μm under). Figure 11a  shows the behavior in the initial stage of neck formation 
+due to sparks in the plasma. The heat is transferred immediately from the center of the 
+spark discharge column to the sphere surface and diffused so that the intergranular bond-
+ing portion is quickl y cooled. As seen in Fi gure 11b , which shows several necks, the pulse 
+energizing method causes spark discharge one after another between particles. Even with 
+a single particle, the number of portions where necks are formed between adjacent parti-
+cles increases as the discharges a nd/or Joule heating is repeated. The  Figure 11 c shows the 
+condition of an SPS sintered grain boundary which is plastic -deformed after the sintering 
+has progressed further. This state is the result of processing conditions in which the ap-
+plied pressure was 29 MPa, the SPS sintering temperature was 773 K (measured in the 
+wall of graphite mold), the holding time was 120 s, the SPS current 850 A, and the  voltage 
+was 3.9 V. Figures 12 a–c and 13 are locally indicating ultra -high temperature field exist-
+ence betwee n particles as c ollateral evidence  examples of SPS effects on metallic and ce-
+ramic materials. It is suggested that the rippled surfaces observed in Figure 12a  were caused 
+by the high -temperature state resulting from thermal and sputtering effects of spark plasma 
+and impact pressure by SPS on atomized  cast iron at 973 K. Figure 12b  shows sintering by 
+pressureless normal sintering at the same temperature affectin g only thermal effect. However, 
+as shown in Fig ures 12c  and 13, the local high -temperature state can be observed as a bridging, 
+evaporation, solidification, and/or recrystallization phenomena at SPS sintering temperatures 
+of Fe/973 K, Ni/673 K, Al 2 O3/1173  K, SiC/1973 K, respectively. These temperatures are 1/2 –
+1/3 lower temperatures than each material’s melting point temperature. Thus, the existence of 
+Figure 9. Effects of ON-OFF DC pulse energizing.
+3.4. Neck Formation and Densiﬁcation by SPS
+When a spark discharge appears in a gap or at the contact point between the particles
+of a material at an early stage of sintering, a local high temperature-state (discharge column)
+of several thousands to ten thousands of degrees centigrade is generated momentarily.
+This causes evaporation and melting on the surface of powder particles in the SPS process,
+and “necks” are formed around the area of the contact point between particles. Figure 10
+shows a basic mechanism of neck formation by spark plasma sintering. Figure 11 is an
+SEM micrograph showing the result of SPS experiments performed at normal atmospheric
+pressure (no-load) and 29 MPa applied in a vacuum, with a sintering die and punches
+made of graphite and a spherical bronze alloy powder (Cu90/Sn10 wt%, particle size
+45munder). Figure 11a shows the behavior in the initial stage of neck formation due
+to sparks in the plasma. The heat is transferred immediately from the center of the spark
+discharge column to the sphere surface and diffused so that the intergranular bonding
+portion is quickly cooled. As seen in Figure 11b, which shows several necks, the pulse
+energizing method causes spark discharge one after another between particles. Even
+with a single particle, the number of portions where necks are formed between adjacent
+particles increases as the discharges and/or Joule heating is repeated. The Figure 11c
+shows the condition of an SPS sintered grain boundary which is plastic-deformed after the
+sintering has progressed further. This state is the result of processing conditions in which
+the applied pressure was 29 MPa, the SPS sintering temperature was 773 K (measured in
+the wall of graphite mold), the holding time was 120 s, the SPS current 850 A, and the
+voltage was 3.9 V . Figures 12a–c and 13 are locally indicating ultra-high temperature ﬁeld
+existence between particles as collateral evidence examples of SPS effects on metallic and
+ceramic materials. It is suggested that the rippled surfaces observed in Figure 12a were
+caused by the high-temperature state resulting from thermal and sputtering effects of spark
+plasma and impact pressure by SPS on atomized cast iron at 973 K. Figure 12b shows
+sintering by pressureless normal sintering at the same temperature affecting only thermal
+effect. However, as shown in Figures 12c and 13, the local high-temperature state can be
+observed as a bridging, evaporation, solidiﬁcation, and/or recrystallization phenomena at
+SPS sintering temperatures of Fe/973 K, Ni/673 K, Al 2O3/1173 K, SiC/1973 K, respectively.
+These temperatures are 1/2–1/3 lower temperatures than each material’s melting point
+temperature. Thus, the existence of a local, high-temperature ﬁeld is suggested [ 33–37].
+It is noticeable that a design of sintering die and punch assembly made of graphite is an
+Ceramics 2021 ,4 169
+extremely important subject to Joule heating according to the sintering progress, interaction
+of powder material, system resistivity, and the function as direct heating elements in order
+to assume the role of maintaining the homogeneity of sintering temperature [36–39].
+Ceramics  2021 , 4 FOR PEER REVIEW  10 
+ 
+ a local, high -temperature field is suggested [33 –37]. It is noticeable that a d esign of sintering 
+die and  punch assembly made of graphite is an extremely important subject to Joule heating 
+according to the sintering progress, interaction of  powder material, system resistivity, and 
+the function as direct heating elements in order to assume the role of maintain ing the ho-
+mogeneity of sintering temperature [36 –39]. 
+ 
+Figure 10. The basic mechanism of neck formation by spark plasma sintering.  
+Figure 10. The basic mechanism of neck formation by spark plasma sintering.
+Ceramics 2021 ,4 170
+Ceramics  2021 , 4 FOR PEER REVIEW  11 
+ 
+   
+(a) (b) 
+ 
+(c) 
+Figure 11. Neck formation example of a spherical bronze alloy powder by SPS : (a) The initial stage of neck formation; ( b) 
+Expansion of neck area; ( c) Start of plastic deformation and flow (Cu/Sn90/10 wt% SPS conditions/pressure:29 MPa, temp: 773 K, 
+holding time: 2 min. current: 850 A, voltage: 3.9 V).  
+ 
+Figure 12. Collateral evidence  examples of SPS effects on metallic materials [33,35].  
+Figure 11. Neck formation example of a spherical bronze alloy powder by SPS: ( a) The initial
+stage of neck formation; ( b) Expansion of neck area; ( c) Start of plastic deformation and ﬂow
+(Cu/Sn90/10 wt% SPS conditions/pressure:29 MPa, temp: 773 K, holding time: 2 min. current: 850
+A, voltage: 3.9 V).
+Ceramics  2021 , 4 FOR PEER REVIEW  11 
+ 
+   
+(a) (b) 
+ 
+(c) 
+Figure 11. Neck formation example of a spherical bronze alloy powder by SPS : (a) The initial stage of neck formation; ( b) 
+Expansion of neck area; ( c) Start of plastic deformation and flow (Cu/Sn90/10 wt% SPS conditions/pressure:29 MPa, temp: 773 K, 
+holding time: 2 min. current: 850 A, voltage: 3.9 V).  
+ 
+Figure 12. Collateral evidence  examples of SPS effects on metallic materials [33,35].  
+Figure 12. Collateral evidence examples of SPS effects on metallic materials [33,35].
+Ceramics 2021 ,4 171
+Ceramics  2021 , 4 FOR PEER REVIEW  12 
+ 
+ Figure 13. Collateral evidence examples of SPS effects on ceramic materials [34,36]. 3.5. DC Pulse Generator for SPS System  
+Presently, there are two basic types of DC pulse generators for SPS apparatus which 
+are the thyristor -type and invertor -type power supply. The waveform, max/min, ON -
+time/OFF -time pulse width, peak current, frequency, duty factor settings, control system, 
+energy consumption are different, however, each system has different advantages individ-
+ually. Therefore, the pulse generator should be chosen to meet the estimated purpose and 
+usag e of SPS processing. The majority of SPS systems working in universities, national in-
+stitutes, and private companies are employed the thyristor -type pulse generator due to its 
+rich reference database on SPS and higher reliability of power supply hardware. The inver-
+tor-type with pulse width modulation (PWM) control provides a low power consumption 
+and compact space -saving advantages so that it can be used as an economical low -cost 
+method of production. Dong et al. investigated the e ffect of a pulsed current waveform on 
+sample temperature and sintering behavior on alumina [40]. However, t he detailed develop-
+ment of pulse generators is still in progress. Both thyristor and invertor -types, ON -OFF pulse 
+widths, duty factors, and frequencies are designed to be sele ctable. Figures 14 and 15 show 
+examples of typical ON -OFF pulse waveforms and different pulse widths and ratios. In thy-
+ristor -type generator, pulse ratio of 12:2 is a standard pulse usually.  
+  
+(a) (b) 
+  
+(c) (d) 
+Figure 14. Typical wave form of thyristor -type SPS pulse generators (ON -OFF ratio in 50 Hz). ( a) 3:1 (9.9 ms:3.3 ms); ( b) 
+12:2 (39.6 ms:6.6 ms); ( c) 1:1 (3.3 ms:3.3 ms); ( d) 1:9 (3.3 ms:29.7 ms)).  
+Material: SiC  
+whisker  
+Φ0.1-0.3 μm  
+length:  
+10-20 μm 
+SPS temp.:  
+at 1973 K  
+Material:  
+Al2O3 ball 
+Φ2-3 mm  
+SPS temp.:  
+at 1173 K  
+SiC W hisker  
+ Al2O3 Ball 
+ Al2O3 Ball 
+Figure 13. Collateral evidence examples of SPS effects on ceramic materials [34,36].
+3.5. DC Pulse Generator for SPS System
+Presently, there are two basic types of DC pulse generators for SPS apparatus which
+are the thyristor-type and invertor-type power supply. The waveform, max/min, ON-
+time/OFF-time pulse width, peak current, frequency, duty factor settings, control system,
+energy consumption are different, however, each system has different advantages individ-
+ually. Therefore, the pulse generator should be chosen to meet the estimated purpose and
+usage of SPS processing. The majority of SPS systems working in universities, national
+institutes, and private companies are employed the thyristor-type pulse generator due
+to its rich reference database on SPS and higher reliability of power supply hardware.
+The invertor-type with pulse width modulation (PWM) control provides a low power
+consumption and compact space-saving advantages so that it can be used as an economical
+low-cost method of production. Dong et al. investigated the effect of a pulsed current
+waveform on sample temperature and sintering behavior on alumina [ 40]. However, the
+detailed development of pulse generators is still in progress. Both thyristor and invertor-
+types, ON-OFF pulse widths, duty factors, and frequencies are designed to be selectable.
+Figures 14 and 15 show examples of typical ON-OFF pulse waveforms and different pulse
+widths and ratios. In thyristor-type generator, pulse ratio of 12:2 is a standard pulse usually.
+Ceramics  2021 , 4 FOR PEER REVIEW  12 
+ 
+ Figure 13. Collateral evidence examples of SPS effects on ceramic materials [34,36]. 3.5. DC Pulse Generator for SPS System  
+Presently, there are two basic types of DC pulse generators for SPS apparatus which 
+are the thyristor -type and invertor -type power supply. The waveform, max/min, ON -
+time/OFF -time pulse width, peak current, frequency, duty factor settings, control system, 
+energy consumption are different, however, each system has different advantages individ-
+ually. Therefore, the pulse generator should be chosen to meet the estimated purpose and 
+usag e of SPS processing. The majority of SPS systems working in universities, national in-
+stitutes, and private companies are employed the thyristor -type pulse generator due to its 
+rich reference database on SPS and higher reliability of power supply hardware. The inver-
+tor-type with pulse width modulation (PWM) control provides a low power consumption 
+and compact space -saving advantages so that it can be used as an economical low -cost 
+method of production. Dong et al. investigated the e ffect of a pulsed current waveform on 
+sample temperature and sintering behavior on alumina [40]. However, t he detailed develop-
+ment of pulse generators is still in progress. Both thyristor and invertor -types, ON -OFF pulse 
+widths, duty factors, and frequencies are designed to be sele ctable. Figures 14 and 15 show 
+examples of typical ON -OFF pulse waveforms and different pulse widths and ratios. In thy-
+ristor -type generator, pulse ratio of 12:2 is a standard pulse usually.  
+  
+(a) (b) 
+  
+(c) (d) 
+Figure 14. Typical wave form of thyristor -type SPS pulse generators (ON -OFF ratio in 50 Hz). ( a) 3:1 (9.9 ms:3.3 ms); ( b) 
+12:2 (39.6 ms:6.6 ms); ( c) 1:1 (3.3 ms:3.3 ms); ( d) 1:9 (3.3 ms:29.7 ms)).  
+Material: SiC  
+whisker  
+Φ0.1-0.3 μm  
+length:  
+10-20 μm 
+SPS temp.:  
+at 1973 K  
+Material:  
+Al2O3 ball 
+Φ2-3 mm  
+SPS temp.:  
+at 1173 K  
+SiC W hisker  
+ Al2O3 Ball 
+ Al2O3 Ball 
+Figure 14. Typical wave form of thyristor-type SPS pulse generators (ON-OFF ratio in 50 Hz). ( a) 3:1
+(9.9 ms:3.3 ms); ( b) 12:2 (39.6 ms:6.6 ms); ( c) 1:1 (3.3 ms:3.3 ms); ( d) 1:9 (3.3 ms:29.7 ms)).
+Ceramics 2021 ,4 172
+Ceramics  2021 , 4 FOR PEER REVIEW  13 
+ 
+  
+Figure 15. Typical waveform of invertor -type SPS pulse generator (ON -OFF ratio in 50 Hz).  
+3.6. Vacuum Exhausting System  
+SPS processing generally uses a vacuum sintering condition. The system allows op-
+eration with an inert gas such as argon gas or nitrogen gas and atmospheric air conditions. 
+By using a rotary vacuum pump with or without a mecha nical booster pump, from 1 × 105 
+Pa (air pressure) to 5 –6 Pa within 15 min will normally be applied. Depending on the 
+sintering purpose and usage, SPS vacuum exhausting system can also employ a diffusion 
+pump for a 5 –10 × 10−3 Pa high vacuum or a dry pump against a sticky gas.  
+3.7. SPS Sintering Temperature Measurement Difference  
+As shown in Figure 8 example, in the SPS process, the sintering temperature is gen-
+erally measured inside of the graphite die wall by thermo -couple or surface by pyrometer, 
+not in t he powder directly. Thus, temperature differences exist between the measured 
+value and an actual filled powder temperature. Figure 16 is an experimental example of 
+nickel powder material indicating 110 –120 K difference at 300 s. The heating rate was 2.4 
+K/s and the open circle in the graph shows sliding surfaces of the graphite punch and die. 
+In accordance with various experiments, it was found that the measured sintering tem-
+peratures in both metals and ceramics by SPS were about 50 –250 K lower than inside of 
+filled powder material. As with non -equilibrium  rapid processing, therefore, SPS sinter-
+ing temperature in SPS data means this measured temperature [34,36].  
+ 
+Figure 16. The temperature diffe rence between specimen and graphite die.  
+3.8. SPS Production Systems  
+The development of production type SPS apparatus involves various considerations 
+regarding production strategies which are cycle time, cost and development of optimum 
+systems, and technologies to support scale expansion, automation, mass -production, nu-
+meri cal control (NC) systems, development of process technologies for high functionality, 
+reproducibility, uniformity and structure control, and development of 3D near -net-shape 
+forming techniques so on. Besides, pre and post -process for manufacturing must be con-
+sidered. As shown in Figure 17, in order to verify SPS productivity, the five basic styles of 
+Figure 15. Typical waveform of invertor-type SPS pulse generator (ON-OFF ratio in 50 Hz).
+3.6. Vacuum Exhausting System
+SPS processing generally uses a vacuum sintering condition. The system allows opera-
+tion with an inert gas such as argon gas or nitrogen gas and atmospheric air conditions. By
+using a rotary vacuum pump with or without a mechanical booster pump, from 1105Pa
+(air pressure) to 5–6 Pa within 15 min will normally be applied. Depending on the sintering
+purpose and usage, SPS vacuum exhausting system can also employ a diffusion pump for
+a 5–1010 3Pa high vacuum or a dry pump against a sticky gas.
+3.7. SPS Sintering Temperature Measurement Difference
+As shown in Figure 8 example, in the SPS process, the sintering temperature is gener-
+ally measured inside of the graphite die wall by thermo-couple or surface by pyrometer,
+not in the powder directly. Thus, temperature differences exist between the measured
+value and an actual ﬁlled powder temperature. Figure 16 is an experimental example of
+nickel powder material indicating 110–120 K difference at 300 s. The heating rate was
+2.4 K/s and the open circle in the graph shows sliding surfaces of the graphite punch and
+die. In accordance with various experiments, it was found that the measured sintering
+temperatures in both metals and ceramics by SPS were about 50–250 K lower than inside of
+ﬁlled powder material. As with non-equilibrium rapid processing, therefore, SPS sintering
+temperature in SPS data means this measured temperature [34,36].
+Ceramics  2021 , 4 FOR PEER REVIEW  13 
+ 
+  
+Figure 15. Typical waveform of invertor -type SPS pulse generator (ON -OFF ratio in 50 Hz).  
+3.6. Vacuum Exhausting System  
+SPS processing generally uses a vacuum sintering condition. The system allows op-
+eration with an inert gas such as argon gas or nitrogen gas and atmospheric air conditions. 
+By using a rotary vacuum pump with or without a mecha nical booster pump, from 1 × 105 
+Pa (air pressure) to 5 –6 Pa within 15 min will normally be applied. Depending on the 
+sintering purpose and usage, SPS vacuum exhausting system can also employ a diffusion 
+pump for a 5 –10 × 10−3 Pa high vacuum or a dry pump against a sticky gas.  
+3.7. SPS Sintering Temperature Measurement Difference  
+As shown in Figure 8 example, in the SPS process, the sintering temperature is gen-
+erally measured inside of the graphite die wall by thermo -couple or surface by pyrometer, 
+not in t he powder directly. Thus, temperature differences exist between the measured 
+value and an actual filled powder temperature. Figure 16 is an experimental example of 
+nickel powder material indicating 110 –120 K difference at 300 s. The heating rate was 2.4 
+K/s and the open circle in the graph shows sliding surfaces of the graphite punch and die. 
+In accordance with various experiments, it was found that the measured sintering tem-
+peratures in both metals and ceramics by SPS were about 50 –250 K lower than inside of 
+filled powder material. As with non -equilibrium  rapid processing, therefore, SPS sinter-
+ing temperature in SPS data means this measured temperature [34,36].  
+ 
+Figure 16. The temperature diffe rence between specimen and graphite die.  
+3.8. SPS Production Systems  
+The development of production type SPS apparatus involves various considerations 
+regarding production strategies which are cycle time, cost and development of optimum 
+systems, and technologies to support scale expansion, automation, mass -production, nu-
+meri cal control (NC) systems, development of process technologies for high functionality, 
+reproducibility, uniformity and structure control, and development of 3D near -net-shape 
+forming techniques so on. Besides, pre and post -process for manufacturing must be con-
+sidered. As shown in Figure 17, in order to verify SPS productivity, the five basic styles of 
+Figure 16. The temperature difference between specimen and graphite die.
+3.8. SPS Production Systems
+The development of production type SPS apparatus involves various considerations
+regarding production strategies which are cycle time, cost and development of optimum
+systems, and technologies to support scale expansion, automation, mass-production, nu-
+merical control (NC) systems, development of process technologies for high functionality,
+reproducibility, uniformity and structure control, and development of 3D near-net-shape
+forming techniques so on. Besides, pre and post-process for manufacturing must be con-
+sidered. As shown in Figure 17, in order to verify SPS productivity, the ﬁve basic styles of
+production-type SPS machine systems have been developed: (1) multi-head SPS systems,
+(2) batch-type SPS systems, (3) continuous tunnel-type SPS systems, (4) rotary-type SPS
+Ceramics 2021 ,4 173
+systems, and (5) shuttle- type SPS systems. In addition to those, the scaling-up process,
+automatic handling, powder stacking equipment for materials, and processing optimizers
+were also developed [ 12,41–45]. Continuous type of 6 MN SPS press machine incorporated
+a pallet-type automatic conveyor system manufactured by Sinter land Inc. (Nagaoka,
+Niigata, Japan) and a single head type of 8 MN SPS with a 150,000 A power supply
+manufactured by Thermal Technology LLC (Santa Rosa, California, USA) are largest SPS
+apparatus in the world at present.
+Ceramics  2021 , 4 FOR PEER REVIEW  14 
+ 
+ production -type SPS machine systems have been developed: (1) multi -head SPS systems, 
+(2) batch -type SPS systems, (3)  continuous tunnel -type SPS systems, (4) ro tary-type SPS 
+systems, and (5) shuttle - type SPS systems. In addition to those, the scaling -up process, 
+automatic handling, powder stacking equipment for materials, and processing optimizers 
+were also developed  [12,41–45]. Continuous type of 6 MN SPS press  machine incorpo-
+rated a pallet -type automatic conveyor system manufactured by Sinter land Inc. (Na-
+gaoka, Niigata, Japan) and a single head type of 8 MN SPS with a 150,000 A power supply 
+manufactured by Thermal Technology LLC (Santa Rosa, California, USA) a re largest SPS 
+apparatus in the world at present.  
+  
+(a) (b) 
+  
+(c) (d) Tunnel -type automatic SPS production system  
+          
+     (e) 3-chamber tunnel system concept  
+of continuous SPS apparatus                                                                                  
+ 
+ 
+  IN-LET Pre-heating  
+Chamber 
+with press  
+ OUT-LET SPS Sintering  
+Chamber  
+with press  Cooling  
+Chamber  
+with press  SPS System Controller  
+Hydraulic system  Work deck  
+Electrode system  Work deck  VacuumSystem  
+Controller  
+Fore Loader  Back  Loader  Inside  
+Built-in automatic convayer   
+for 3-chamber s 
+Batch -type Large -size SPS System  
+(Max. pressure 3 MN/pulse current 30,000 A ) 
+Multi -head SPS System (two multi -type)  
+Batch -type SPS production system with 
+automatic materials handling robot   
+ 
+(f) Inside of SPS chamber and 
+pallet -type automatic conveye r  
+ 
+Figure 17. Typical examples of automated production type SPS systems: ( a) Batch-type large-size SPS System (max. pressure
+3 MN/pulse current 30,000 A); ( b) Multi-head SPS System (two multi-type); ( c) Batch-type SPS production System with
+automatic materials handling robot; ( d) Overview of the world’s largest semi-tunnel-type automatic SPS production systems:
+5th generation large 3-chamber continuous type SPS production system (max. pressure 6 MN SPS machine incorporated a
+pallet-type special conveyer with invertor type max. pulse current 40,000 A DC pulse generator)/ manufacturer: Sinter Land
+Inc./Japan); ( e) 3-chamber tunnel system concept of continuous SPS apparatus; ( f) Inside of SPS chamber and pallet-type
+automatic conveyer.
+Ceramics 2021 ,4 174
+4. Typical Example of SPS Phenomena on Ceramics Materials
+In past research on SPS, nanophase sintering [ 46], preferential orientation on TiO 2
+anatase [ 32], and single crystal fabrication, etc., [ 23,47] are typical unique SPS effects. The
+following are basic SPS effects examples.
+4.1. SiC with Al 2O3/Yb 2O3Consolidated by SPS and Its Mechanical Properties
+Rapid sintering is one of the remarkable futures of SPS. In order to clarify the advan-
+tages and mechanism of the SPS method, it was examined on a monolithic ceramic material
+containing additives. As starting powder materials, 0.28 m-SiC with 5 mass%Al 2O3/3
+mass%Yb 2O3powder was used. Densiﬁcation behavior and mechanical properties of SPS-
+consolidated SiC were compared with those of hot-pressed SiC. Figure 18 shows that nearly
+full densiﬁcation was attained at about 2023 K for SPS-consolidated SiC and about 2173 K
+for hot-pressed SiC. In Figures 19–21, the optimal bending strength, Vickers hardness,
+and fracture toughness (not shown) of SPS-consolidated SiC were 720 MPa, 25 GPa, and
+4.0 MPam1/2, respectively, and these values were higher than those ( 640 MPa , 23.5 GPa
+and 3.5 MPam1/2) of hot-pressed SiC, respectively, indicating that SPS consolidation can
+improve the bending strength without degradation of fracture toughness. Pressurization
+shows a positive effect on the densiﬁcation enhancement as shown in Figure 21. From XRD
+and SEM (Figures 22 and 23) and Raman scattering analysis (not shown), it is suggested
+that a 3C-type disordered structure is preserved in the SPS-consolidated SiC and the im-
+provement of the bending strength without degradation of fracture toughness is attained
+by the preservation of the 3C-type disordered structure as SPS effect, even enhancement of
+grain growth of SPSed SiC was larger [48]. When different additives of Al 2O3/Y2O3were
+used, the SPSed SiC compact had shown a similar tendency as the SPS effect [49].
+Ceramics  2021 , 4 FOR PEER REVIEW  15 
+ 
+ Figure 17. Typical examples of automated production type SPS systems: ( a) Batch -type large -size SPS System (max. pressure 3 
+MN/pulse current 30,000 A); (b) Multi -head SPS System (two multi -type);  (c) Batch -type SPS production System with automatic 
+materials handling robot; ( d) Overview of the world’s largest semi -tunnel -type automatic SPS production systems: 5th generation 
+large 3 -chamber continuous type SPS production syst em (max. pressure 6 MN SPS machine incorporated a pallet -type special 
+conveyer with invertor type max. pulse current 40,000 A DC pulse generator)/ manufacturer: Sinter Land Inc./Japan); (e) 3-chamber 
+tunnel system concept of continuous SPS apparatus; ( f) Inside of SPS chamber and pallet -type automatic conveyer.  
+4. Typical Example of SPS Phenomena on Ceramics Materials  
+In past research on SPS, nanophase sintering [46], preferential orientation on TiO 2 
+anatase [32], and single crystal fabrication, etc., [23 ,47] are typical unique SPS effects. The 
+following are basic SPS effects examples.  
+4.1. SiC with Al 2O3/Yb 2O3 Consolidated by SPS and Its Mechanical Properties  
+Rapid sintering is one of the remarkable futures of SPS. In order to clarify the ad-
+vantages and m echanism of the SPS method, it was examined on a monolithic ceramic 
+material containing additives. As starting powder materials, 0.28 μm β-SiC with 5 
+mass%Al 2O3/3 mass%Yb 2O3 powder was used. Densification behavior and mechanical 
+properties of SPS -consolida ted SiC were compared with those of hot -pressed SiC. Figure 
+18 shows that nearly full densification was attained at about 2023 K for SPS -consolidated 
+SiC and about 2173 K for hot -pressed SiC. In Figures 19 –21, the optimal bending strength, 
+Vickers hardness , and fracture to ughness (not shown) of SPS -consolidated SiC were 72 0 MPa, 
+25 GPa, and 4.0 MPa ･m1/2, respectively, and these values were higher than those (640 MPa, 
+23.5 GPa and 3.5 MPa· m1/2) of hot -pressed SiC, respectively, indicating that SPS consolidation 
+can improve the bending strength without degradation of fracture toughness. Pressurization 
+shows a positive effect on the densification enhancement as shown in Figure 21. From XRD 
+and SEM (Figures 22 and 23) and Ra man scattering analysis (not  shown), it is suggested that 
+a 3C-type disordered structure is preserved in the SPS -consolidated SiC and the improvement 
+of the bending strength without degradation of fracture toughness is attained by the preser-
+vation of the 3C -type disordered structure as SPS effect, even enhancement of grain growth of 
+SPSed SiC was larger [48]. When different additives of Al 2O3/Y2O3 were used, the SPSed SiC 
+compact had shown a similar tendency as the SPS effect [49].  
+ 
+Figure 18. Dependence of relative density on the si ntering temperature in the SPS - and HP -consol-
+idated SiCs.  
+Figure 18. Dependence of relative density on the sintering temperature in the SPS- and HP-
+consolidated SiCs.
+Ceramics  2021 , 4 FOR PEER REVIEW  16 
+ 
+  
+Figure 19. Dependence of bending strength on the sintering temperature in the SPS - and HP -con-
+solidated SiCs.  
+ 
+Figure 20. Dependence of Vickers hardness on the sintering temperature in the SPS - and HP -con-
+solidated SiCs.  
+ 
+Figure 21. Dependence of relative density on applied pressure in the SPS -and HP -consolidated 
+SiCs.  
+  
+Figure 19. Dependence of bending strength on the sintering temperature in the SPS- and HP-
+consolidated SiCs.
+Ceramics 2021 ,4 175
+Ceramics  2021 , 4 FOR PEER REVIEW  16 
+ 
+  
+Figure 19. Dependence of bending strength on the sintering temperature in the SPS - and HP -con-
+solidated SiCs.  
+ 
+Figure 20. Dependence of Vickers hardness on the sintering temperature in the SPS - and HP -con-
+solidated SiCs.  
+ 
+Figure 21. Dependence of relative density on applied pressure in the SPS -and HP -consolidated 
+SiCs.  
+  
+Figure 20. Dependence of Vickers hardness on the sintering temperature in the SPS- and HP-
+consolidated SiCs.
+Ceramics  2021 , 4 FOR PEER REVIEW  16 
+ 
+  
+Figure 19. Dependence of bending strength on the sintering temperature in the SPS - and HP -con-
+solidated SiCs.  
+ 
+Figure 20. Dependence of Vickers hardness on the sintering temperature in the SPS - and HP -con-
+solidated SiCs.  
+ 
+Figure 21. Dependence of relative density on applied pressure in the SPS -and HP -consolidated 
+SiCs.  
+  
+Figure 21. Dependence of relative density on applied pressure in the SPS-and HP-consolidated SiCs.
+Ceramics  2021 , 4 FOR PEER REVIEW  17 
+ 
+  
+Figure 22. XRD patterns obtained from raw powder, SPS-and HP -SiCs.  
+ 
+  
+(a) (b) 
+Figure 23. SEM photos of etched surfaces: ( a) SPS -consolidated SiC (2073 K, 30 MPa); ( b) HP -consolidated SiC (2273 K, 30 
+MPa).  
+4.2. Consolidation of Nano -Al2O3, Phase Transformation, and Grain Growth  
+It is known that the SPS  future is to provide microstructure -controlled sintering.  The 
+structural tailoring effect in SPS processing was verified in the consolidation of alumina. 
+The capability of SPS processing for the generation of dense nanostructures was investi-
+gated by conso lidating γ-alumina nano -powder and γ-alumina powders. Up to the pre-
+sent time, SPS consolidation of γ-alumina has been performed for various purposes such 
+as the attainment of high bending strength [50] and the estimation of microstructure in-
+homogeneity [51 ], and the relation between process factors and densification behavior 
+[24]. Further, generation of nano -structure due to suppression of grain growth has been 
+indicated in γ-alumina SPS -consolidated at very rapid heating conditions [52,53]. Here, it 
+is sho wn that the formation of nano -structured dense alumina is possible in conventional 
+SPS conditions by using nano γ-alumina powder. In this study, firstly, the γ-Al2O3 powder 
+particle size of 37 nm, γ-alumina of 0.2 and 0.5 μm were consolidated by SPS method  at a 
+heating rate of 160 –197 K/min under the pressure conditions of 49 MPa or 690 MPa. Rela-
+tive density and powder grain size against the consolidating temperature are shown in 
+Table 3. In Figure 24, the γ-alumina was fully densified at 1673 K under the p ressurizing 
+condition of 49 MPa, while γ-alumina full densification was attained at 1773 K. When the 
+pressure increased to 690 MPa (Figure 25), nano -structured 98% dense alumina with a 
+grain size less than 500 nm was obtained at the conditions of 1173 K. F igure 26 shows the 
+phase transformation of γ-Al2O3 prepared at 1173 –1473 K under 49 MPa.  
+  
+Figure 22. XRD patterns obtained from raw powder, SPS-and HP-SiCs.
+Ceramics 2021 ,4 176
+Ceramics  2021 , 4 FOR PEER REVIEW  17 
+ 
+  
+Figure 22. XRD patterns obtained from raw powder, SPS-and HP -SiCs.  
+ 
+  
+(a) (b) 
+Figure 23. SEM photos of etched surfaces: ( a) SPS -consolidated SiC (2073 K, 30 MPa); ( b) HP -consolidated SiC (2273 K, 30 
+MPa).  
+4.2. Consolidation of Nano -Al2O3, Phase Transformation, and Grain Growth  
+It is known that the SPS  future is to provide microstructure -controlled sintering.  The 
+structural tailoring effect in SPS processing was verified in the consolidation of alumina. 
+The capability of SPS processing for the generation of dense nanostructures was investi-
+gated by conso lidating γ-alumina nano -powder and γ-alumina powders. Up to the pre-
+sent time, SPS consolidation of γ-alumina has been performed for various purposes such 
+as the attainment of high bending strength [50] and the estimation of microstructure in-
+homogeneity [51 ], and the relation between process factors and densification behavior 
+[24]. Further, generation of nano -structure due to suppression of grain growth has been 
+indicated in γ-alumina SPS -consolidated at very rapid heating conditions [52,53]. Here, it 
+is sho wn that the formation of nano -structured dense alumina is possible in conventional 
+SPS conditions by using nano γ-alumina powder. In this study, firstly, the γ-Al2O3 powder 
+particle size of 37 nm, γ-alumina of 0.2 and 0.5 μm were consolidated by SPS method  at a 
+heating rate of 160 –197 K/min under the pressure conditions of 49 MPa or 690 MPa. Rela-
+tive density and powder grain size against the consolidating temperature are shown in 
+Table 3. In Figure 24, the γ-alumina was fully densified at 1673 K under the p ressurizing 
+condition of 49 MPa, while γ-alumina full densification was attained at 1773 K. When the 
+pressure increased to 690 MPa (Figure 25), nano -structured 98% dense alumina with a 
+grain size less than 500 nm was obtained at the conditions of 1173 K. F igure 26 shows the 
+phase transformation of γ-Al2O3 prepared at 1173 –1473 K under 49 MPa.  
+  
+Figure 23. SEM photos of etched surfaces: ( a) SPS-consolidated SiC (2073 K, 30 MPa); ( b) HP-
+consolidated SiC (2273 K, 30 MPa).
+4.2. Consolidation of Nano-Al 2O3, Phase Transformation, and Grain Growth
+It is known that the SPS future is to provide microstructure-controlled sintering. The
+structural tailoring effect in SPS processing was veriﬁed in the consolidation of alumina.
+The capability of SPS processing for the generation of dense nanostructures was investi-
+gated by consolidating -alumina nano-powder and -alumina powders. Up to the present
+time, SPS consolidation of -alumina has been performed for various purposes such as the
+attainment of high bending strength [ 50] and the estimation of microstructure inhomogene-
+ity [51], and the relation between process factors and densiﬁcation behavior [ 24]. Further,
+generation of nano-structure due to suppression of grain growth has been indicated in
+-alumina SPS-consolidated at very rapid heating conditions [ 52,53]. Here, it is shown that
+the formation of nano-structured dense alumina is possible in conventional SPS conditions
+by using nano -alumina powder. In this study, ﬁrstly, the -Al2O3powder particle size of
+37 nm, -alumina of 0.2 and 0.5 m were consolidated by SPS method at a heating rate of
+160–197 K/min under the pressure conditions of 49 MPa or 690 MPa. Relative density and
+powder grain size against the consolidating temperature are shown in Table 3. In Figure 24,
+the-alumina was fully densiﬁed at 1673 K under the pressurizing condition of 49 MPa,
+while -alumina full densiﬁcation was attained at 1773 K. When the pressure increased
+to 690 MPa (Figure 25), nano-structured 98% dense alumina with a grain size less than
+500 nm was obtained at the conditions of 1173 K. Figure 26 shows the phase transformation
+of-Al2O3prepared at 1173–1473 K under 49 MPa.
+Ceramics  2021 , 4 FOR PEER REVIEW  18 
+ 
+ Table 3. SPSs entering conditions of Alumina.  
+Al2O3  
+Starting  
+Powder  
+Materials  SPS  
+Sintering  
+Pressure  
+(MPa)  SPS 
+Sintering  
+Temperature  
+(K) Sintering  
+Holding  
+Time  
+(s) Sintering  
+Heating -up  
+Time  
+(s) 
+γ-Al2O3 49 1173  0 60 
+1273  0 60 
+1373  0 60 
+1473  0 60 
+60 540 
+600 540 
+1573  0 60 
+60 540 
+600 540 
+1673  0 60 
+60 540 
+600 540 
+1773  0 60 
+60 540 
+600 540 
+690 873 180 600 
+923 180 600 
+973 180 600 
+1073  180 600 
+1173  180 600 
+α-Al2O3 
+(0.5 μm) 
+(0.2 μm) 49 1473  60 540 
+1573  60 540 
+1673  60 540 
+1773  60 540 
+ 
+Figure 24. Change of density as a function of temperature under 49 MPa.  
+Figure 24. Change of density as a function of temperature under 49 MPa.
+Ceramics  2021 , 4 FOR PEER REVIEW  19 
+ 
+  
+Figure 25. Change of density as a function of temperature at 690 MPa.  
+ 
+Figure 26. XRD patterns of γ -Al2O3 prepared at 1173 –1473 K under 49 MPa.  
+As shown in Figures 25 and 27, it was found that density decreased at 973 K due to 
+phase change to δ and θ-phase. Under the high pressure of 690 MPa, the sintering under-
+went nearly full densification of γ-alumina at 600 K, a lower temperature [54]. Secondar-
+ily, when -alumina powder with a grain size of 100 nm used, a consolidation by SPS 
+method performed at th e heating rate of 123 K/min under the pressurizing conditions of 
+30 MPa or 100 MPa shown in Figure 28. Nano -structured dense alumina with a grain size 
+less than 300 nm, 99.18%TD was synthesized under the conditions of 1423 K and 100 MPa.  
+At the same, 1423 K with 30 MPa, the sintered one reached 86.9% TD. To obtain a 98.3% 
+TD-dense alumina compact with 30 MPa, a higher temperature of 1473 K was required. 
+In Figure 28, fractured surfaces of FE -SEM , it is indicated that the difference in the applied 
+pressure a t the consolidation temperature of 1423 K drastically changes the microstructure 
+in the SPS -consolidated -Al2O3. That is, full densification and nano -structure can be at-
+tained by SPS consolidation when the preferable pressurizing condition is selected wit h-
+out selecting such a high heating rate. The heating rate is more important for the synthesis 
+of a dense nano -structure and highly transparent alumina, though applied pressure is also 
+correlated with the generation of the structural tailoring.  The findings  suggest that it is 
+important to select an optimum combination between SPS parameters and heating rate 
+that is delicately effective for generating new micro/nano -structures in the SPS -consoli-
+dated ceramics [55]. High -temperature short -period SPS sintering is expected to provide 
+almost all ceramic materials with new characteristics and sintered effects that are different 
+from those obtained by the HP and HIP processes. On Al 2O3, Nygren, et al. investigated 
+and reported detailed SPS effects including grain gr owth and SPS sintering conditions 
+[24].  
+Figure 25. Change of density as a function of temperature at 690 MPa.
+Ceramics 2021 ,4 177
+Ceramics  2021 , 4 FOR PEER REVIEW  19 
+ 
+  
+Figure 25. Change of density as a function of temperature at 690 MPa.  
+ 
+Figure 26. XRD patterns of γ -Al2O3 prepared at 1173 –1473 K under 49 MPa.  
+As shown in Figures 25 and 27, it was found that density decreased at 973 K due to 
+phase change to δ and θ-phase. Under the high pressure of 690 MPa, the sintering under-
+went nearly full densification of γ-alumina at 600 K, a lower temperature [54]. Secondar-
+ily, when -alumina powder with a grain size of 100 nm used, a consolidation by SPS 
+method performed at th e heating rate of 123 K/min under the pressurizing conditions of 
+30 MPa or 100 MPa shown in Figure 28. Nano -structured dense alumina with a grain size 
+less than 300 nm, 99.18%TD was synthesized under the conditions of 1423 K and 100 MPa.  
+At the same, 1423 K with 30 MPa, the sintered one reached 86.9% TD. To obtain a 98.3% 
+TD-dense alumina compact with 30 MPa, a higher temperature of 1473 K was required. 
+In Figure 28, fractured surfaces of FE -SEM , it is indicated that the difference in the applied 
+pressure a t the consolidation temperature of 1423 K drastically changes the microstructure 
+in the SPS -consolidated -Al2O3. That is, full densification and nano -structure can be at-
+tained by SPS consolidation when the preferable pressurizing condition is selected wit h-
+out selecting such a high heating rate. The heating rate is more important for the synthesis 
+of a dense nano -structure and highly transparent alumina, though applied pressure is also 
+correlated with the generation of the structural tailoring.  The findings  suggest that it is 
+important to select an optimum combination between SPS parameters and heating rate 
+that is delicately effective for generating new micro/nano -structures in the SPS -consoli-
+dated ceramics [55]. High -temperature short -period SPS sintering is expected to provide 
+almost all ceramic materials with new characteristics and sintered effects that are different 
+from those obtained by the HP and HIP processes. On Al 2O3, Nygren, et al. investigated 
+and reported detailed SPS effects including grain gr owth and SPS sintering conditions 
+[24].  
+Figure 26. XRD patterns of -Al2O3prepared at 1173–1473 K under 49 MPa.
+Table 3. SPSs entering conditions of Alumina.
+Al2O3
+Starting
+Powder
+MaterialsSPS
+Sintering
+Pressure
+(MPa)SPS
+Sintering
+Temperature
+(K)Sintering
+Holding Time
+(s)Sintering
+Heating-Up
+Time
+(s)
+-Al2O3491173 0 60
+1273 0 60
+1373 0 60
+14730 60
+60 540
+600 540
+15730 60
+60 540
+600 540
+16730 60
+60 540
+600 540
+17730 60
+60 540
+600 540
+690873 180 600
+923 180 600
+973 180 600
+1073 180 600
+1173 180 600
+-Al2O3
+(0.5m)
+(0.2m)491473 60 540
+1573 60 540
+1673 60 540
+1773 60 540
+As shown in Figures 25 and 27, it was found that density decreased at 973 K due
+to phase change to and-phase. Under the high pressure of 690 MPa, the sintering
+underwent nearly full densiﬁcation of -alumina at 600 K, a lower temperature [ 54].
+Secondarily, when -alumina powder with a grain size of 100 nm used, a consolidation by
+SPS method performed at the heating rate of 123 K/min under the pressurizing conditions
+Ceramics 2021 ,4 178
+of 30 MPa or 100 MPa shown in Figure 28. Nano-structured dense alumina with a grain
+size less than 300 nm, 99.18%TD was synthesized under the conditions of 1423 K and
+100 MPa . At the same, 1423 K with 30 MPa, the sintered one reached 86.9% TD. To obtain
+a 98.3% TD-dense alumina compact with 30 MPa, a higher temperature of 1473 K was
+required. In Figure 28, fractured surfaces of FE-SEM, it is indicated that the difference
+in the applied pressure at the consolidation temperature of 1423 K drastically changes
+the microstructure in the SPS-consolidated -Al2O3. That is, full densiﬁcation and nano-
+structure can be attained by SPS consolidation when the preferable pressurizing condition
+is selected without selecting such a high heating rate. The heating rate is more important
+for the synthesis of a dense nano-structure and highly transparent alumina, though applied
+pressure is also correlated with the generation of the structural tailoring. The ﬁndings
+suggest that it is important to select an optimum combination between SPS parameters and
+heating rate that is delicately effective for generating new micro/nano-structures in the
+SPS-consolidated ceramics [ 55]. High-temperature short-period SPS sintering is expected
+to provide almost all ceramic materials with new characteristics and sintered effects that
+are different from those obtained by the HP and HIP processes. On Al 2O3, Nygren, et al.
+investigated and reported detailed SPS effects including grain growth and SPS sintering
+conditions [24].
+Ceramics  2021 , 4 FOR PEER REVIEW  20 
+ 
+  
+Figure 27. XRD patterns of γ -Al2O3 prepared at 973 –1173 K, under 690 MPa.  
+  
+(a) (b) 
+Figure 28. FE-SEM micrograph of -Al2O3 prepared at 1423/1473 K, under 30 and 100 MPa: ( a) 100 MPa, 1423 K, 99.18% 
+TD; ( b) 30 MPa, 1473 K, 98.3% TD.  
+4.3. Examples of Nano Structural Ceramic Materials  
+BaTiO 3 ceramics are a well -known ferroelectric material with a high permittivity at 
+room temperature and providing various industrial applications, for instance, the thermis-
+tor, multilayer capacitor, and optic devices, etc.  
+Takeuchi et al. prepared dense BaTiO 3 ceramics consisting of sub -micrometer grains 
+using the SPS process [56]. As starting powder, a material of 100 –500 nm size was used, under 
+39 MPa pressure, 1000 –1200 °C of SPS sintering temperature with 5 min holding time, more 
+than 95% of theoretical density was obtained. The average grain size of the SPSed pellet was 
+less than 800 nm. Compared with the conventional hot press process on the same starting 
+powder, due to min imized grain growth and finer than HPed BaTiO 3, SPSed BaTiO 3 achieved 
+a much better permittivity of 7000 at 1 kHz at room temperature (Figure 29).  
+  
+Figure 27. XRD patterns of -Al2O3prepared at 973–1173 K, under 690 MPa.
+Ceramics  2021 , 4 FOR PEER REVIEW  20 
+ 
+  
+Figure 27. XRD patterns of γ -Al2O3 prepared at 973 –1173 K, under 690 MPa.  
+  
+(a) (b) 
+Figure 28. FE-SEM micrograph of -Al2O3 prepared at 1423/1473 K, under 30 and 100 MPa: ( a) 100 MPa, 1423 K, 99.18% 
+TD; ( b) 30 MPa, 1473 K, 98.3% TD.  
+4.3. Examples of Nano Structural Ceramic Materials  
+BaTiO 3 ceramics are a well -known ferroelectric material with a high permittivity at 
+room temperature and providing various industrial applications, for instance, the thermis-
+tor, multilayer capacitor, and optic devices, etc.  
+Takeuchi et al. prepared dense BaTiO 3 ceramics consisting of sub -micrometer grains 
+using the SPS process [56]. As starting powder, a material of 100 –500 nm size was used, under 
+39 MPa pressure, 1000 –1200 °C of SPS sintering temperature with 5 min holding time, more 
+than 95% of theoretical density was obtained. The average grain size of the SPSed pellet was 
+less than 800 nm. Compared with the conventional hot press process on the same starting 
+powder, due to min imized grain growth and finer than HPed BaTiO 3, SPSed BaTiO 3 achieved 
+a much better permittivity of 7000 at 1 kHz at room temperature (Figure 29).  
+  
+Figure 28. FE-SEM micrograph of -Al2O3prepared at 1423/1473 K, under 30 and 100 MPa:
+(a) 100 MPa, 1423 K, 99.18% TD; ( b) 30 MPa, 1473 K, 98.3% TD.
+4.3. Examples of Nano Structural Ceramic Materials
+BaTiO 3ceramics are a well-known ferroelectric material with a high permittivity at
+room temperature and providing various industrial applications, for instance, the thermis-
+tor, multilayer capacitor, and optic devices, etc.
+Takeuchi et al. prepared dense BaTiO 3ceramics consisting of sub-micrometer grains
+using the SPS process [ 56]. As starting powder, a material of 100–500 nm size was used,
+under 39 MPa pressure, 1000–1200C of SPS sintering temperature with 5 min holding
+Ceramics 2021 ,4 179
+time, more than 95% of theoretical density was obtained. The average grain size of the
+SPSed pellet was less than 800 nm. Compared with the conventional hot press process on
+the same starting powder, due to minimized grain growth and ﬁner than HPed BaTiO 3,
+SPSed BaTiO 3achieved a much better permittivity of 7000 at 1 kHz at room temperature
+(Figure 29).
+Ceramics  2021 , 4 FOR PEER REVIEW  21 
+ 
+  
+Figure 29. Temperature dependence of permittivity at 1 kHz for SPS and conventional hot press-
+ing (CH) on BaTiO 3 pellets.  
+Anselmi -Tamburini, Garay and, Munir prepared and reported nano oxide ceramics 
+of dense ZrO 2 and CeO 2 with grain sizes approaching 10 nm, applying a high -pressure 
+method up to 1 GPa using a special SPS sintering die and punches assembly as s hown in 
+Figure 30. A sample 5 mm in diameter and 1 –3 mm thick, starting powder grain size 7 –8 
+nm, under a vacuum condition, up to 1 GPa and holding pressure 530 –610 MPa at 625 –
+850 °C, attained over 98% relative density with minimized grain growth of 11 –18 nm grain 
+size sintered compacts [57].  
+ 
+Figure 30. Schematic of high pressure die & punches assembly (1. internal smaller graphite die, 2. 
+outer graphite die, 3. two binderless WC dies, 4. SiC punch plunger, 5. outer graphite punches).  
+Ohyanagi, et al. als o researched pure (no additives) nano SiC consolidation using 
+MA powder. A starting powder size of 30 nm was used, applying 40 MPa, SPS sintering 
+temperature 1700 ° C, and heating rate 180 °C/min, holding time from 0 to 30 min, speci-
+men size of 19 mm diamet er, 5 mm thick, R.D 98% of dense SiC with an approximate grain 
+size of 100 nm was obtained [58]. Comparing to commercially available CVD 30 nm SiC 
+powder material, this result was extremely lower sintering temperature. They found a 
+disorder -order transform ation effect on MA -SiC powder material. Presently, it is possible 
+to prepare pure SiC compact R.D 99.4%with minimized grain growth and obtained 
+Hv2380 hardness (refer to Figure 6).  
+A nano -microstructure controlled sintering method is a major key advantage of the 
+SPS sintering technique. Many nanophase ceramics, ceramics composite material research 
+work has demonstrated this during past ten to fifteen years. Further, performing easy 
+solid -phase sintering effects is one of the SPS features that allow pure nan o-WC powder 
+Figure 29. Temperature dependence of permittivity at 1 kHz for SPS and conventional hot pressing
+(CH) on BaTiO 3pellets.
+Anselmi-Tamburini, Garay and, Munir prepared and reported nano oxide ceramics
+of dense ZrO 2and CeO 2with grain sizes approaching 10 nm, applying a high-pressure
+method up to 1 GPa using a special SPS sintering die and punches assembly as shown
+in Figure 30. A sample 5 mm in diameter and 1–3 mm thick, starting powder grain size
+7–8 nm , under a vacuum condition, up to 1 GPa and holding pressure 530–610 MPa at
+625–850C, attained over 98% relative density with minimized grain growth of 11–18 nm
+grain size sintered compacts [57].
+Ceramics 2021 , 4 FOR PEER REVIEW 21 
+Figure 29. Temperature dependence of permittivity at 1 kHz for SPS and conventional hot press-
+ing (CH) on BaTiO 3 pellets. 
+Anselmi-Tamburini, Garay and, Munir prepared and reported nano oxide ceramics 
+of dense ZrO 2 and CeO 2 with grain sizes approaching 10 nm, applying a high-pressure 
+method up to 1 GPa using a special SPS sintering die and punches assembly as shown in 
+Figure 30. A sample 5 mm in diameter and 1 –3 mm thick, starting powder grain size 7 –8 
+nm, under a vacuum condition, up to 1 GPa and holding pressure 530 –610 MPa at 625 –
+850 °C, attained over 98% relative density with minimized grain growth of 11 –18 nm grain 
+size sintered compacts [57]. 
+Figure 30. Schematic of high pressure die & punches assembly (1. internal smaller graphite die, 2. 
+outer graphite die, 3. two binderless WC dies, 4. SiC punch plunger, 5. outer graphite punches).
+Ohyanagi, et al. also researched pure (no additives) nano SiC consolidation using 
+MA powder. A starting powder size of 30 nm was used, applying 40 MPa, SPS sintering 
+temperature 1700 ° C, and heating rate 180 °C/min, holding time from 0 to 30 min, speci-
+men size of 19 mm diameter, 5 mm thick, R.D 98% of dense SiC with an approximate grain 
+size of 100 nm was obtained [58]. Comparing to commercially available CVD 30 nm SiC 
+powder material, this result was extremely lower sintering temperature. They found a 
+disorder-order transformation effect on MA-SiC powder material. Presently, it is possible 
+to prepare pure SiC compact R.D 99.4%with minimized grain growth and obtained 
+Hv2380 hardness (refer to Figure 6). 
+A nano-microstructure controlled sintering method is a major key advantage of the 
+SPS sintering technique. Many nanophase ceramics, ceramics composite material research 
+work has demonstrated this during past ten to fifteen years. Further, performing easy 
+solid-phase sintering effects is one of the SPS features that allow pure nano-WC powder 
+Figure 30. Schematic of high pressure die & punches assembly (1. internal smaller graphite die,
+2. outer graphite die, 3. two binderless WC dies, 4. SiC punch plunger, 5. outer graphite punches).
+Ohyanagi, et al. also researched pure (no additives) nano SiC consolidation using
+MA powder. A starting powder size of 30 nm was used, applying 40 MPa, SPS sintering
+temperature 1700C, and heating rate 180C/min, holding time from 0 to 30 min, specimen
+size of 19 mm diameter, 5 mm thick, R.D 98% of dense SiC with an approximate grain
+size of 100 nm was obtained [ 58]. Comparing to commercially available CVD 30 nm SiC
+powder material, this result was extremely lower sintering temperature. They found a
+disorder-order transformation effect on MA-SiC powder material. Presently, it is possible
+to prepare pure SiC compact R.D 99.4%with minimized grain growth and obtained Hv2380
+hardness (refer to Figure 6).
+Ceramics 2021 ,4 180
+A nano-microstructure controlled sintering method is a major key advantage of the
+SPS sintering technique. Many nanophase ceramics, ceramics composite material research
+work has demonstrated this during past ten to ﬁfteen years. Further, performing easy
+solid-phase sintering effects is one of the SPS features that allow pure nano-WC powder
+to be sintered at 99–100% relative density and has successfully been commercializing in
+optical equipment industry for the various glass lens mold and die applications to date.
+4.4. Examples of Synthesized Functionally Graded Materials (FGMs) by SPS
+SPS has been used successfully to synthesize a wide range of bulk FGM materi-
+als with three to eight (or up to 19) intermediate mixed layers utilizing unique a SPS
+temperature gradient sintering method. FGMs are widely recognized as “dream-like
+advanced new materials”. For instance, multi-layered ceramic-metal system FGMs rep-
+resent one material having different characteristics. This concept originated in Japan in
+1984. Figure 31 shows typical examples of bulk FGMs compacts synthesized by SPS. From
+the left, a ZrO 2(3Y)/SUS stainless steel compact with 6 interlayers, a ZrO 2(3Y)/nickel
+compact with 7 interlayers, a copper/stainless steel (SUS) compact with 5 interlayers, an
+aluminum/polyimide compact with 3 interlayers, and on the right, an Al 2O3/titanium
+compact with 3 interlayers. Full density and no micro-cracks were detected in the sintered
+compacts obtained by the SPS process. All were sintered in ten to twenty-ﬁve minutes
+heating up and keeping time, and a diameter of 20–50 mm after the start of the process.
+Various combinations of FGMs systems of ZrO 2/SUS (stainless steel), ZrO 2/TiAl, ZrO 2/Ni,
+Al2O3/SUS, Al 2O3/Ti, Al 2O3/Ti-6Al-4V , HAP/Ti, TiN/HAP , WC/SUS, WC/Co, WC/Ni,
+Cu/SUS, SiO 2glass/SUS, Al/polyimide resin, Cu/phenol resin, and Cu/polyimide resin
+materials, etc., were prepared [ 59–65]. Figure 32 shows a schematic illustration of SPS
+temperature gradient die assembly and an example of multi-layered ZrO 2(3Y)/SUS stain-
+less steel FGMs compact which contains a 3 mol% yttrium partially stabilized zirconia
+(PSZ) powder, SUS410L stainless steel (SUS) powder, and mixed powders of the two as
+intermediate layers with different volume fractions. The FGM powder was stacked in a
+graphite temperature-gradient die of 20 mm internal diameter. The SUS powder has an
+average particle size of 9 m while the PSZ powder consists of granulated particles with an
+average particle size of 50 m (its crystalline size is 350 Å). Sintering pressures used were
+20 to 40 MPa, SPS temperatures of 1243–1293 K, with a temperature rise rate of 50 K/min .
+measured near the SUS layer [60].
+Ceramics  2021 , 4 FOR PEER REVIEW  22 
+ 
+ to be sintered at 99 –100% relative density and has successfully been commercializing in 
+optical equipment industry for the various glass lens mold and die applications to date.  
+4.4. Examples of Synthesized Functionally Graded Materials (FGMs) by SPS  
+SPS has been used successfully to synthesize a wide range of bulk FGM materials 
+with three to eight (or up to 19) intermediate mixed layers utilizing unique a SPS temper-
+ature gradient sintering method. FGMs are widely recognized as “dream -like advan ced 
+new materials”. For instance, multi -layered ceramic -metal system FGMs represent one 
+material having different characteristics. This concept originated in Japan in 1984. Figure 
+31 shows typical examples of bulk FGMs compacts synthesized by SPS. From the  left, a 
+ZrO 2(3Y)/SUS stainless steel compact with 6 interlayers, a ZrO 2(3Y)/nickel compact with 
+7 interlayers, a copper/stainless steel (SUS) compact with 5 interlayers, an aluminum/pol-
+yimide compact with 3 interlayers, and on the right, an Al 2O3/titanium  compact with 3 
+interlayers. Full density and no micro -cracks were detected in the sintered compacts ob-
+tained by the SPS process. All were sintered in ten to twenty -five minutes heating up and 
+keeping time, and a diameter of 20 –50 mm after the start of the  process. Various combi-
+nations of FGMs systems of ZrO 2/SUS (stainless steel), ZrO 2/TiAl, ZrO 2/Ni, Al 2O3/SUS, 
+Al2O3/Ti, Al 2O3/Ti-6Al-4V, HAP/Ti, TiN/HAP, WC/SUS, WC/Co, WC/Ni, Cu/SUS, 
+SiO 2glass/SUS, Al/polyimide resin, Cu/phenol resin, and Cu/polyimide resi n materials, 
+etc., were prepared [59 –65]. Figure 32 shows a s chematic illustration  of SPS temperature 
+gradient die assembly and an example of multi -layered ZrO 2(3Y)/SUS stainless steel 
+FGMs compact which contains a 3 mol% yttrium partially stabilized zirco nia (PSZ) pow-
+der, SUS410L stainless steel (SUS) powder, and mixed powders of the two as intermediate 
+layers with different volume fractions. The FGM powder was stacked in a graphite tem-
+perature -gradient die of 20 mm internal diameter. The SUS powder has an  average parti-
+cle size of 9 μm while the PSZ powder consists of granulated particles with an average 
+particle size of 50 μm (its crystalline size is 350 Å ). Sintering pressures used were 20 to 40 
+MPa, SPS temperatures of 1243 –1293 K, with a temperature ris e rate of 50 K/min. meas-
+ured near the SUS layer [60].  
+ 
+Figure 31. Typical examples of bulk FGMs.  
+Figure 31. Typical examples of bulk FGMs.
+Ceramics 2021 ,4 181
+Ceramics  2021 , 4 FOR PEER REVIEW  23 
+ 
+  
+Figure 32. Die and punch assembly for SPS temperature gradient sintering.  
+4.5. 3 -D Near -Net Shape/Net Shape Forming  
+Three -dimensional (3D) near -net shape and/or net shape forming is another SPS ad-
+vantage as an industrial manufacturing process for production cost reduction. Because of 
+a cavity or through -hole die used SPS method, depending on appropriate die material 
+selection and die design, it is possible to provide 3D near -net/net shape sintering. As 
+shown in Figure 33, a healthy dense ceramics -metal system of ZrO 2/Ti/Ti -6Al-4V FGMs 
+can be developed by a combination of 3D and FGMs techniques. This SPSed compact 80 
+mm in diameter has 5 layers consisting of 100% of ZrO 2 top layer, ZrO 2-Ti, Ti, Ti -Al alloy 
+3 interlayers, and 100% of Al alloy layer at the bottom.  The obtained relative density of 
+ZrO2 100% top layer was 99 –100% without any residual pores, cracks, and delaminations.  
+  
+(a) (b) 
+ 
+(c) 
+Figure 33. Example of Φ80 mm large size ZrO 2(3Y)/Ti/Al alloy system FGMs : (a) Cross section of SPSed 3D shaped 
+FGMs specimen; ( b) Outside view of Φ80 mm ZrO 2(3Y)/Ti/Al alloy 3D FGMs; ( c) Dimensions and profile of 3D FGMs.  
+5. Ceramics Applications by SPS  
+5.1. Nanoparticle of Pure WC (Tungsten Carbide) Aspheric Glass Lens Mold  
+The necessity of in -vehicle camera systems, camera devices for monitoring roads, and 
+surveillance cameras are sharply increasing due to upcoming demands under today’s so-
+cial safety ci rcumstances.  The establishment of a cost -effective fabrication method of a 
+high -performance aspheric glass lens for digital cameras is an essential key technology to 
+comply with these recent industrial requirements. Figure 34 is an example of an SPSed com-
+ponent in actual commercial use in the optic industry, which is an aspheric glass lens mold 
+Figure 32. Die and punch assembly for SPS temperature gradient sintering.
+4.5. 3D Near-Net Shape/Net Shape Forming
+Three-dimensional (3D) near-net shape and/or net shape forming is another SPS
+advantage as an industrial manufacturing process for production cost reduction. Because
+of a cavity or through-hole die used SPS method, depending on appropriate die material
+selection and die design, it is possible to provide 3D near-net/net shape sintering. As
+shown in Figure 33, a healthy dense ceramics-metal system of ZrO 2/Ti/Ti-6Al-4V FGMs
+can be developed by a combination of 3D and FGMs techniques. This SPSed compact
+80 mm in diameter has 5 layers consisting of 100% of ZrO 2top layer, ZrO 2-Ti, Ti, Ti-Al alloy
+3 interlayers, and 100% of Al alloy layer at the bottom. The obtained relative density of
+ZrO 2100% top layer was 99–100% without any residual pores, cracks, and delaminations.
+Ceramics  2021 , 4 FOR PEER REVIEW  23 
+ 
+  
+Figure 32. Die and punch assembly for SPS temperature gradient sintering.  
+4.5. 3 -D Near -Net Shape/Net Shape Forming  
+Three -dimensional (3D) near -net shape and/or net shape forming is another SPS ad-
+vantage as an industrial manufacturing process for production cost reduction. Because of 
+a cavity or through -hole die used SPS method, depending on appropriate die material 
+selection and die design, it is possible to provide 3D near -net/net shape sintering. As 
+shown in Figure 33, a healthy dense ceramics -metal system of ZrO 2/Ti/Ti -6Al-4V FGMs 
+can be developed by a combination of 3D and FGMs techniques. This SPSed compact 80 
+mm in diameter has 5 layers consisting of 100% of ZrO 2 top layer, ZrO 2-Ti, Ti, Ti -Al alloy 
+3 interlayers, and 100% of Al alloy layer at the bottom.  The obtained relative density of 
+ZrO2 100% top layer was 99 –100% without any residual pores, cracks, and delaminations.  
+  
+(a) (b) 
+ 
+(c) 
+Figure 33. Example of Φ80 mm large size ZrO 2(3Y)/Ti/Al alloy system FGMs : (a) Cross section of SPSed 3D shaped 
+FGMs specimen; ( b) Outside view of Φ80 mm ZrO 2(3Y)/Ti/Al alloy 3D FGMs; ( c) Dimensions and profile of 3D FGMs.  
+5. Ceramics Applications by SPS  
+5.1. Nanoparticle of Pure WC (Tungsten Carbide) Aspheric Glass Lens Mold  
+The necessity of in -vehicle camera systems, camera devices for monitoring roads, and 
+surveillance cameras are sharply increasing due to upcoming demands under today’s so-
+cial safety ci rcumstances.  The establishment of a cost -effective fabrication method of a 
+high -performance aspheric glass lens for digital cameras is an essential key technology to 
+comply with these recent industrial requirements. Figure 34 is an example of an SPSed com-
+ponent in actual commercial use in the optic industry, which is an aspheric glass lens mold 
+Figure 33. Example of F80 mm large size ZrO 2(3Y)/Ti/Al alloy system FGMs: ( a) Cross section of
+SPSed 3D shaped FGMs specimen; ( b) Outside view of F80 mm ZrO 2(3Y)/Ti/Al alloy 3D FGMs;
+(c) Dimensions and proﬁle of 3D FGMs.
+5. Ceramics Applications by SPS
+5.1. Nanoparticle of Pure WC (Tungsten Carbide) Aspheric Glass Lens Mold
+The necessity of in-vehicle camera systems, camera devices for monitoring roads,
+and surveillance cameras are sharply increasing due to upcoming demands under today’s
+social safety circumstances. The establishment of a cost-effective fabrication method of a
+high-performance aspheric glass lens for digital cameras is an essential key technology to
+comply with these recent industrial requirements. Figure 34 is an example of an SPSed
+component in actual commercial use in the optic industry, which is an aspheric glass lens
+Ceramics 2021 ,4 182
+mold made of a binder-less pure-tungsten carbide (WC single-phase, Hv2600) material
+without any additives except inevitable impurities. As the starting powder materials, an
+average particle size of less than 200 nm or 80 nm are used. They were homogeneously
+consolidated in nano-structured ﬁne grain size. Post-processing using an ultra-precision
+grinding machine, the superﬁnishing of mirror surface roughness of Ra 2–6 nm can be
+obtained to be used in digital camera lens application. The aspheric glass lens mold is
+consisting of three pieces that of upper punch, lower punch and sleeve die part. Advantages
+of SPSed pure WC material are no additives solid-phase sintering, ﬁner grain size, and
+higher oxidation resistance compared to conventionally produced other binder-less WC
+materials indicated in Figure 34. By running the 10 h oxidization test in an atmospheric
+furnace at 973 K, it was demonstrated 30–60% better oxidization rate per volume (g/cm2).
+Ceramics  2021 , 4 FOR PEER REVIEW  24 
+ 
+ made of a binder -less pure -tungsten carbide (WC single -phase, Hv2600) material without any 
+additives except inevitable impurities. As the starting powder materials, an average particle 
+size of less than 200 nm or 80 nm are used. They were homogeneously consolidated in nano -
+structured fine grain size. Post -processing using an ultra -precision grinding machine, the su-
+perfinishing of mirror surface roughness of Ra 2 –6 nm can be obtained to be used in digital 
+camera lens application. The aspheric glass lens mold is consisting of three pieces that of upper 
+punch, lower punch and sleeve die part. Advantages of SPSed pure WC material are no addi-
+tives solid -phase sintering, fin er grain size, and higher oxidation resistance compared to con-
+ventionally produced other binder -less WC materials indicated in Figure 34. By running the 
+10 h oxidization test in an atmospheric furnace at 973 K, it was demonstrated 30 –60% better 
+oxidization  rate per volume (g/cm2). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 34. Examples of pure WC Aspheric glass lens mold materials s: (a) Formed small and large 
+Aspheric glass lens; (b) Large -size aspheric glass lens molding die; (c) various SPSed compacts for 
+glass lens die material and finished parts; (d) Finished gla ss lens sleeve die and punches for mo-
+bile phone applications; and (e) Finished glass lens sleeve die and punches for digital camera ap-
+plications.  
+5.2. 3 -Dimensional Complex Net - Shape Forming of Al 2O3 Blasting Nozzle  
+Figure 35 shows an example of an Al 2O3 ceramic nozzle for a sand -blasting machine. 
+The actual lifetime was investigated under the same blast operating conditions. The SPSed 
+Al2O3 nozzle achieved a ten times longer life span than the conventionally sintered one 
+made by an atmospheric pressureles s sintering  furnace. The photos show sintered nozzle 
+shapes made by SPS without any post -processing such as mechanical grinding and pol-
+ishing, producing a Vickers hardness of Hv2100 –2200, and the 3 -D “net -shape” accuracy 
+with Ra 0.64 μm surface roughness. To eliminate the usual mechanical grinding post -pro-
+cess for the nozzle parts finishing, the new production method of nozzle net -shape form-
+ing has been developed by SPS.  
+ 
+0.0500.0550.0600.0650.0700.0750.0800.0850.090
+M78 A company B company
+Super Hard Alloy Materials
+Amount of Oxidation (g/cm
+2
+)
+SPSed pure-WC
+Comparing weight loss 
+changes of surface area 
+per specimens after 10 
+hours heating at 973 K, in 
+atmospheric furnace.  
+Oxidation resistance test on Binder -less WC sintered materials  
+(b) 
+(a) 
+(d) 
+(e) 
+(c) 
+Figure 34. Examples of pure WC Aspheric glass lens mold materials s: ( a) Formed small and large
+Aspheric glass lens; ( b) Large-size aspheric glass lens molding die; ( c) various SPSed compacts for
+glass lens die material and ﬁnished parts; ( d) Finished glass lens sleeve die and punches for mobile
+phone applications; and ( e) Finished glass lens sleeve die and punches for digital camera applications.
+5.2. 3-Dimensional Complex Net- Shape Forming of Al 2O3Blasting Nozzle
+Figure 35 shows an example of an Al 2O3ceramic nozzle for a sand-blasting machine.
+The actual lifetime was investigated under the same blast operating conditions. The
+SPSed Al 2O3nozzle achieved a ten times longer life span than the conventionally sintered
+one made by an atmospheric pressureless sintering furnace. The photos show sintered
+nozzle shapes made by SPS without any post-processing such as mechanical grinding
+and polishing, producing a Vickers hardness of Hv2100–2200, and the 3-D “net-shape”
+accuracy with Ra 0.64 m surface roughness. To eliminate the usual mechanical grinding
+post-process for the nozzle parts ﬁnishing, the new production method of nozzle net-shape
+forming has been developed by SPS.
+Ceramics 2021 ,4 183
+Ceramics  2021 , 4 FOR PEER REVIEW  25 
+ 
+  
+ 
+(a) (b) 
+Figure 35.  Comparison of SPSed  blasting nozzle and other commercial nozzle products: ( a) as-sintered SPSed nozzle prod-
+ucts: material: Al 2O3, Length: 60 mm, Outer dia. (Tapered): 30/15 mm, Inner dia. (Straight): 6 mm; ( b) Performance com-
+parison table of SPSed Al 2O3 nozzle and other comm ercial products  
+5.3. Near -Net Shape Formed Si 3N4/Al 2O3 Composite Compacts for Homogenizer Component  
+Figure 36 is an example of a fine ceramic sintered compact for homogenizer’s wear -
+resistant parts. Studying its thermal expansion ratio for the usage, the c omposition of 
+mixed starting powder was 50% Si 3N4 and 50% of Al 2O3. SPS rapid sintering process could 
+achieve shorter production time and minimized grain growth resulting in a harder sin-
+tered compact of over Hv20 GPa  hardness with a high relative density of 99% to 100%. 
+Pressurized sintering allows for the direct sintering from powders to near -net-shape di-
+mensions of ring or cylindrical shape and eliminating the green body compaction process 
+of normal pressureless sin tering. The sintering conditions were SPS temperature 1673 to 
+1873 K with heating –up and holding time of approx. 15 –20 min, and applied pressure 30 
+to 50 MPa. The tolerances of as -sintered parts ensure within 0.2 to 0.3 mm accuracy so that 
+it is easy to ob tain a final finishing accuracy by conventional mechanical grinding as its 
+post process.  
+ 
+Figure 36. Si3N4/Al2O3 composite parts for Homogenizing device.  
+5.4. Sputtering Target Material and Fabrication of Large -Sized Ceramics and Metals Compact  
+With the S PS process, highly dense sintered products can be fabricated at a much 
+lower temperature and higher purities, finer microstructures with shorter heating up and 
+holding times compared with conventional hot pressing and HIPing. Thus, sputtering tar-
+get materi al fields are one of the very effective suitable industrial applications for SPS. 
+Several companies have already been manufacturing their target material products using 
+several sets of large SPS machine systems simultaneously in their production plant. Fig ure 
+37 shows typical examples of large -sized SPSed ceramics materials. Large -sized oxide ce-
+ramics (Al 2O3, ZrO 2, SiO 2, etc.), carbide (WC, SiC, B 4C), nitride (Si 3N4), and boride (TiB 2) 
+ceramic materials were well fabricated homogenously with finer grain siz e and almost 
+full density. As seen in Figure 37, dense Φ300 mm Al 2O3 is available, however, due to 
+limited present SPS machine heating capability and operational know -how, in case of 
+Figure 35. Comparison of SPSed blasting nozzle and other commercial nozzle products: ( a) as-
+sintered SPSed nozzle products: material: Al 2O3, Length: 60 mm, Outer dia. (Tapered): 30/15 mm,
+Inner dia. (Straight): 6 mm; ( b) Performance comparison table of SPSed Al 2O3nozzle and other
+commercial products
+5.3. Near-Net Shape Formed Si 3N4/Al2O3Composite Compacts for Homogenizer Component
+Figure 36 is an example of a ﬁne ceramic sintered compact for homogenizer’s wear-
+resistant parts. Studying its thermal expansion ratio for the usage, the composition of
+mixed starting powder was 50% Si 3N4and 50% of Al 2O3. SPS rapid sintering process
+could achieve shorter production time and minimized grain growth resulting in a harder
+sintered compact of over Hv20 GPa hardness with a high relative density of 99% to
+100%. Pressurized sintering allows for the direct sintering from powders to near-net-shape
+dimensions of ring or cylindrical shape and eliminating the green body compaction process
+of normal pressureless sintering. The sintering conditions were SPS temperature 1673 to
+1873 K with heating–up and holding time of approx. 15–20 min, and applied pressure 30 to
+50 MPa. The tolerances of as-sintered parts ensure within 0.2 to 0.3 mm accuracy so that
+it is easy to obtain a ﬁnal ﬁnishing accuracy by conventional mechanical grinding as its
+post process.
+Ceramics  2021 , 4 FOR PEER REVIEW  25 
+ 
+  
+ 
+(a) (b) 
+Figure 35.  Comparison of SPSed  blasting nozzle and other commercial nozzle products: ( a) as-sintered SPSed nozzle prod-
+ucts: material: Al 2O3, Length: 60 mm, Outer dia. (Tapered): 30/15 mm, Inner dia. (Straight): 6 mm; ( b) Performance com-
+parison table of SPSed Al 2O3 nozzle and other comm ercial products  
+5.3. Near -Net Shape Formed Si 3N4/Al 2O3 Composite Compacts for Homogenizer Component  
+Figure 36 is an example of a fine ceramic sintered compact for homogenizer’s wear -
+resistant parts. Studying its thermal expansion ratio for the usage, the c omposition of 
+mixed starting powder was 50% Si 3N4 and 50% of Al 2O3. SPS rapid sintering process could 
+achieve shorter production time and minimized grain growth resulting in a harder sin-
+tered compact of over Hv20 GPa  hardness with a high relative density of 99% to 100%. 
+Pressurized sintering allows for the direct sintering from powders to near -net-shape di-
+mensions of ring or cylindrical shape and eliminating the green body compaction process 
+of normal pressureless sin tering. The sintering conditions were SPS temperature 1673 to 
+1873 K with heating –up and holding time of approx. 15 –20 min, and applied pressure 30 
+to 50 MPa. The tolerances of as -sintered parts ensure within 0.2 to 0.3 mm accuracy so that 
+it is easy to ob tain a final finishing accuracy by conventional mechanical grinding as its 
+post process.  
+ 
+Figure 36. Si3N4/Al2O3 composite parts for Homogenizing device.  
+5.4. Sputtering Target Material and Fabrication of Large -Sized Ceramics and Metals Compact  
+With the S PS process, highly dense sintered products can be fabricated at a much 
+lower temperature and higher purities, finer microstructures with shorter heating up and 
+holding times compared with conventional hot pressing and HIPing. Thus, sputtering tar-
+get materi al fields are one of the very effective suitable industrial applications for SPS. 
+Several companies have already been manufacturing their target material products using 
+several sets of large SPS machine systems simultaneously in their production plant. Fig ure 
+37 shows typical examples of large -sized SPSed ceramics materials. Large -sized oxide ce-
+ramics (Al 2O3, ZrO 2, SiO 2, etc.), carbide (WC, SiC, B 4C), nitride (Si 3N4), and boride (TiB 2) 
+ceramic materials were well fabricated homogenously with finer grain siz e and almost 
+full density. As seen in Figure 37, dense Φ300 mm Al 2O3 is available, however, due to 
+limited present SPS machine heating capability and operational know -how, in case of 
+Figure 36. Si3N4/Al 2O3composite parts for Homogenizing device.
+Ceramics 2021 ,4 184
+5.4. Sputtering Target Material and Fabrication of Large-Sized Ceramics and Metals Compact
+With the SPS process, highly dense sintered products can be fabricated at a much
+lower temperature and higher purities, ﬁner microstructures with shorter heating up and
+holding times compared with conventional hot pressing and HIPing. Thus, sputtering
+target material ﬁelds are one of the very effective suitable industrial applications for
+SPS. Several companies have already been manufacturing their target material products
+using several sets of large SPS machine systems simultaneously in their production plant.
+Figure 37 shows typical examples of large-sized SPSed ceramics materials. Large-sized
+oxide ceramics (Al 2O3, ZrO 2, SiO 2, etc.), carbide (WC, SiC, B 4C), nitride (Si 3N4), and
+boride (TiB 2) ceramic materials were well fabricated homogenously with ﬁner grain size
+and almost full density. As seen in Figure 37, dense F300 mm Al 2O3is available, however,
+due to limited present SPS machine heating capability and operational know-how, in case
+of high-temperature materials of carbide and nitride ceramics, for full densiﬁcation, up
+to 150–200 mm diameter can be manufactured that of smaller size than oxide ceramics.
+As a practical industrial application, further improvement will be required. The SPSed
+target materials are investigated by SEM observation that nearly no residual micropores
+and no cracks were detected in the large-size disk-shaped sintered compacts. Ruthenium
+sputtering target material in diameters of F350 mm also produced by production-type
+large-size SPS apparatus. The productivity is approximately 7 to 8 times higher than
+conventional sintering of HP and HIP processes. Because the obtained ﬁner grain size of
+SPSed sputtering target materials, it can provide superior sputtering performances such as
+no splashing phenomenon in the coating process. The samples shown in Figure 38, were
+typical examples of metallic sputtering target materials.
+Ceramics  2021 , 4 FOR PEER REVIEW  26 
+ 
+ high -temperature materials of carbide and nitride ceramics, for full dens ification, up to 
+150–200 mm diameter can be manufactured that of smaller size than oxide ceramics. As a 
+practical industrial application, further improvement will be required. The SPSed target 
+materials are investigated by SEM observation that nearly no re sidual micropores and no 
+cracks were detected in the large -size disk -shaped sintered compacts. Ruthenium sputter-
+ing target material in diameters of Φ350 mm also produced by production -type large -size 
+SPS apparatus. The productivity is approximately 7 to 8 times higher than conventional 
+sintering of HP and HIP processes. Because the obtained finer grain size of SPSed sput-
+tering target materials, it can provide superior sputtering performances such as no splash-
+ing phenomenon in the coating process. The sample s shown in Figure 38, were typical 
+examples of metallic sputtering target materials.  
+  
+(a) (b) 
+  
+(c) (d) 
+Figure 37. Example1 of large -size ceramics by SPS: ( a) Material: Al 2O3, R.D: 98–99%, Dimensions: Φ300 × 10 mm; ( b) Ma-
+terial: Al 2O3, R.D: 99–100%, Dimensions: Φ200 × 10 mm; ( c) Material: pure WC (no additives), R.D: 99 –100%, Dimensions: 
+Φ100 × 16 mm; ( d) Material: SiC (with additives), R.D: 99 –100%, Dimensions: Φ150 × 12 mm.  
+ 
+Figure 38. Example of commercialized large -size sputtering target materials: (a) 250 × 150 mm square -shaped metallic sputtering 
+target; (b) Φ100 mm targets after mechanical finishing; and ( c) typical working time comparison of SPS vs. HP/HIP.  
+  
+ 
+Figure 37. Example1 of large-size ceramics by SPS: ( a) Material: Al 2O3, R.D: 98–99%, Dimensions:
+F30010 mm; ( b) Material: Al 2O3,R.D: 99–100%, Dimensions: F20010 mm; ( c) Material: pure
+WC (no additives), R.D: 99–100%, Dimensions: F10016 mm; ( d) Material: SiC (with additives),
+R.D: 99–100%, Dimensions: F15012 mm.
+Ceramics 2021 ,4 185
+Ceramics  2021 , 4 FOR PEER REVIEW  26 
+ 
+ high -temperature materials of carbide and nitride ceramics, for full dens ification, up to 
+150–200 mm diameter can be manufactured that of smaller size than oxide ceramics. As a 
+practical industrial application, further improvement will be required. The SPSed target 
+materials are investigated by SEM observation that nearly no re sidual micropores and no 
+cracks were detected in the large -size disk -shaped sintered compacts. Ruthenium sputter-
+ing target material in diameters of Φ350 mm also produced by production -type large -size 
+SPS apparatus. The productivity is approximately 7 to 8 times higher than conventional 
+sintering of HP and HIP processes. Because the obtained finer grain size of SPSed sput-
+tering target materials, it can provide superior sputtering performances such as no splash-
+ing phenomenon in the coating process. The sample s shown in Figure 38, were typical 
+examples of metallic sputtering target materials.  
+  
+(a) (b) 
+  
+(c) (d) 
+Figure 37. Example1 of large -size ceramics by SPS: ( a) Material: Al 2O3, R.D: 98–99%, Dimensions: Φ300 × 10 mm; ( b) Ma-
+terial: Al 2O3, R.D: 99–100%, Dimensions: Φ200 × 10 mm; ( c) Material: pure WC (no additives), R.D: 99 –100%, Dimensions: 
+Φ100 × 16 mm; ( d) Material: SiC (with additives), R.D: 99 –100%, Dimensions: Φ150 × 12 mm.  
+ 
+Figure 38. Example of commercialized large -size sputtering target materials: (a) 250 × 150 mm square -shaped metallic sputtering 
+target; (b) Φ100 mm targets after mechanical finishing; and ( c) typical working time comparison of SPS vs. HP/HIP.  
+  
+ 
+Figure 38. Example of commercialized large-size sputtering target materials: ( a) 250150 mm square-shaped metallic
+sputtering target; ( b)F100 mm targets after mechanical ﬁnishing; and ( c) typical working time comparison of SPS vs.
+HP/HIP .
+5.5. Development of Al 2O3/Ti System FGMs and ZrO 2/Ti/Ti-6Al-4V Alloy FGMs Horn Tip Tool
+for Ultra-Sonic Homogenizer
+The 100% ceramic layer was composed of an -Al2O3powder with an average particle
+size of 0.22 m purity 99.99% and the ceramic-metal interlayers were composed of -Al2O3
+and pure titanium powder with an average particle size 10 m 99% purity, and 100%
+metal layer was used Ti-6Al-4V powder with an average particle size 100 m as substrate
+material. These powders were combined into the mixtures with wet mixing by a planetary
+ball milling. The graded layer having 10 layers of Al 2O3100%, Al 2O3/Ti composition of
+95/5, 95/10, 85/15, 80/20, 70/30, 60/40, 50/50, 30/70 vol%, and Ti-6Al-4V 100% were
+prepared. Each of the FGM interlayers was of 0.5 mm thickness after sintering. DC pulse
+voltages from 12 to 2 volts were applied. And it was held at 1223 K-1573 K for holding
+time 0–10 min, under the sintering pressure of 20–70 MPa in vacuum condition, then the
+pulse energizing was stopped and the specimen was cooled. To evaluate the microstructure
+of the sintered FGMs, a cross-section of a mirror-polished specimen was observed using
+optical microscopy and EDS/EPMA. As shown in Figure 39, observing the healthy dense
+disk-shaped 8-interlayers FGM sintered compact with a total thickness of 10.5 mm, no
+micro-cracks, no pores, and no de-laminations were detected. The Vickers hardness of the
+Al2O3100% layer was 19.5 GPa.
+Industrial applications of Al 2O3-Ti-Ti alloy system FGMs and hydroxyapatite (HAP)-
+Ti system FGMs are mainly investigated for biocompatible materials such as artiﬁcial bones,
+hip bone joints, and dental implants [ 61,66]. As a practical industrial application based on
+the optimized sintering conditions of oxide ceramics of Al 2O3/Ti-Ti alloy FGMs, 5 layered
+ZrO 2/Ti/Ti-6Al-4V alloy system FGMs was developed and presently commercialized for
+horn tip parts of ultra-sonic homogenizer equipment shown in Figure 40.
+Ceramics 2021 ,4 186
+Ceramics 2021, 4  FOR PEER REVIEW 28 
+Al2O3 and pure titanium powder with an average particle size 10 μm 99% purity, and 
+100% metal layer was used Ti-6Al-4V powder with an average particle size 100 μm as 
+substrate material. These powders were combin ed into the mixtures with wet mixing by 
+a planetary ball milling. The graded layer having 10 layers of Al 2O3 100%, Al 2O3/Ti com-
+position of 95/5, 95/10, 85/15, 80/20, 70/30, 60/40, 50/50, 30/70 vol%, and Ti-6Al-4V 100% 
+were prepared. Each of the FGM interlayers was of 0.5 mm thickness after sintering. DC 
+pulse voltages from 12 to 2 volts were applied. And it was held at 1223 K-1573 K for hold-
+ing time 0–10 min, under the sintering pressure of 20–70 MPa in vacuum condition, then 
+the pulse energizing was stopped and the sp ecimen was cooled. To evaluate the micro-
+structure of the sintered FGMs, a cross-sect ion of a mirror-polished specimen was ob-
+served using optical microscopy and EDS/EPMA. As shown in Figure 39, observing the healthy dense disk-shaped 8-interlayers FGM sintered compact with a total thickness of 
+10.5 mm, no micro-cracks, no pores, and no  de-laminations were detected. The Vickers 
+hardness of the Al
+2O3 100% layer was 19.5 GPa. 
+(a) (b) 
+(c) 
+Figure 39. (a) Optical micrographs of 10 layered SPSed specimen of Al 2O3/Ti/Ti-6Al-4V system FGMs; ( b) Outside view 
+of partially grinded SPSed FGMs specim en (the 1st upper layer: 100% dense Al 2O3 layer); ( c) Cross section of Al 2O3/Ti/Ti-
+6Al-4V system FGMs.  
+Industrial applications of Al 2O3-Ti-Ti alloy system FGMs and hydroxyapatite (HAP)-
+Ti system FGMs are mainly investigated for biocompatible materials such as artificial 
+bones, hip bone joints, and dental implants [61,66]. As a practical industrial application based on the optimized sintering co nditions of oxide ceramics of Al
+2O3/Ti-Ti alloy FGMs, 
+5 layered ZrO 2/Ti/Ti-6Al-4V alloy system FGMs was developed and presently commer-
+cialized for horn tip parts of ultra-sonic homogenizer eq uipment shown in Figure 40. 
+Al2O3 
+Figure 39. (a) Optical micrographs of 10 layered SPSed specimen of Al 2O3/Ti/Ti-6Al-4V system
+FGMs; ( b) Outside view of partially grinded SPSed FGMs specimen (the 1st upper layer: 100% dense
+Al2O3layer); ( c) Cross section of Al 2O3/Ti/Ti-6Al-4V system FGMs.
+Ceramics  2021 , 4 FOR PEER REVIEW  28 
+ 
+  
+Figure 4 0. Ultra -sonic homogenizer (manufactured by Mitsui Electric Co., Ltd./Noda city, Chiba 
+pref., Japan).  
+The FGMs profile was studied and finally reached at 5 layers incorporating ZrO 2/Ti 
+mixed powder of three interlayers. Figure 41 shows ZrO 2/Ti alloy system  FGMs profile 
+and optimized sintering conditions on topcoat behavior  with SEM image. SPS sintering 
+temperature of 1573 K at sintering pressure  30 MPa attained the lowest 17.0 mg wear 
+amounts after the homogenizing test.  
+  
+(a)                                                   (b)  
+Figure 41. (a) ZrO2/Ti alloy system FGMs profile and ( b) Relationship between sintering pressure and temperature on 100%ZrO 2 
+topcoat behavior to determine optimized SPS sintering conditions.  
+Various types of FGMs horn ti p tools for ultrasonic homogenizer were manufactured 
+as shown in Figure 42.  Due to a dense ceramic material with a high hardness on the sur-
+face, it clearly improved t he cavitation corrosion resistance in homogenizing. The lifetime 
+of the horn tip made of Z rO 2/Ti/Ti -6Al-4V alloy FGMs achieved more than 8 –10 times 
+longer life span than conventional one without cracking, peeling off, and breaking down.  
+The conventional horn tip tool made of titanium is chemically stable and mechanically 
+easy to perform the des ired shape, however, its low wear resistance generates needless 
+contamination and a short lifetime. A Brazed ZrO 2 plate on the Ti body horn tip also indi-
+cates weakness at the brazed layer. The monolithic ceramic horn tip has good hardness, 
+however, brittle and breakable and short lifetime against a high oscillating frequency of 
+19.5 kHz. On the other hand, the cerami c-metal system FGMs horn tip provided a good 
+hardness of Hv1364, higher toughness, and long life compared to a conventional Ti horn 
+tip. It is expected that fewer contamination effects will present a highly reliable production 
+  
+Figure 40. Ultra-sonic homogenizer (manufactured by Mitsui Electric Co., Ltd./Noda city, Chiba
+pref., Japan).
+The FGMs proﬁle was studied and ﬁnally reached at 5 layers incorporating ZrO 2/Ti
+mixed powder of three interlayers. Figure 41 shows ZrO 2/Ti alloy system FGMs proﬁle
+and optimized sintering conditions on topcoat behavior with SEM image. SPS sintering
+temperature of 1573 K at sintering pressure 30 MPa attained the lowest 17.0 mg wear
+amounts after the homogenizing test.
+Ceramics 2021 ,4 187
+Ceramics 2021 , 4 FOR PEER REVIEW  29 
+ 
+  
+Figure 40. Ultra-sonic homogenizer (manufactured by Mitsui Electric Co., Ltd./Noda city, Chiba 
+pref., Japan). 
+The FGMs profile was studied and finally reached at 5 layers incorporating ZrO 2/Ti 
+mixed powder of three interlayers. Figure 41 shows ZrO 2/Ti alloy system FGMs profile 
+and optimized sintering conditions on topcoa t behavior with SEM image. SPS sintering 
+temperature of 1573 K at sintering pressure 30 MPa attained the lowest 17.0 mg wear 
+amounts after the homogenizing test. 
+  
+(a)                                                    ( b)  
+Figure 41. (a) ZrO2/Ti alloy system FGMs profile and ( b) Relationship between sintering pr essure and temperature on 100%ZrO 2 
+topcoat behavior to determine optimized SPS sintering conditions. 
+Various types of FGMs horn tip tools for ultrasonic homogenizer were manufactured 
+as shown in Figure 42. Due to a dense ceramic material with a high hardness on the sur-
+face, it clearly improved the cavitation corrosion resistance in homogenizing. The lifetime 
+of the horn tip made of ZrO 2/Ti/Ti-6Al-4V alloy FGMs achieved more than 8–10 times 
+longer life span than conventional one without cracking, peeling off, and breaking down. The conventional horn tip tool made of titani um is chemically stable and mechanically 
+easy to perform the desired shape, however, its low wear resistance generates needless 
+contamination and a short lifetime. A Brazed ZrO
+2 plate on the Ti body horn tip also indi-
+cates weakness at the brazed layer. The mono lithic ceramic horn tip has good hardness, 
+however, brittle and breakable and short lifetime against a high oscillating frequency of 
+19.5 kHz. On the other hand, the ceramic-me tal system FGMs horn tip provided a good 
+hardness of Hv1364, higher toughness, and long  life compared to a conventional Ti horn 
+tip. It is expected that fewer contamination effe cts will present a highly reliable production 
+ 
+Figure 41. (a) ZrO 2/Ti alloy system FGMs proﬁle and ( b) Relationship between sintering pressure and temperature on
+100%ZrO 2topcoat behavior to determine optimized SPS sintering conditions.
+Various types of FGMs horn tip tools for ultrasonic homogenizer were manufactured
+as shown in Figure 42. Due to a dense ceramic material with a high hardness on the surface,
+it clearly improved the cavitation corrosion resistance in homogenizing. The lifetime
+of the horn tip made of ZrO 2/Ti/Ti-6Al-4V alloy FGMs achieved more than 8–10 times
+longer life span than conventional one without cracking, peeling off, and breaking down.
+The conventional horn tip tool made of titanium is chemically stable and mechanically
+easy to perform the desired shape, however, its low wear resistance generates needless
+contamination and a short lifetime. A Brazed ZrO 2plate on the Ti body horn tip also
+indicates weakness at the brazed layer. The monolithic ceramic horn tip has good hardness,
+however, brittle and breakable and short lifetime against a high oscillating frequency of
+19.5 kHz. On the other hand, the ceramic-metal system FGMs horn tip provided a good
+hardness of Hv1364, higher toughness, and long life compared to a conventional Ti horn
+tip. It is expected that fewer contamination effects will present a highly reliable production
+process for the electronics industry and available large-sized horn tips encourage higher
+out-put power oscillation with much better productivity [67].
+Figure 42. Various types of ZrO 2/Ti system FGMs horn tip tools for ultrasonic homogenizer.
+5.6. WC Matrix Diamond Dicing Blade for Cutting Tool Industry
+As shown in Figure 43, a typical example of the SPSed mass products has already
+been realized in the practical use in cutting tools and wear-resistant materials industry. The
+2-shifts or 3-shifts per day and continuous night working time in the production factory,
+simultaneous multi fabrication of 15–20 plates per batch are being carried out. The Co metal
+bonded WC dicing blade (cutting tool) of 100/150 mm diameter and 0.35/0.4 mm thickness
+Ceramics 2021 ,4 188
+were produced providing the ﬂatness within 20m with minimal residual stresses.
+Sintered WC/Co plate of relative density 99–100% and Young’s moduli of 500–580 GPa
+were attained under SPS temperatures of 1473–1523 K. As sintered plates obtained such
+ﬂatness by SPS, the grinding process was eliminated and the production cost was greatly
+reduced. This example is an effective SPS near-net/net shape forming process. A Cu-based
+very thin dicing blade of less than 0.3 mm width is also manufactured by SPS. Several
+companies have been using multiple units of SPS apparatus for their actual production.
+Ceramics  2021 , 4 FOR PEER REVIEW  29 
+ 
+ process for the electronics i ndustry and available large -sized horn tips encourage higher 
+out-put power oscillation with much better productivity [67].  
+ 
+Figure 42. Various types of ZrO 2/Ti system FGMs horn tip tools for ultrasonic homogenizer.  
+5.6. WC Matrix Diamond Dicing Blade for Cutting Tool Industry  
+As shown in Figure 43, a typical example of the SPSed mass products has already 
+been realized in the practical use in cutting tools and wear -resistant materials industry. 
+The 2 -shifts or 3 -shifts per day and continuous night working t ime in the production fac-
+tory, simultaneous multi fabrication of 15 –20 plates per batch are being carried out. The 
+Co metal bonded WC dicing blade (cutting tool) of 100/150 mm diameter and 0.35/0.4 mm 
+thickness were produced providing the flatness within ±20 μm with minimal residual 
+stresses. Sintered WC/Co plate of relative density 99 –100% and Young’s moduli of 500 –
+580 GPa were attained under SPS temperatures of 1473 –1523 K. As sintered plates ob-
+tained such flatness by SPS, the grinding process was elimina ted and the production cost 
+was greatly reduced. This example is an effective SPS near -net/net shape forming process. 
+A Cu -based very thin dicing blade of less than 0.3 mm width is also manufactured by SPS. 
+Several companies have been using multiple units of SPS apparatus for their actual pro-
+duction.  
+ 
+Figure 43. WC/Co sintered very thin plate with a diamond dicing blade.  
+5.7. Fine WC/Co Hard Alloy FGMs for Die & Mold and Wear Resistant Materials Industries  
+As a typical high wear -resistant material, WC/Co or WC/Ni system cemented car-
+bides are now widely used in various press -stamping dies and cutting tools for industrial 
+applications. Although fabrication of WC/Co system hard alloys usually takes many 
+hours b y conventional sintering processes, with the development of a new automated SPS 
+production system, it is now possible to sinter such materials in a significantly shorter 
+period taking advantage of the characteristics inherent in SPS rapid sintering technol ogy. 
+Table 4 is the typical mechanical properties of SPSed fine WC/Co system hard alloy and 
+binder -less nano grain WC products. Figure 44 shows the production machine system 
+Figure 43. WC/Co sintered very thin plate with a diamond dicing blade.
+5.7. Fine WC/Co Hard Alloy FGMs for Die & Mold and Wear Resistant Materials Industries
+As a typical high wear-resistant material, WC/Co or WC/Ni system cemented car-
+bides are now widely used in various press-stamping dies and cutting tools for industrial
+applications. Although fabrication of WC/Co system hard alloys usually takes many
+hours by conventional sintering processes, with the development of a new automated SPS
+production system, it is now possible to sinter such materials in a signiﬁcantly shorter
+period taking advantage of the characteristics inherent in SPS rapid sintering technology.
+Table 4 is the typical mechanical properties of SPSed ﬁne WC/Co system hard alloy and
+binder-less nano grain WC products. Figure 44 shows the production machine system con-
+ﬁguration and outside view of the fully automated 5-stage chamber type SPS production
+system (continuous furnace) incorporating pallet-type automatic conveyor. Utilizing this
+full tunnel-type automated SPS system and optimized SPS conditions, square-shaped large-
+size WC/Co cemented carbide hard-alloy with dimensions of 70 mm (width) 100 mm
+(length)5–20 mm (thickness) were homogeneously fabricated in a shorter sintering time
+and with a ﬁner grain size than with conventional sintering methods while maintaining
+high quality and repeatability every 10 min or less per piece as shown in Figure 44 (right
+photo of (c)). The ﬁne-WC/Co hard alloys (product code name TC05/10/20), obtained by
+SPS, provide higher hardness, transverse rupture strength, and fracture toughness than
+those obtained by conventional sintering methods. The usage of SPSed WC/Co super-hard
+alloy materials are mainly wear-resistant drawing die, press stamping die, IC lead frame
+die, cutting tools, and various kinds of wear-resistant industrial components.
+Table 4. Typical mechanical properties of Fine WC/Co hard alloys sintered by SPS.
+Product
+Code NameCo Content
+wt%WC pdr. Grain
+Size
+mDensity
+g/cm3Hardness
+mHvTransverse
+Rupture
+Strength
+MPaFracture
+Toughness
+K1C
+TC-05 <2 <0.5 15.2 2350 2300 6.2
+TC-10 <4 <0.5 15.0 2150 2640 6.5
+TC-20 <6 <0.5 14.8 2050 2940 7.3
+M78 0 <0.2 15.4 2600 1500 5.1
+WC100 0 <0.08 15.6 2700 1470 5.6
+NC100 0 <0.5 15.4 2570 1180 5.4
+Ceramics 2021 ,4 189
+Ceramics  2021 , 4 FOR PEER REVIEW  31 
+ 
+  
+Figure 44. System configuration and outside view of Tunnel -type SPS production system: (a) Automatic continuous SPS 
+System configuration; ( b) Outside view of full -Tunnel -type SPS  production system; ( c) Large -sized square shape 100 × 70 
+mm WC/Co hard -alloy SPSed compacts fabricated  in 10 times continuous operation; ( d) example of WC/Co SPSed material 
+used Drawing die for Aluminum can manufacturing (finished component by mechanical cutting, milling and grinding) . 
+5.8. Examples of WC/Co and WC/Co/Ni FGMs for Industrial Applications  
+Near -net shape forming and scaling -up process on square -shaped FGMs were stud-
+ied. The cobalt content compositionally graded square -shaped large -size WC/Co FGMs with 
+dimensions of 100 mm (width) × 100 mm (length) × 40–60 mm (thicknes s) was successfully 
+synthesized within an hour shown in Figure 45. The sintered bulk FGMs was machined by a 
+numerically controlled wire -cut electrical discharge machine (EDM) to cut off from the large 
+bulk material to the small pieces of FGMs. As indicated  in Figure 46, the small piece of WC/Co 
+FGMs is ground to form the specified profiles with necessary accuracies and tolerances as 
+press stamping dies and punches by grinding machine. The SPSed fine WC/Co FGMs hard 
+alloy had high hardness on the topcoat lay er and higher strength and fracture toughness on 
+the bottom side than the monolithic WC/Co hard alloy material. When assembled into press 
+stamping progressive die set, it achieved an approximately 3.5 to 10 times longer lifetime com-
+pared with conventional commercial WC/Co cemented carbide. The 3 -layered weldable 
+WC/Ni FGMs screw for the extruding machine was also developed as shown in Figure s 47 
+and 48 . Square -shaped WC/Ni FGM tiles were manufactured in four simultaneous pieces by 
+ 
+Cooling  Cooling/Air introduction stage  
+Inlet  
+Pre-heating  stage 
+Sintering  stag e 
+Outle
+t 
+Vacuum exhausting  stage 
+ 
+(a) 
+(b) 
+ (c) 
+(d) 
+Figure 44. System conﬁguration and outside view of Tunnel-type SPS production system: ( a) Automatic continuous
+SPS System conﬁguration; ( b) Outside view of full-Tunnel-type SPS production system; ( c) Large-sized square shape
+10070 mm WC/Co hard-alloy SPSed compacts fabricated in 10 times continuous operation; ( d) example of WC/Co
+SPSed material used drawing die for aluminum can manufacturing (ﬁnished component by mechanical cutting, milling and
+grinding).
+5.8. Examples of WC/Co and WC/Co/Ni FGMs for Industrial Applications
+Near-net shape forming and scaling-up process on square-shaped FGMs were studied.
+The cobalt content compositionally graded square-shaped large-size WC/Co FGMs with
+dimensions of 100 mm (width) 100 mm (length)40–60 mm (thickness) was successfully
+synthesized within an hour shown in Figure 45. The sintered bulk FGMs was machined
+by a numerically controlled wire-cut electrical discharge machine (EDM) to cut off from
+the large bulk material to the small pieces of FGMs. As indicated in Figure 46, the small
+piece of WC/Co FGMs is ground to form the speciﬁed proﬁles with necessary accuracies
+and tolerances as press stamping dies and punches by grinding machine. The SPSed ﬁne
+WC/Co FGMs hard alloy had high hardness on the topcoat layer and higher strength and
+fracture toughness on the bottom side than the monolithic WC/Co hard alloy material.
+When assembled into press stamping progressive die set, it achieved an approximately
+3.5 to 10 times longer lifetime compared with conventional commercial WC/Co cemented
+Ceramics 2021 ,4 190
+carbide. The 3-layered weldable WC/Ni FGMs screw for the extruding machine was
+also developed as shown in Figures 47 and 48. Square-shaped WC/Ni FGM tiles were
+manufactured in four simultaneous pieces by a 4-multiple sintering method. The assembled
+screw lifetime was over three times longer (3000 h against 800 h) than a conventional screw.
+In Japan, this FGMs screw has been working well for many years at the Hokkaido Electric
+Power company [68].
+Ceramics  2021 , 4 FOR PEER REVIEW  32 
+ 
+ a 4-multiple sintering met hod. The assembled screw lifetime was over three times longer (3000 
+h against 800 h) than a conventional screw. In Japan, this FGMs screw has been working well 
+for many years at the Hokkaido Electric Power company  [68]. 
+  
+(a) (b)                             (c) 
+Figure 45. (a) Hardness gradient behavior of Large -size WC/Co FGMs fabricated by SPS (100 mm × 100 mm × 40 mm), ( b) Profiles 
+of 4 layered Co content graded WC/Co FGMs, and ( c) Outside appearance  of the SPSed WC/Co FGMs - 
+ 
+  
+(a) (b) 
+ 
+(c) 
+Figure 46. Example of press stamping die and punch made of WC/Co FGMs for electronic components: ( a) single cut 
+example by wire -cut EDM; ( b) multi cut example by wire -cut EDM; ( c) Examples of finished press stamping die and 
+punches from large sized WC/Co F GMs material.  
+57 208 WC5.0μm-20%CoWC3.5μm-14%CoWC0.5μm-6%Co
+WC9.0μm-20%Co
+57 20857 208 WC5.0μm-20%CoWC3.5μm-14%CoWC0.5μm-6%Co
+WC9.0μm-20%Co
+ 
+Figure 45. (a) Hardness gradient behavior of Large-size WC/Co FGMs fabricated by SPS (100 mm 100 mm40 mm), ( b)
+Proﬁles of 4 layered Co content graded WC/Co FGMs, and ( c) Outside appearance of the SPSed WC/Co FGMs-
+Ceramics  2021 , 4 FOR PEER REVIEW  32 
+ 
+ a 4-multiple sintering met hod. The assembled screw lifetime was over three times longer (3000 
+h against 800 h) than a conventional screw. In Japan, this FGMs screw has been working well 
+for many years at the Hokkaido Electric Power company  [68]. 
+  
+(a) (b)                             (c) 
+Figure 45. (a) Hardness gradient behavior of Large -size WC/Co FGMs fabricated by SPS (100 mm × 100 mm × 40 mm), ( b) Profiles 
+of 4 layered Co content graded WC/Co FGMs, and ( c) Outside appearance  of the SPSed WC/Co FGMs - 
+ 
+  
+(a) (b) 
+ 
+(c) 
+Figure 46. Example of press stamping die and punch made of WC/Co FGMs for electronic components: ( a) single cut 
+example by wire -cut EDM; ( b) multi cut example by wire -cut EDM; ( c) Examples of finished press stamping die and 
+punches from large sized WC/Co F GMs material.  
+57 208 WC5.0μm-20%CoWC3.5μm-14%CoWC0.5μm-6%Co
+WC9.0μm-20%Co
+57 20857 208 WC5.0μm-20%CoWC3.5μm-14%CoWC0.5μm-6%Co
+WC9.0μm-20%Co
+ 
+Figure 46. Example of press stamping die and punch made of WC/Co FGMs for electronic compo-
+nents: ( a) single cut example by wire-cut EDM; ( b) multi cut example by wire-cut EDM; ( c) Examples
+of ﬁnished press stamping die and punches from large sized WC/Co FGMs material.
+Ceramics 2021 ,4 191
+Ceramics  2021 , 4 FOR PEER REVIEW  33 
+ 
+  
+Figure 47. Optical microphotograph and Vickers hardness distribution behavior of weldable 
+WC/Ni FGM tile and simultaneous 4 -multiple sintering method.  
+ 
+Figure 48. Weldable WC/Ni FGMs tile and the FGMs screw product for the extruding machin e. 
+5.9. Other Industrial Applications by SPS and Recent Demands from Industries  
+Using the SPS process, research work on nanostructured materials and composite 
+materials is very attractive and active to date. Many investigations on ceramics materials 
+have b een conducted [69 –73]. Considering the effective SPS industrialization, as intro-
+duced in Figures 33, 35, 36, and 43, it is expected that the SPS 3D near -net/net shape form-
+ing method will be applied for parts production from R&D prototype level to practical  
+mass production use in the near future [74]. Besides, in order to accomplish successful 
+industrialization, the appropriate combination of post -processing techniques is important 
+in the actual product manufacturing process. Conventional mechanical cutting,  grinding, 
+electrical discharge machining (EDM), laser machining, and surface treatment techniques 
+are essential production elements. Due to the rapid sintering process, SPS sintering be-
+havior and conditions usually vary between 20 –30 mm diameter of small size and 100 –
+Figure 47. Optical microphotograph and Vickers hardness distribution behavior of weldable WC/Ni FGM tile and
+simultaneous 4-multiple sintering method.
+Ceramics  2021 , 4 FOR PEER REVIEW  33 
+ 
+  
+Figure 47. Optical microphotograph and Vickers hardness distribution behavior of weldable 
+WC/Ni FGM tile and simultaneous 4 -multiple sintering method.  
+ 
+Figure 48. Weldable WC/Ni FGMs tile and the FGMs screw product for the extruding machin e. 
+5.9. Other Industrial Applications by SPS and Recent Demands from Industries  
+Using the SPS process, research work on nanostructured materials and composite 
+materials is very attractive and active to date. Many investigations on ceramics materials 
+have b een conducted [69 –73]. Considering the effective SPS industrialization, as intro-
+duced in Figures 33, 35, 36, and 43, it is expected that the SPS 3D near -net/net shape form-
+ing method will be applied for parts production from R&D prototype level to practical  
+mass production use in the near future [74]. Besides, in order to accomplish successful 
+industrialization, the appropriate combination of post -processing techniques is important 
+in the actual product manufacturing process. Conventional mechanical cutting,  grinding, 
+electrical discharge machining (EDM), laser machining, and surface treatment techniques 
+are essential production elements. Due to the rapid sintering process, SPS sintering be-
+havior and conditions usually vary between 20 –30 mm diameter of small size and 100 –
+Figure 48. Weldable WC/Ni FGMs tile and the FGMs screw product for the extruding machine.
+Ceramics 2021 ,4 192
+5.9. Other Industrial Applications by SPS and Recent Demands from Industries
+Using the SPS process, research work on nanostructured materials and composite ma-
+terials is very attractive and active to date. Many investigations on ceramics materials have
+been conducted [ 69–73]. Considering the effective SPS industrialization, as introduced in
+Figures 33, 35, 36 and 43, it is expected that the SPS 3D near-net/net shape forming method
+will be applied for parts production from R&D prototype level to practical mass production
+use in the near future [ 74]. Besides, in order to accomplish successful industrialization, the
+appropriate combination of post-processing techniques is important in the actual product
+manufacturing process. Conventional mechanical cutting, grinding, electrical discharge ma-
+chining (EDM), laser machining, and surface treatment techniques are essential production
+elements. Due to the rapid sintering process, SPS sintering behavior and conditions usually
+vary between 20–30 mm diameter of small size and 100–300 mm diameter of large size.
+To comply with the SPS size effect and shape effect, it requires enlargement management
+know-how to attain dense and homogeneous SPS sintered materials. Although SPS re-
+search and development on other categories of materials both of ceramics and metals were
+not discussed in this paper, such as transparent ceramics [ 75–78], MMC/FRC/FRM [ 79–82],
+CNT/CNF various composite materials [83–93] , thermo-electric semiconductors of SiGe,
+Bi2Te3, FeSi 2, CoSb 3, MnSi 2,Mg 2Si, MgFe 2O4systems for clean energy generation [ 94–98],
+nuclear materials [ 99], Nd-Fe-B, Sm 2Co17and ferrite for magnetic materials [ 100,101], MgB 2
+superconducting materials [ 102], PbTiO 3dielectric materials [ 103], lithium battery [ 104],
+shape memory alloys, solid cell materials, glassy metals, and optically functional materials,
+nevertheless, they are promising candidates for industrial SPS applications. Ceramic-
+ceramic solid-phase SPS bonding processing is also attractive for industries. In order to
+pursue the optimum manufacturing method by SPS technology, it should be considered
+the trinity of hardware strategies, software, and powder material technologies as combined
+R&D factors mentioned in Figure 49. New approaches have been demonstrated to clarify
+the characteristics of pulsed current sintering of SPS and ﬂash sintering method [ 105–111].
+Recent demands on SPS technologies from industries are brieﬂy suggested in Figure 50.
+Ceramics  2021 , 4 FOR PEER REVIEW  34 
+ 
+ 300 mm diameter of large size. To comply with the SPS size effect and shape effect, it 
+requires enlargement management know -how to attain dense and homogeneous SPS sin-
+tered materials. Although SPS research and development on other categories o f materials 
+both of ceramics and metals were not discussed in this paper, such as transparent ceramics 
+[75–78], MMC/FRC/FRM [79 –82], CNT/CNF various composite materials [83 –93], thermo -
+electric semiconductors of SiGe, Bi 2Te3, FeSi 2, CoSb 3, MnSi 2, Mg 2Si, MgFe2O4 systems  for 
+clean energy generation [94 –98], nuclear materials [99], Nd -Fe-B, Sm 2Co 17 and ferrite for 
+magnetic materials [100,101], MgB 2 superconducting materials [102], PbTiO 3 dielectric 
+materials [103], lithium battery [104], shape memory alloys, solid cell materials, glassy 
+metals, and optically functional materials, nevertheless, they are promising candidates for 
+industrial SPS applications. Ceramic -ceramic solid -phase SPS bonding processing is also 
+attractive for industries. In order to pursue t he optimum manufacturing method by SPS 
+technology, it should be considered the trinity of hardware strategies, software, and pow-
+der material technologies as combined R&D factors mentioned in Figure 49. New ap-
+proaches have been demonstrated to clarify the c haracteristics of pulsed current sintering 
+of SPS and flash sintering method [105 –111]. Recent demands on SPS technologies from 
+industries are briefly suggested in Figure 50.  
+ 
+Figure 49. Trinity concept for SPS industrialization.  
+ 
+Figure 50. Recent deman ds on SPS technology from industries.  
+  
+Figure 49. Trinity concept for SPS industrialization.
+Ceramics 2021 ,4 193
+Ceramics  2021 , 4 FOR PEER REVIEW  34 
+ 
+ 300 mm diameter of large size. To comply with the SPS size effect and shape effect, it 
+requires enlargement management know -how to attain dense and homogeneous SPS sin-
+tered materials. Although SPS research and development on other categories o f materials 
+both of ceramics and metals were not discussed in this paper, such as transparent ceramics 
+[75–78], MMC/FRC/FRM [79 –82], CNT/CNF various composite materials [83 –93], thermo -
+electric semiconductors of SiGe, Bi 2Te3, FeSi 2, CoSb 3, MnSi 2, Mg 2Si, MgFe2O4 systems  for 
+clean energy generation [94 –98], nuclear materials [99], Nd -Fe-B, Sm 2Co 17 and ferrite for 
+magnetic materials [100,101], MgB 2 superconducting materials [102], PbTiO 3 dielectric 
+materials [103], lithium battery [104], shape memory alloys, solid cell materials, glassy 
+metals, and optically functional materials, nevertheless, they are promising candidates for 
+industrial SPS applications. Ceramic -ceramic solid -phase SPS bonding processing is also 
+attractive for industries. In order to pursue t he optimum manufacturing method by SPS 
+technology, it should be considered the trinity of hardware strategies, software, and pow-
+der material technologies as combined R&D factors mentioned in Figure 49. New ap-
+proaches have been demonstrated to clarify the c haracteristics of pulsed current sintering 
+of SPS and flash sintering method [105 –111]. Recent demands on SPS technologies from 
+industries are briefly suggested in Figure 50.  
+ 
+Figure 49. Trinity concept for SPS industrialization.  
+ 
+Figure 50. Recent deman ds on SPS technology from industries.  
+  
+Figure 50. Recent demands on SPS technology from industries.
+6. Conclusions
+In this paper, SPS history, fundamentals, and the wider availability of SPS in ceramics
+materials and its related industrial applications were introduced. Especially, typical advan-
+tages of SPS processing were indicated in the synthesis of nanocrystalline materials, FGMs,
+and wear-resistant hard materials. Because of the versatility of SPS, it should be noted that
+the remarkable rapid growth in the number of presented papers and patents in the last
+decade resulted from the worldwide spread of the SPS technology in both the scientiﬁc
+community and the industrial sector. SPS features an electrical energy concentration at
+areas where current ﬂows easily. In terms of the high energy density of dynamical sintering,
+the study on these characteristics will lead us to the successful advancement and expanded
+SPS applications for reasonable commercial production. The SPS technology has a high
+potential to become a major product manufacturing tool in the automotive, electronics,
+mold and die, tooling, clean energy, and aerospace industries, therefore, is now focusing
+on both high-value-added, small scale, and mass-production.
+Funding: This research received no external funding.
+Institutional Review Board Statement: Not applicable.
+Informed Consent Statement: Not applicable.
+Conﬂicts of Interest: Authors declare no conﬂict of interest.
+Ceramics 2021 ,4 194
+References
+1. Tokita, M. Development of Advanced Spark Plasma Sintering (SPS) Systems and Its Industrial Applications. Ceram. Trans. Am.
+Ceram. Soc. 2006 ,194, 51–60.
+2. Munir, Z.A.; Anselmi-Tamburini, U.; Ohyanagi, M. The effect of electric ﬁeld and pressure on the synthesis and consolidation of
+materials: A review of the spark plasma sintering method. J. Mater. Sci. 2006 ,41, 763–777. [CrossRef]
+3. Grasso, S.; Sakka, Y.; Maizza, G. Electric current activated/assisted sintering (ECAS): A review of patents 1906–2008. Sci. Technol.
+Adv. Mater. 2009 ,10, 1–24. [CrossRef]
+4. Hungria, T.; Galy, J.; Castro, A. Spark Plasma Sintering as a Useful Technique to the Nanostructuration of Piezo-Ferroelectric
+Materials. Adv. Eng. Mater. 2009 ,11, 615–631. [CrossRef]
+5. Inoue, K. Electric Discharge Sintering. U.S. Patent No. 3,241,956, 22 March 1966. Ser.No.247,387 ﬁled 29 October 1963.
+6. Inoue, K. Apparatus for Electrically Sintering Discrete Bodies. U.S. Patent No. 3,250,892, 10 May 1966. ﬁled 29 December 1962.
+7. Taylor, G.F. Apparatus for Making Hard Metal Compositions. U.S. Patent No.1,896,854, 7 February 1933.
+8. Cremer, G.D. Sintering Together Powders Metals such as Bronze, Brass or Aluminum. U.S. Patent No. 2,355,954, 15 August 1944.
+9. Tokita, M. Trends in Advanced SPS Spark Plasma Sintering Systems and Technology. J. Soc. Powder Technol. Jpn. 1993 ,30, 790–804.
+[CrossRef]
+10. Tokita, M. Mechanism of Spark Plasma Sintering (SPS). In Proceedings of the PM2000 Powder Metallurgy World Congress, Kyoto,
+Japan, 12–16 November 2001; Part-I. pp. 252–255.
+11. Tokita, M. Development of Automatic FGM Manufacturing Systems by the Spark Plasma Sintering (SPS) Method. Ceram. Trans.
+Am. Ceram. Soc. 2001 ,114, 283–290.
+12. Tokita, M. Method and System for Automatic Electrical Sintering. U.S. Patent No. 6,383,446 B1, 7 May 2002.
+13. Miyasaka, Y.; Tokita, M.; Karasawa, H.; Nishiyama, F. Electric Joining Methods and Apparatus and a Joined Unit of Members.
+U.S. Patent No. 6,515,250, 4 February 2003.
+14. Kawahara, M.; Tokita, M. New Application Fields of Spark Plasma Sintering (SPS) Technology Application examples of SPS for
+Surface Modiﬁcation. In Corrosion Engineering ; Allerton Press: Tokyo, Japan, 2001; Volume 50, pp. 63–71.
+15. Prawara, B.; Yara, H.; Miyagi, Y.; Fukushima, T. Spark plasma sintering as a post-spray treatment for thermally-sprayed coatings.
+Surf. Coat. Technol. 2003 ,162, 234–241. [CrossRef]
+16. Khor, K.A.; Chen, X.J.; Chan, S.H.; Yu, L.G. Microstructure-property modiﬁcations in plasma sprayed 20 wt.% yttria stabilized
+zirconia electrolyte by spark plasma sintering (SPS) technique. Mater. Sci. Eng. 2004 ,A366 , 120–126. [CrossRef]
+17. Makino, Y. Crystallographic behaviors of nano-powder anatase consolidated by SPS method. Pulse Electr. Curr. Synth. Process.
+Mater. 2006 , 301–312. [CrossRef]
+18. Yu, M.; Grasso, S.; Mckinnon, R.; Saunder, T.; Reece, M. Review of ﬂash sintering: Materials, mechanisms, and modelling. Adv.
+Appl. Ceram. 2016 ,116, 24–26. [CrossRef]
+19. Olevsky, E.A.; Rolﬁng, S.M.; Maximenko, A.L. Flash (Ultra-Rapid) Spark-Plasma Sintering of Silicon Carbide. Sci. Rep. 2016 ,6.
+[CrossRef]
+20. Du, B.; Gucci, F.; Porwal, H.; Grasso, S.; Mahajanb, A.; Reece, M.J. Flash spark plasma sintering of magnesium silicide stannide
+with improved thermoelectric properties. J. Mater. Chem. C 2017 ,5, 1514–1521. [CrossRef]
+21. Matsugi, K.; Hatayama, T.; Yanagisawa, O. Effect of Direct Current Pulse Discharge on Speciﬁc Resistivity of Copper and Iron
+Powder Compacts. J. Jpn. Inst. Met. 1995 ,59, 740–745. [CrossRef]
+22. Ozaki, K.; Kobayashi, K.; Nishio, T.; Matsumoto, A.; Sugiyama, A. Sintering Phenomena on Initial Stage in Pulsed Current
+Sintering. J. Jpn. Soc. Powder Powder Metall. 2000 ,47, 293–297. [CrossRef]
+23. Omori, M. Sintering consolidation, reaction and crystal growth by the spark plasma system (SPS). Mater. Sci. Eng. 2000 ,A 287 ,
+183–188. [CrossRef]
+24. Shen, Z.; Johnsson, M.; Zhao, Z.; Nygren, M. Spark Plasma Sintering of Alumina. J. Am. Ceram. Soc. 2002 ,85, 1921–1927.
+[CrossRef]
+25. Schmidt, J.; Niewa, R.; Schmidt, M.; Grin, Y. Spark Plasma Sintering Effect on the Decomposition of MgH 2.J. Am. Ceram. Soc.
+2005 ,88, 1870–1874. [CrossRef]
+26. Song, X.; Liu, X.; Zhang, J. Neck Formation and Self-Adjusting Mechanism of Neck Growth of Conducting Powders in Spark
+Plasma Sintering. J. Am. Ceram. Soc. 2006 ,89, 494–500. [CrossRef]
+27. Chaim, R. Densiﬁcation mechanisms in spark plasma sintering of nanocrystalline ceramics. Mater. Sci. Eng. 2007 ,A443 , 25–32.
+[CrossRef]
+28. Misawa, T.; Shikatani, N.; Kawakami, Y.; Enjoji, T.; Ohtsu, Y. Inﬂuence of Internal Pulsed Current on the Sintering Behavior of
+Pulsed Current Sintering Process. Mater. Sci. Forum. 2010 ,638, 2109–2114. [CrossRef]
+29. Hulbert, D.M.; Anders, A.; Dudina, D.V .; Andersson, J.; Jiang, D.; Unuvar, C.; Anselmi-Tamburini, U.; Lavernia, E.J.; Mukherjee,
+A.K. The absence of plasma in “spark plasma sintering”. J. Appl. Phys. 2008 ,104, 033305. [CrossRef]
+Ceramics 2021 ,4 195
+30. Zhang, Z.H.; Liu, Z.F.; Lu, J.F.; Shen, X.B.; Wang, F.C.; Wang, Y.D. The sintering mechanism in spark plasma sintering–Proof of the
+occurrence of spark discharge. Scr. Mater. 2014 ,81, 56–59. [CrossRef]
+31. Groza, J.R.; Zavaliangos, A. Sintering activation by external electrical ﬁeld. Mater. Sci. Eng. 2000 ,A287 , 171–177. [CrossRef]
+32. Makino, Y.; Mori, T.; Eguchi, H.; Yoshioka, T.; Saito, H.; Kyoh, B.; Miyake, S. Dense nano-structured and preferentially-oriented
+anatase synthesized by pulsed high current heating. J. Jpn. Soc. Powder Powder Met. 2005 ,52, 805–811. [CrossRef]
+33. Nanko, M.; Maruyama, T.; Tomino, H. Neck Growth on Initial Stage of Pulse Current Pressure Sintering for Coarse Atomized
+Powder Made of Cast-Iron. J. Jpn. Inst. Metals. 1999 ,63, 917–923. [CrossRef]
+34. Kumeta, K.; Nakamura, Y.; Takada, A.; Ishizaki, K. Surface Observation of Pulsed Electric Sintered Alumina Balls. J. Jpn. Cerem.
+Soc. 1999 ,107, 187–189. [CrossRef]
+35. Kim, H.T.; Kawahara, M.; Tokita, M. Specimen Temperature and Sinterability of Ni Powder by Spark Plasma Sintering. J. Jpn. Soc.
+Powder Powder Metall. 2001 ,47, 887–891. [CrossRef]
+36. Hirai, T.; Tokita, M.; Pan, W.; Chen, L.D.; Omori, M. Porous Silicon Carbide Sintered Compacts and Fabrication Method. JP . Patent
+No. 4,398,027, 30 October 2009.
+37. Zavaliangos, A.; Zhang, J.; Krammer, M.; Groza, J.R. Temperature evolution during ﬁeld activated sintering. Mater. Sci. Eng. A.
+2004 ,379, 218–228. [CrossRef]
+38. Matsugi, K.; Kuramoto, H.; Hatayama, T.; Yanagisawa, O. Temperature distribution at steady state under constant current
+discharge in spark sintering process of Ti and Al 2O3powders. J. Mater. Process. Technol. 2004 ,146, 274–281. [CrossRef]
+39. Tiwari, D.; Basu, B.; Biswas, K. Simulation of thermal and electric ﬁeld evolution during spark plasma sintering. Ceram. Int. 2009 ,
+35, 699–708. [CrossRef]
+40. Dang, K.Q.; Kawahara, M.; Takei, S.; Nanko, M. Effect of Pulsed Current Waveform on Sample Temperature and Sintering
+Behavior in PECS of Alumina. J. Jpn. Soc. Powder Powder Metall. 2009 ,56, 780–789. [CrossRef]
+41. Tokita, M. Apparatus for Multiple Head-Type Spark Plasma Sintering. JP . Patent No.3,618,630, 19 November 2004.
+42. Tokita, M.; Nakagawa, K. Method and System for Rotary Table-type Pulsed Electric Current Sintering. JP . Patent No. 3,645,811,
+2007.
+43. Tokita, M.; Nakagawa, K.; Suzuki, S. Method and Apparatus for Shuttle-type Spark Plasma Sintering System. JP . Patent No.
+3,822,174, 30 June 2006.
+44. Tokita, M.; Suzuki, S.; Nakagawa, K. Nano-Precision Sintering System. U.S. Patent No. 7,547,204, 16 June 2009.
+45. Tokita, M. Method and Apparatus for Automatically Loading Powder into a Mold. U.S. Patent No. 6,881,048 B1, 19 April 2005.
+46. Nygren, M.; Shen, Z. On the preparation of bio-, nano- and structural ceramics and composites by spark plasma sintering. Solid
+State Sci. 2003 ,5, 125–131. [CrossRef]
+47. Koyanagi, T. Preparation of thermoelectric Material by Spark Plasma Sintering. In Proceedings of the Third Symposium on Spark
+Plasma Sintering, Kure, Japan, 26–27 November 1998; pp. 54–55.
+48. Tokita, M.; Tamari, N.; Takeuchi, T.; Makino, Y. Consolidation behavior and mechanical properties of SiC with Al 2O3and Yb 2O3
+consolidated by SPS. J. Jpn. Soc. Powder Powder Metall. 2009 ,6, 788–795. [CrossRef]
+49. Tamari, N.; Tanaka, T.; Tanaka, K.; Kondo, I.; Kawahara, M.; Tokita, M. Effect of Spark Plasma Sintering on Densiﬁcation and
+Mechanical Properties of Silicon Carbide. J. Ceram. Soc. Jpn. 1995 ,103, 740–742. [CrossRef]
+50. Gao, L.; Hong, J.S.; Miyamoto, H.; Torre, S. Bending strength and microstructure of Al 2O3ceramics densiﬁed by spark plasma
+sintering. J. Euro. Ceram. Soc. 2000 ,20, 2149–2159. [CrossRef]
+51. Wang, S.W.; Chen, L.D.; Hirai, T.; Kang, Y.S. Microstructure inhomogeneity in Al 2O3sintered bodies formed during the
+plasma-activated sintering process. J. Mater. Sci. Letts. 1999 ,18, 1119–1121. [CrossRef]
+52. Zhou, Y.; Hirao, K.; Yamauchi, Y.; Kanzaki, S. Densiﬁcation and grain growth in pulse electric current sintering of alumina. J.
+Euro. Ceram. Soc. 2004 ,24, 3465–3470. [CrossRef]
+53. Stanciu, L.A.; Kodash, V .Y.; Groza, J.R. Grain Growth during Field Assisted Sintering of -Al2O3and MoSi 2Powders. Metall.
+Trans. 2001 ,32A, 2633–2638. [CrossRef]
+54. Kim, H.T.; Kawahara, M.; Tokita, M. Fabrication of Nano-Materials by the Spark Plasma Sintering (SPS) Method. In Proceedings
+of the PM2000 Powder Metallurgy World Congress, Kyoto, Japan, 12–16 November 2001; pp. 741–744.
+55. Makino, Y.; Sakaguchi, M.; Terada, J.; Akamatsu, K. Consolidation of ultraﬁne alumina powders with SPS method. J. Jpn. Soc.
+Powder Powder Metall. 2007 ,54, 219–225. [CrossRef]
+56. Takeuchi, T.; Tabuchi, M.; Suyama, Y.; Kageyama, H. Preparation of Dense BaTiO 3Ceramics with Submicrometer Grains by Spark
+Plasma Sintering. J. Am. Ceram. Soc. 1999 ,82, 939–943. [CrossRef]
+57. Anselmi-Tamburini, U.; Garay, J.E.; Munir, Z.A. Fast low-temperature consolidation of bulk nanometric ceramic materials. Scr.
+Mater. 2006 ,54, 823–828. [CrossRef]
+58. Ohyanagi, M.; Yamamoto, T.; Kitaura, H.; Kodera, Y.; Ishii, T.; Munir, Z.A. Consolidation of nanostructured SiC with disorder-
+order transformation. Scr. Mater. 2004 ,50, 111–114. [CrossRef]
+Ceramics 2021 ,4 196
+59. Tokita, M. Development of Large-Size Ceramic/Metal Bulk FGM Fabricated by Spark Plasma Sintering. Mater. Sci. Forum 1999 ,
+308, 83–88. [CrossRef]
+60. Tokita, M.; Kawahara, M.; Sonoda, M.; Omori, M.; Okubo, A.; Hirai, T. Preparation and Triborogical Characterization of
+ZrO 2(3Y)+20wt%Al 2O3/SUS410L Stainless Steel Composite Functionally Graded Material Fabricated by Spark Plasma Sintering
+Method. J. Jpn. Soc. Powder Powder Metall. 1999 ,46, 269–276. [CrossRef]
+61. Watari, F.; Kondo, H.; Matsuo, S.; Miyao, R.; Yokoyama, A.; Omori, M.; Hirai, T.; Tamura, Y.; Uo, M.; Ohara, N.; et al. Development
+of Functionally Graded Implant and Dental Post for Bio-Medical Application. Mater. Sci. Forum. 2003 ,423, 321–326. [CrossRef]
+62. Kondo, H.; Yokoyama, A.; Omori, M.; Ohkubo, A.; Hirai, T.; Watari, F.; Uo, M.; Kawasaki, T. Fabrication of Titanium Ni-
+tride/Apatite Functionally Graded Implants by Spark Plasma Sintering. Mater. Trans. 2004 ,45, 3156–3162. [CrossRef]
+63. Casari, F.; Zadra, M.; Girardini, L.; Molinari, A. Design of Layered Metal-Ceramic FGMs Produced by Spark Plasma Sintering. In
+Proceedings of the Multiscale and Functionally Graded Materials, M&FGM2006, Oahu, HI, USA, 15–18 October 2007; Volume
+973, pp. 832–837.
+64. Belmonte, M.; Gonzales-Julian, J.; Miranzo, P .; Osendi, M.I. Continuous in situ functionally graded silicon nitride materials. Acta
+Mater. 2009 ,57, 2607–2612. [CrossRef]
+65. Omori, M.; Okubo, A.; Gilhwan, K.; Hirai, T. Consolidation of Thermosetting Polyimide by the Spark Plasma System. J. Mater.
+Synth. Process. 1997 ,5, 279–282.
+66. Tokita, M. The potential of Spark Plasma Sintering (SPS) method for the fabrication on an industrial scale of Functionally Graded
+Materials. Adv. Sci. Technol. 2010 ,63, 322–331. [CrossRef]
+67. Tokita, M.; Mitsui, Y.; Yoshida, H. Development of ZrO 2/Ti alloy FGMs Horn tip Tool for Ultra-sonic Homogenizer by Spark
+Plasma Sintering (SPS) method. In Proceedings of the ISFGMs2018 15th International Symposium on Functionally Graded
+Materials, Kitakyushu, Japan, 5–8 August 2018; O-17. pp. 1–6.
+68. Tokita, M. Development of Square-Shaped Large-size WC/Co/Ni system FGM Fabricated by Spark Plasma Sintering (SPS)
+Method and Its Industrial Applications. Mater. Sci. Forum. 2005 ,492, 711–718. [CrossRef]
+69. Zhang, L.; Wang, L.; Shi, L.; Jiang, W.; Chen, L.D. Rapid fabrication of Ti 3SiC 2-SiC nanocomposite using the spark plasma
+sintering-reactive synthesis (SPS-RS) method. Scr. Mater. 2007 ,56, 241–244. [CrossRef]
+70. Muroi, M.; Trotter, G.; McCormick, P .G.; Kawahara, M.; Tokita, M. Preparation of nano-grained zirconia ceramics by low-
+temperature, low-pressure spark plasma sintering. J. Mater. Sci. 2008 ,43, 6376–6384. [CrossRef]
+71. Li, S.F.; Izui, H.; Okano, M.; Zhang, W.H.; Watanabe, T. Mechanical Properties of ZrO 2(Y2O3)-Al 2O3Nanocomposites with
+Addition of Hydroxyapatite Prepared by Spark Plasma Sintering. Mater. Sci. Forum. 2010 ,631, 413–423.
+72. Abderrazak, H.; Schoenstei, F.; Abdellaoui, M.; Jouini, N. Spark plasma sintering consolidation of nanostructured TiC prepared
+by mechanical alloying. Int. J. Refract. Metals Hard Mater. 2011 ,29, 170–176. [CrossRef]
+73. Wu, J.; Chen, F.; Shen, Q.; Schoenung, J.M.; Zhang, L. Spark Plasma Sintering and Densiﬁcation Mechanisms of Antimony-Doped
+Tin Oxide Nanoceramics. J. Nanomater. 2013 ,1. [CrossRef]
+74. Mani ère, C.; Durand, L.; Weibel, A.; Estournes, C. Spark-plasma-sintering and ﬁnite element method: From the identiﬁcation
+of the sintering parameters of a submicronic -alumina powder to the development of complex shapes. Acta Mater. 2016 ,102,
+169–175. [CrossRef]
+75. Koide, M.; Takei, S.; Sato, T.; Matusita, K. Preparation of Silica Glass by Pulsed Electric Current method. J. Ceram. Soc. Jpn. 2002 ,
+110, 867–869. [CrossRef]
+76. Grasso, S.; Kim, B.N.; Hu, C.; Maizza, G.; Sakka, Y. Highly Transparent Pure Alumina Fabricated by High-Pressure Spark Plasma
+Sintering. J. Am. Ceram. Soc. 2010 ,93, 2460–2462. [CrossRef]
+77. Zhang, H.; Kim, B.N.; Morita, K.; Yoshida, H.; Hiraga, K.; Sakka, Y. Fabrication of Transparent Yttria by High-Pressure Spark
+Plasma Sintering. J. Am. Ceram. Soc. 2011 ,94, 3206–3210. [CrossRef]
+78. Nanko, M.; Dang, K.Q. Two-step pulsed electric current sintering of transparent Al 2O3ceramics. J. Adv. Appl. Ceram. 2014 ,113,
+80–84. [CrossRef]
+79. Mizuuchi, K.; Inoue, K.; Agari, Y.; Yamada, S.; Tanaka, M.; Sugioka, M.; Takeuchi, T.; Tani, J.; Kawahara, M.; Lee, J.H.; et al.
+Thermal Properties of Diamond-Particle-Dispersed Cu-Matrix-Composites Fabricated by Spark Plasma Sintering (SPS). Mater.
+Sci. Forum. 2010 ,638, 2115–2212. [CrossRef]
+80. Mizuuchi, K.; Inoue, K.; Agari, Y. Trend of the development of metal-based heat dissipative materials. Microelectron. Reliab. 2017 ,
+79, 5–19. [CrossRef]
+81. Izui, H.; Kinbara, S.; Okano, M. Mechanical Properties of Ti-15–3 Alloy Reinforced with SiC Fibers by Spark Plasma Sintering.
+Pulse Electr. Curr. Synth. Process. Mater. 2006 , 289–300. [CrossRef]
+82. Sato, H.; Umaoka, S.; Watanabe, Y.; Kim, I.S.; Kawahara, M.; Tokita, M. Biodegradable Fiber Reinforced Ti Composite Fabricated
+by Spark Plasma Sintering Method. Mater. Sci. Forum. 2007 ,539, 3201–3206. [CrossRef]
+83. Umino, K.; Wakayama, S.; Takenobu Sakai, T.; Umehara, Y.; Akatsu, T. Mechanical Properties of CNF Reinforced Ceramic
+Composites Sintered with SPS Technique. J. Solid Mech. Mater. Eng. 2011 ,5, 866–872. [CrossRef]
+Ceramics 2021 ,4 197
+84. Thomson, K.E.; Jiang, D.; Yao, W.; Ritchie, R.O.; Mukherjee, A.K. Characterization and mechanical testing of alumina-based
+nanocomposites reinforced with niobium and/or carbon nanotubes fabricated by spark plasma sintering. Acta Mater. 2012 ,60,
+622–632. [CrossRef]
+85. Izui, H.; Komaki, S.; Okano, M. Mechanical Properties of TiB/Ti Composites by Spark Plasma Sintering. J. Solid Mech. Mater. Eng.
+2008 ,2, 234–238. [CrossRef]
+86. Licheri, R.; Orr ù, R.; Musa, C.; Locci, A.M.; Cao, G. Consolidation via spark plasma sintering of HfB 2/SiC and HfB 2/HfC/SiC
+composite powders obtained by self-propagating high-temperature synthesis. J. Alloys Compd. 2009 ,478, 572–578. [CrossRef]
+87. Taslicukur, Z.; Sahin, F.C.; Goller, G.; Yucel, O.; Kuskonmaz, N. Reactive Spark Plasma Sintering of Si 3N4Based Composites. Adv.
+Sci. Technol. 2010 ,62, 185–190. [CrossRef]
+88. Elissalde, C.; Chung, U.C.; Artemenko, A.; Estournes, C.; Costes, R.; Pat é, M.; Ganne, J.P .; Waechter, S.; Maglione, M. Stoichiometry
+and Grain Boundaries Control by Spark Plasma Sintering in Ba0.6Sr0.4TiO 3: Mn/MgO Composites. J. Am. Ceram. Soc. 2012 ,95,
+3239–3245. [CrossRef]
+89. Zhou, M.; Rodrigo, D.; Cheng, Y.B. Effects of the electric current on conductive Si 3N4/TiN composites in spark plasma sintering.
+J. Alloys Compd. 2013 ,547, 51–58. [CrossRef]
+90. Zou, J.; Liu, J.; Zhao, J.; Zhang, G.J.; Huang, S.; Qian, B.; Vleugels, J.; Van der Biest, O.; Shen, J.Z. A top-down approach to densify
+ZrB 2–SiC–BN composites with deeper homogeneity and improved reliability. Chem. Eng. J. 2014 ,249, 93–101. [CrossRef]
+91. Rehman, S.S.; Ji, W.; Fu, Z.; Wang, W.; Wang, H.; Asif, M.; Zhang, J. In situ synthesis and sintering of B 4C/ZrB 2composites from
+B4C and ZrH 2mixtures by spark plasma sintering. J. Eur. Ceram. Soc. 2015 ,35, 1139–1145. [CrossRef]
+92. Bai, Y.; Bai, Y.; Gao, J.; Ma, W.; Su, J.; Jia, R. Preparation and characterization of reduced grapheme oxide/ﬂuorhydroxyapatite
+composites for medical implants. J. Alloys Compd. 2016 ,688, 657–667. [CrossRef]
+93. Li, Y.; Katsui, H.; Goto, T. Phase decomposition of (Ti, Zr)(C, N) solid solutions prepared by spark plasma sintering. J. Euro.
+Ceram. Soc. 2019 ,39, 4588–4594. [CrossRef]
+94. Zhang, J.X.; Lu, Q.M.; Liu, K.G.; Zhang, L.; Zhou, M.L. Synthesis and thermoelectric properties of CoSb 3compounds by spark
+plasma sintering. Mater. Lett. 2004 ,58, 1981–1984. [CrossRef]
+95. Chen, L.D.; Huang, X.Y.; Zhou, M.; Shi, X.; Zhang, W.B. The high temperature thermoelectric performances of
+Zr0.5Hf0.5Ni0.8Pd0.2Sn0.99Sb0.01alloy with nanophase inclusions. J. Appl. Phys. 2006 ,99. [CrossRef]
+96. Ito, M.; Ohira, N. Transport properties of thermoelectric SrTiO 3synthesized by polymerized complex method and spark plasma
+sintering. J. Phys. Conf. Ser. 2010 ,232. [CrossRef]
+97. Maki, R.S.S.; Mitani, S.; Mori, T. Effect of spark plasma sintering (SPS) on the thermoelectric properties of magnesium ferrite.
+Mater Renew Sustain. Energy. 2017 ,6. [CrossRef]
+98. Son, H.W.; Guo, Q.; Suzuki, Y.; Kim, B.N.; Mori, T. Thermoelectric properties of MgTi 2O5/TiN conductive composites prepared
+via reactive spark plasma sintering for high temperature functional applications. Scri. Mater. 2020 ,178, 44–50. [CrossRef]
+99. Orlova, A.I.; Volgutov, V .Y.; Mikhailov, D.A.; Bykov, D.M.; Skuratov, V .A.; Chuvil’deev, V .N.; Nokhrin, A.V .; Boldin, M.S.; Sakharov,
+N.V . Phosphate Ca 1/4Sr 1/4Zr 2(PO 4)3of the NaZr 2(PO 4)3structure type: Synthesis of a dense ceramic material and its radiation
+testing. J. Nucl. Mater. 2014 ,446, 232–239. [CrossRef]
+100. Yue, M.; Zhang, J.X.; Liu, W.Q.; Wang, G.P . Chemical stability and microstructure of Nd-Fe-B magnet prepared by spark plasma
+sintering. J. Magn. Magn. Mater. 2004 ,271, 364–368. [CrossRef]
+101. Wang, T.; Yue, M.; Li, Y.; Tokita, M.; Wu, Q.; Zhang, D.; Zhang, J. Tuning of Microstructure and Magnetic Properties of
+Nanocrystalline Nd–Fe–B Permanent Magnets Prepared by Spark Plasma Sintering. IEEE Magn. Lett. 2015 ,6. [CrossRef]
+102. Schmidt, J.; Schnell, W.; Grin, Y.; Kniep, R. Pulse plasma synthesis and chemical bonding in magnesium diboride. Solid State Sci.
+2003 ,5, 535–539. [CrossRef]
+103. Kakegawa, K.; Kawai, Y.; Wu, Y.; Uekawa, N.; Sasaki, Y. Sintering of Lead Titanate Using a Spark-Plasma-Sintering Technique. J.
+Am. Ceram. Soc. 2004 ,87, 541–545. [CrossRef]
+104. Taminato, S.; Okumura, T.; Takeuchi, T.; Kobayashi, H. Fabrication and charge-discharge reaction of all solid-state lithium battery
+using Li 4-2xGe 1-xSxO 4electrolyte. Solid State Ionics. 2018 ,326, 52–57. [CrossRef]
+105. Grasso, S.; Sakka, Y.; Maizza, G. Effects of Initial Punch-Die Clearance in Spark Plasma Sintering Process. Mater. Trans. 2008 ,49,
+2899–2906. [CrossRef]
+106. Maizza, G.; Grasso, S.; Sakka, Y. Moving ﬁnite-element mesh model for aiding spark plasma sintering in current control mode of
+pure ultraﬁne WC powder. Mater. Sci. 2009 ,44, 1219–1236. [CrossRef]
+107. Makino, Y.; Mizuuchi, K.; Tokita, M.; Agari, Y.; Kawahara, M.; Inoue, K. Synthesis of new structural and functional materials by
+SPS processing. Mater. Sci. Forum. 2010 ,638, 2091–2096. [CrossRef]
+108. Li, W.; Olevsky, E.A.; McKittrick, J.; Maximenko, A.L.; German, R.M. Densiﬁcation mechanisms of spark plasma sintering:
+Multi-step pressure dilatometry. J. Mater Sci. 2012 . [CrossRef]
+109. Epherre, R.; Lesseur, J.; Albino, M.; Veber, P .; Weibel, A.; Chevallier, G.; Maglione, M.; Bernard, D.; Elissalde, C.; Estourn ès, C.
+Adjustable dielectric properties of BaTiO3 containing MgO inclusions deformable under Spark Plasma Sintering. Scr. Mater. 2016 ,
+110, 82–86. [CrossRef]
+Ceramics 2021 ,4 198
+110. Grasso, S.; Saunders, T.; Porwal, H.; Milsom, B.; Tudball, A.; Reece, M. Flash Spark Plasma Sintering (FSPS) of andSiC. J. Am.
+Ceram. Soc. 2016 ,99, 1534–1543. [CrossRef]
+111. Maniere, C.; Torresani, E.; Olevsky, E.A. Simultaneous Spark Plasma Sintering of Multiple Complex Shapes. Materials 2019 ,12,
+557. [CrossRef]

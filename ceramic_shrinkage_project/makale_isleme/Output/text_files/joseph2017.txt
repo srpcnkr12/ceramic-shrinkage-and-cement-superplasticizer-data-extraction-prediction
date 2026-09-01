@@ -1,0 +1,557 @@
+Contents lists available at ScienceDirect
+Composites Part B
+journal homepage: www.elsevier.com/locate/compositesb
+Ultra-low sintering temperature ceramic composites of CuMoO 4through
+Ag2O addition for microwave applications
+Nina Joseph∗, Jobin Varghese, Merja Teirikangas, Mailadil Thomas Sebastian, Heli Jantunen
+Microelectronics Research Unit, Faculty of Information Technology and Electrical Engineering, P.O. BOX 4500, University of Oulu, FI-90014, Finland
+ARTICLE INFO
+Keywords:
+Ceramic-matrix composites (CMCs)Electrical propertiesSinteringUltra low temperature co ﬁred ceramicsABSTRACT
+The present paper presents ceramic composites with ultralow sintering temperature of 500°C and densi ﬁcation
+of 96% by adding small amount (0.5, 1 and 2 wt%) of Ag 2O to CuMoO 4by simple mixing method. The eﬀ ect of
+Ag2O addition on the structure, microstructure, sintering and thermal as well as microwave dielectric properties
+of CuMoO 4is also studied. The reduction in the sintering temperature is due to the formation of trace amount
+(1.4%) of copper silver molybdate (Cu 2Ag2(MoO 4)3) as observed from Rietveld re ﬁnement analysis as well as
+backscattered SEM image. Doping has very little in ﬂuence on the structure and coe ﬃcient of thermal expansion
+that is about 4.7 –5.2 ppm/°C. The composites sintered at 500°C exhibit relative permittivity of about 8 –9,
+quality factor (Qf) of 26000 –37000 GHz at 12 GHz, temperature coe ﬃcient of resonant frequency of -31-
+33 ppm/°C and are compatible with Al electrode. The present work results in obtaining well-densi ﬁed ultralow
+temperature co ﬁred ceramic composites at low sintering temperature without much structural change and good
+thermal properties but with di ﬀerent dielectric properties by small doping. These composites can be used as low
+cost candidates for wide range of microwave applications like multilayer packages and substrates owing to the
+low energy required during processing and hence can pave way to the advancement of electronic materials.
+1. Introduction
+New advancements in materials, integration, packaging and inter-
+connection technologies demand the miniaturization of millimetre
+wave components for wireless communication. In this application area,
+materials with feasible component permittivity, low dielectric loss
+(high Qf value), near-zero temperature coe ﬃcient, low sintering tem-
+perature below the melting point of the electrode metals, and chemicalcompatibility are required. A major option was the Low-TemperatureCoﬁred Ceramic (LTCC) technology, which has gained increased at-
+tention in the research community due to its potential to fabricate novelmultilayer modules involving the integration of passive components [ 1-
+11]. In the past 20 years, a signi ﬁcant number of ceramics with good
+microwave dielectric properties have been developed for LTCC appli-
+cations [ 3]. However, today's demand for energy saving, nontoxicity,
+and low cost limits the number of materials available for many practicalapplications.
+In recent ten years or so, Ultra-Low Temperature Co- ﬁred Ceramic
+(ULTCC) technology has been the focus of research as it can satisfy the
+urge of energy saving and reducing material wastage required by
+modern communication industry. In this technology, the targeted pro-
+cessing temperatures are below 700
+°C, which enables the use ofaluminium and nanosilver pastes as the inner electrodes. ULTCC ma-
+terials with excellent dielectric properties and low sintering tempera-
+ture have fascinated much attention due to its potential for numerous
+packaging and functional applications [ 12-14 ]. There are several ways
+to formulate microwave dielectric ceramics with ultra-low sinteringtemperature. The approaches used for LTCCs like utilization of low
+melting glass, low melting oxides, or small amounts of glass and metal
+oxides as sintering aids can be employed [ 12,15,16].
+Compositions like K
+2Mo3O10[17], 2Na 2O-MoO 3composite [ 18],
+Li3FeMo 3O12[19], Li 8Bi2Mo7O28[20], Te 2Mo0.95W0.5O7[21], Pb 2WO 5
+[22], Li 3BiMo 3O12[20], Li 0.5Ce0.5MoO 4[23], (RbBi) 0.5MoO 4[24],
+BaTe 4O4+40 wt% TiTe 3O8[25], (AgBi) 0.5(MoW) 0.5O4[26], (Ag-
+Bi)0.5WO 4[27], and (LiBi) 0.5MoO 4[20] are reported to have sintering
+temperature in the range of 500 –600°C, relative permittivity ( εr)o f
+5.6–45, quality factor (Qf) of 300-36 000 GHz and temperature coe ﬃ-
+cient of resonant frequency ( τf) of -115 to 228 ppm/°C. However, the
+ULTCC ceramics with good microwave properties are limited in number
+so far and from the practical applications point of view, further research
+is needed. Compositions with di ﬀerent relative permittivity but about
+the same sintering temperature are in great demand for multilayerapplications. A simple and useful approach to obtain material with
+desired properties is by composite approach, which is widely utilized
+https://doi.org/10.1016/j.compositesb.2017.12.055
+Received 9 August 2017; Received in revised form 22 November 2017; Accepted 27 December 2017∗Corresponding author.
+E-mail address: nina.joseph@oulu. ﬁ(N. Joseph).Composites Part B 141 (2018) 214– 220
+Available online 30 December 2017
+1359-8368/ © 2018 Elsevier Ltd. All rights reserved.
+T
+for many applications [ 28-42 ].
+In our recent research, it was found that CuMoO 4ceramic attained
+high density (96%) with a moderately low sintering temperature of
+650 °C. It exhibits excellent microwave and thermal properties with the
+relative permittivity ( εr) of 8, quality factor (Qf) of 53 000 GHz, tem-
+perature coe ﬃcient of relative permittivity ( τε) = 63 ppm/ ̊C and tem-
+perature coe ﬃcient of resonant frequency ( τf) = -36 ppm/̊Ca t
+12.7 GHz. Moreover, CuMoO 4showed low coe ﬃcient of thermal ex-
+pansion of 4.6 ppm/°C, which is close to semiconductor silicon
+(4 ppm/oC) forming an additional advantage in the case of device level
+integration [ 43]. In addition to this, CuMoO 4is also reported as a
+thermochromic and piezochromic ceramic as it displays a distinct re-versible change in colour at around 200 K at ambient pressure and room
+temperature for a pressure of 250 MPa due to the structural re-
+arrangement leading two distinct allotropic forms of αandγ[44-50 ].
+Such chromic materials can ﬁnd applications as user-friendly tem-
+perature and pressure indicators especially in safety improvement,
+medical, shock detector and packaging, etc. However even lower sin-
+tering temperature would be bene ﬁcial for decreasing the fabrication
+cost, saving energy and enabling seamless integration with temperaturesensitive components and substrates. Hence, the present research focus
+on an attempt to lower its sintering temperature by using Ag
+2O. Ag 2O
+was chosen due to its low melting point and has been successfully usedearlier as a sintering aid in reducing the sintering temperature for
+ceramics like SrBi
+2Nb2O9and Pb(ZrTi)O 3[51-53 ]. Ag 2O owing to its
+low decomposition temperature can results in obtaining a low meltingcompound on reaction of Ag with CuMoO
+4.Hence can reduce the sin-
+tering temperature of CuMoO 4as compounds having silver molybdates
+are reported to exhibit low sintering temperature with good dielectric
+properties [ 26,54,55]. By combining these two ingredients, we antici-
+pate in obtaining a composite of ultra-low sintering temperature withfeasible dielectric and thermal properties. The e ﬀect of Ag
+2O addition
+on densiﬁ cation of CuMoO 4is studied along with related structural and
+dielectric properties investigations. Furthermore, the compatibility ofAl as an electrode material for Ag
+2O modi ﬁed CuMoO 4is studied which
+is more speci ﬁcally suitable for cost e ﬀective microwave applications.
+2. Experimental
+CuMoO 4(CMO) ceramics was prepared by a solid-state oxide-
+mixing route from high purity oxides of CuO and MoO 3(> 99%, Alfa
+Aesar). The starting materials were weighed in stoichiometric amountsand ball milled in an absolute ethanol medium with yttria-stabilized
+zirconia (YSZ) balls for 24 h. The mixture was dried and calcined at
+550 °C for 12 h followed by further ball milling for 16 h to obtain
+powders with uniform particle size. Ag
+2O (99+%, Alfa Aesar) with the
+amounts of 0.5, 1 and 2 wt% were weighed and mixed with CMO inethanol medium. Cylindrical disks were pressed (diameter 10 mm and
+thickness 5 mm) with 25 MPa and sintered in the temperature range of
+350–550 °C for microwave measurements and microstructural studies.
+The crystal structure of the powders was examined by X-ray dif-
+fractometer (D8, Bruker, Billerica, MA) using Cu K αradiation while the
+slow scan X-ray di ﬀraction of the powder was examined by X-ray dif-
+fractometer (Rigaku Smart Lab 9 kW, Germany) with scan rate of 0.01
+using Co K αradiation. The microstructure of the samples were char-
+acterized by scanning electron microscopy (FESEM, ZEISS Ultra Plus,Germany) and the bulk densities of the sintered samples by Archimedes
+method. The coe ﬃcient of thermal expansion (CTE) in the temperature
+range of 25 –300 °C was performed with dilatometer (NETZSCH, DIL
+402 PC/4, Germany) using cylindrical samples (diameter 8 mm andlength 15 mm) at a heating rate of 5 °C/min. The relative permittivity
+(ε
+r) and quality factor were measured using Hakki Coleman and cavity
+method connected to a vector network analyser (10 MHz-20 GHz,ROHDE& SCHWARZ, ZVB20, Germany). The temperature coe ﬃcient of
+the resonant frequency ( τ
+f) in the temperature range of 25– 85 °C was
+examined using cavity method with a temperature chamber (SU-261,ESPEC CORP. Japan) and calculated using equation (1), while tem-
+perature coe ﬃcient of relative permittivity ( τε) is calculated using
+equation (2)as shown below (equations (1)[56,57] and (2)[58].)
+=−
+∗−°−τff
+f(85 25)10 ppm/ C f85 25
+256
+(1)
+=− + °ττ α 2( ) ppm/ C εf L (2)
+where αLis the linear thermal expansion coe ﬃcient of the dielectric
+sample, τεis the temperature dependence of the relative permittivity,
+and the fis the resonance frequency of the sample at di ﬀerent tem-
+peratures.
+Bosman and Havinga's correction [ 59] for the relative permittivity
+was calculated using the equation (3)for the porosity corrected relative
+permittivity, where Pis the porosity of the dielectric sample
+=+εε P (1 1.5 ) corrected measured (3)
+3. Results and discussion
+Fig. 1 depicts the X-ray powder di ﬀraction pattern (XRPD) of pure
+and Ag 2O (0.5, 1 and 2 wt%) added CMO sintered at 500 °C. All the
+peaks of pure CMO in the XRPD pattern is indexed based on CMO re-
+ported in the standard ICDD ﬁle card no: 073-0488 and 04-009-2226. It
+is also evident that the peak positions in the XRPD pattern of pure anddoped CMO closely coincide, which indicate that this small doping of
+Ag
+2O does not cause any noticeable alterations in the main crystal
+structure. In order to con ﬁrm the structure, a slow scan XRPD is carried
+out for 0.5 wt% of Ag 2O added CMO followed by Rietveld re ﬁnement
+using PDXL2 (Analysis incl. Rietveld). Fig. 2 (a) shows the Rietveld
+reﬁnement results of 0.5 wt% Ag 2O added CMO sintered at 500 °C. The
+crystal structure of CMO is taken as starting model for Rietveld re-
+ﬁnement as there is no observable changes in the structure by doping
+(Fig. 1) and all peaks are indexed by triclinic structure (P-1 (2)) of CMO.
+The peaks are clearly visible in the XRPD pattern ( Fig. 2 (a)) compared
+toFig. 1, due to the slow scan rate used for the characterization. A small
+shift is observed in the XRD pattern of Figs. 1 and 2 (a) due to the
+diﬀerent measurement instruments used. The re ﬁnement was stable
+Fig. 1. X-ray powder di ﬀraction pattern of pure CMO and Ag 2O (0.5, 1, 2 wt%) added
+CMO sintered at 500 °C.N. Joseph et al. Composites Part B 141 (2018) 214–220
+215
+with low R-factors as shown in Fig. 2 (b). The re ﬁnement results reveal
+that the major phase of about 98.6% (qualitative value) is CuMoO 4and
+the remaining 1.4% (qualitative value) is that of secondary phase
+Cu2Ag2(MoO 4)3(ICDD File Card No: 01-078-2590). Table 1 shows the
+lattice parameters of major CuMoO 4phase while that of the secondary
+phase is not given as it may not be precise owing to its weak XRPD
+peaks. The copper silver molybdate (Cu 2Ag2(MoO 4)3) (ICDD File Card
+No: 01-078-2590) has peaks at 2 θof 16.6, 25.2, 25.5, 31.6 and 33.1°,
+which coincides with the peaks of CMO and are indexed in Fig. 1.I ti s
+diﬃcult to analyse the secondary phase due to the low concentration
+and hence further investigation is needed. The presence of secondary
+phase is also observed from backscattered electron image shown in
+Fig. 2 (c). The silver oxide may melt at around 300̊C and forms metallic
+silver which may react with the matrix to form the compound of coppersilver molydate. During sintering at 500 ̊C and above, the new phase
+melted as observed from the SEM image, which further point out that ithas low melting temperature of below 500 ̊C and hence may assist in
+the densiﬁ cation of the CMO. Similar observations were also reported
+[60-62 ].
+Fig. 3 shows the bulk density and densiﬁ cation of CMO composite
+ceramics as a function of the sintering temperature. The densi ﬁcation is
+calculated by comparing the bulk density of the composite to that ofpure CMO ceramic, as it is di ﬃcult to obtain the theoretical density of
+the composite. The CMO composite ceramics exhibit an increase indensity as the sintering temperature increases from 350 to 500
+°C and
+remains almost constant at 500°C. Moreover, the density also slightly
+increases with dopant concentration. This may be due to the presence of
+an additional phase as observed from Fig. 2 . The densiﬁ cation also
+follows similar behaviour with increase in sintering temperature.Densiﬁcation of 96% is achieved for CMO ceramic by 0.5 wt% addition
+of Ag
+2O after sintering at 500 °C, being 150 °C lower than that for the
+pure CMO [ 43]. Further sintering at 550 °C results only in slightly im-
+proved densi ﬁcation. Similar results are obtained for 1 and 2 wt% Ag 2O
+added samples and the achieved densi ﬁcations are 96.3% and 96.8%,
+respectively at 500 °C. The reduction of sintering temperature may bedue to the formation of trace amount of low melting compound, whichenhances the densi ﬁcation rate at lower temperature [ 60-62 ]. There-
+fore, addition of Ag
+2O can promote faster grain growth that results in
+good densiﬁ cation at lower temperature. The conclusions according to
+the density measurements show that the preferred sintering tempera-ture of the Ag
+2O doped CMO ceramic is 500 °C.
+The secondary electron images of the polished and thermally etched
+surface of the CMO composite ceramics after sintering at 450 °C, 500 °C
+and 550 °C are shown in Fig. 4 . These images provide a good insight to
+the densiﬁ cation of CMO ceramic with Ag 2O addition in the sintering
+temperature range of 450 –500 °C. The microstructure of the Ag 2O
+added CMO ceramics (0.5, 1 and 2 wt%) sintered at 450 °C shown inFig. 4 (a, b and c) exhibits some porosity which is in agreement with its
+densiﬁcation values of 81, 85 and 87% respectively. Further increase in
+sintering temperature to 500 °C ( Fig. 4 d, e and f) results in much denser
+microstructure with almost uniform grains. SEM images of the sinteredsamples at 550 °C given in Fig. 4 (g, h and i) exhibit not much im-
+provement in the densiﬁ cation. The microstructure of 0.5 wt% of Ag
+2O
+Fig. 2. (a) Slow scan X-ray powder di ﬀraction pattern and Rietveld
+reﬁnement results, (b) re ﬁnement ﬁtness and (c) back scattered
+electron image of 0.5 wt % Ag 2O added CMO sintered at 500 °C.
+Table 1
+Reﬁned lattice parameters.
+Lattice parameters CuMoO 4
+a (Å) 6.7876 (0.00017)
+b (Å) 8.3734 (0.00021)
+c (Å) 9.9056 (0.00025)
+Volume (Å3) 518.8670 (0.0232)
+Quantitative value (%) 98.6165 (0.4055)
+Space group P-1 (2)
+Fig. 3. (a) Bulk density and (b) densi ﬁcation of CMO composite ceramics with sintering
+temperature in the range of 350 –550 °C.N. Joseph et al. Composites Part B 141 (2018) 214–220
+216
+doped sample shows more uniform and homogeneous grains compared
+to the other doping levels. In general, the average grain size of the
+samples shows some increase in dopant concentration. It may be due to
+the rapid grain growth facilitated by the increase in Ag 2O content with
+results in more non-uniform grains owing to the formation of lowmelting new phase [63].
+The measured CTE values ( Fig. 5) of the CMO composite ceramics
+sintered at 500 °C in the temperature range of 25 –300 °C are in the
+range of 4.7 –5.2 ppm/
+oC. This value being very close to the CTE value
+of Si, makes this composition interesting substrate for device levelpractical applications. The CTE slightly increases with increase in Ag
+2O
+concentration and may be due to the contribution of the new phaseformed.
+The relative permittivity and Qf of CMO composite ceramics as a
+function of sintering temperature from 350 °C to 550 °C at about fre-
+quency of 12 GHz is presented in Fig. 6 . As the sintering temperature is
+increased from 350 °C to 550 °C, both relative permittivity and Qf va-lues also increased as expected. The rise is tremendous up to sintering
+temperature of 500 °C and further sintering to 550 °C results only in a
+slight increase. These results are well in line with the density mea-
+surements and microstructure observed. It is also clear from the SEM
+images ( Fig. 4 ) that there is an increase in the densiﬁ cation on in-
+creasing the temperature from 450 to 500 °C, and not much improve-ment at 550 °C. The relative permittivity increases from 3.8 to 8 with
+rise in sintering temperature from 350 °C to 500 °C and increases to
+8.2 at 550 °C for 0.5 wt% of Ag
+2O added CMO. Similarly for 1 wt% of
+Ag2O added CMO, the relative permittivity changes from 3.8 to 8.3 for
+the same increase of temperature to 500 °C and became 8.5 at 550 °C. In
+the case of 2 wt% of Ag 2O added CMO, the increase of relative per-
+mittivity is from 4.1 to 8.8 and then to 9.1 for the same sintering
+Fig. 4. Microstructure (SE2 image) of CMO doped with Ag 2O (a) 0.5 (b) 1 (c) 2 wt% sintered at 450 °C, (d) 0.5 (e) 1 (f) 2 wt% sintered at 500 °C, (g) 0.5 (h) 1 (i) 2 wt% sintered at 550 °C.
+Fig. 5. Thermal expansion of CMO composite ceramics sintered at 500 °C in the tem-
+perature range of 25 –300 °C.N. Joseph et al. Composites Part B 141 (2018) 214–220
+217
+temperature increase. The porosity corrected value of relative permit-
+tivity for the 0.5, 1 and 2 wt% of Ag 2O added samples sintered at 500 °C
+is 8.5, 8.8 and 9.2 respectively. The slight di ﬀerence in the permittivity
+values of these composites can be accounted to their small di ﬀerence in
+their densi ﬁcation ( Fig. 3) as well as due to the presence of the new
+phase as evident from the SEM image ( Fig. 2). Similar trend is followed
+in the variation of the Qf with temperature. For 0.5, 1 and 2 wt% ofAg
+2O added CMO, the Qf increases from 37000 to 39000 GHz,
+32000 –34000 GHz and 27000 –28000 GHz, respectively, when the sin-
+tering temperature is increased from 500 °C to 550 °C. The small in-
+crease in both relative permittivity and Qf with an increase in sintering
+temperature above 500 °C may be due to the slight change in densi ﬁ-
+cation, which is clearly evident from Fig. 3 and microstructure images
+(Fig. 4). Furthermore, the relative permittivity slightly increases while
+Qf decreases with increase in Ag 2O concentration in the CMO. It may
+corresponds to the Ag 2O addition due to the presence of small amount
+of new phase (copper silver molybdate) as evident from Fig. 2. The
+quality factor depends on many factors such a densiﬁ cation, pores,
+grain sizes/boundaries, and secondary phases etc. The grains appearedto be more uniform and homogeneous for 0.5 wt% of Ag
+2O doped
+sample, while growth is observed to be non-uniform with increase indopant concentration as clear from Fig. 4. The non-uniform grains due
+to the rapid grain growth with increase in dopant concentration mayalso account for the decrease in Qf value [ 63]. Further investigation is
+needed to know about the dielectric properties of the new phase, as it isnot well studied. Dielectric and structural properties of Li
+2
+(M2+)2Mo3O12(M = An, Ca,In) ceramics with lyonsite related struc-
+tures having ultra-low sintering temperature are reported while di-
+electric properties of copper silver molybdate is not reported [ 64]. The
+silver molybdate is reported to have εrof 8.1 and Qf of 17 000 GHz
+[65]. All the above observations indicate that the CMO-Cu 2Ag2(MoO 4)3
+composite ceramics can be well sintered at 500 °C with good densi ﬁ-
+cation and microwave dielectric properties.
+The temperature dependence of microwave dielectric properties of
+the ceramics is critical for practical applications. The resonant fre-quency of the CMO composite ceramics sintered at 500 °C measured in
+the temperature range of 25 °C to 85 °C is shown in Fig. 7 . As the
+temperature is increased from 25 °C to 85 °C, the resonant frequencyslightly decreased linearly for 0.5, 1 and 2 wt% of Ag
+2O added CMO.
+Hence, the CMO-Cu 2Ag2(MoO 4)3composite ceramics exhibit τfin the
+range of -31 to -33 ppm/oC. The τεis calculated from τfand CTE values
+using equation (2)and is found to be in the range of 52– 56 ppm/oC. The
+Fig. 6. (a)εrand (b) Qf of CMO composite ceramics as a function of sintering temperature
+at 12 GHz.
+Fig. 7. Variation of resonant frequency of CMO composite ceramics sintered at 500 °C as a
+function of temperature.
+Fig. 8. (a) X-ray powder di ﬀraction pattern (b) Back scattered electron images of 2 wt% Ag 2O added CMO with 50 wt% of Al co ﬁred at 500 °C.N. Joseph et al. Composites Part B 141 (2018) 214–220
+218
+compatibility of Al as a material for electrodes with the CMO composite
+ceramics can be analysed by the XRPD and backscattered electron
+images of the co ﬁred samples shown in Fig. 8 . The XRPD ( Fig. 8 (a))
+shows peaks only related to CMO and Al which indicate that no inter-action occurs between the ceramic and Al. The peaks of Al have higher
+intensity and may be due to the presence of 50 wt% of Al metal, which
+is having large particle size that of matrix. SEM images of the co ﬁred
+samples ( Fig. 8 (b)) exhibit only two di ﬀerent type of grains where the
+darker grains belong to Al metal while the lighter one to matrix. Hence,
+Al metal can be used as an electrode for the CMO-Cu
+2Ag2(MoO 4)3
+composite ceramics. The larger grain size of the Al observed is due tothe larger particle size of the Al initially used.
+To understand the e ﬀect of Ag
+2O on the properties of CMO, the
+properties of CMO composite ceramics sintered at 500 °C is compared tothat of pure CMO ( Table 2). It is evident that relative permittivity, τ
+f
+and CTE of the CMO were not a ﬀected much by the Ag 2O addition
+while Qf decreases with increase in Ag 2O addition. These composites
+can be accounted from the application point of view, considering thelowering of sintering temperature achieved along with good dielectric
+and thermal properties. Table 3 compares the microwave dielectric
+properties of some low sintering temperature materials (400-500 °C)with relative permittivity around 8 [ 17,54,55,65]. The results indicate
+that Ag
+2O doped CMO can serve as a potential candidate for ULTCC
+applications owing to its low sintering temperature with good densi ﬁ-
+cation while keeping the good dielectric and thermal properties.
+4. Conclusions
+Ultra-low temperature co ﬁred ceramic composites with sintering
+temperature of 500 °C, and good densiﬁ cation of 96% was achieved by
+adding CuMoO 4with a small amount of Ag 2O by simple mixing
+method. The e ﬀect of addition on the microstructure, sintering, densi-
+ﬁcation, thermal and microwave dielectric properties was investigated.The reduction in the sintering temperature is due to the formation of
+trace amount of copper silver molybdate (Cu 2Ag2(MoO 4)3) of about
+1.4% as observed from Rietveld re ﬁnement analysis as well as back-
+scattered SEM image. It was observed, that the Ag 2O doping has very
+little e ﬀect on the structure and the thermal expansion, which was
+5 ppm/oC. The doping has in ﬂuence on the microwave dielectric
+properties especially the quality factor. The Ag 2O added (0.5, 1 and
+2 wt%) samples exhibit εr,Qf and τfin the range of 8– 9, 37000-
+26000 GHz at about 12 GHz and -31 to -33 ppm/oC, respectively. The
+CMO-Cu 2Ag2(MoO 4)3composite ceramics are found to be compatible
+with Al electrode. The present work results in obtaining compositeswith di ﬀerent dielectric properties and good thermal properties at very
+low sintering temperature without much a ﬀecting the structure by
+small doping, which are useful for multilayer packages and substrates
+and can be applicable for other high temperature ceramics with good
+properties. Hence, CuMoO
+4-Cu 2Ag2(MoO 4)3composite ceramics with
+good densiﬁ cation, thermal and dielectric properties can be used as a
+promising material for various practical ULTCC applications.
+Acknowledgement
+The authors are thankful to European Research Council Project No:
+24001893 for ﬁnancial support.
+References
+[1]Gupta TK, Jean JH. Principles of the development of a silica dielectric for micro-
+electronics. J Mater Res 1996;11:243 –63.
+[2]Bailey A, Foley W, Hageman M, Murray C, Piloto A, Sparks K, et al. Miniature LTCC
+ﬁlters for digital receivers. IEEE MMT-S Dig 1997;2:999 –1002 .
+[3]Sebastian MT, Jantunen H. Low loss dielectric materials for LTCC applications: areview. Int Mater Rev 2008;53:57 –90.
+[4]Axelsson K, Alford NM. Bismuth titanates candidates for high permittivity LTCC. JEur Ceram Soc 2006;26:1933 –6.
+[5]Valant M, Suvorov D. Chemical compatibility between silver electrodes and low-
+ﬁring binary-oxide compounds: conceptual study. J Am Ceram Soc 2000;83:2721 –9.
+[6]Varghese J, Vahera T, Ohsato H, Jantunen H. Novel low-temperature sinteringceramic substrate based on indialite/cordierite glass-ceramics. Jpn J Appl Phys
+2017;56:10PE01 .
+[7]Surjith A, Ratheesh R. High Q ceramics in the ACe
+2(MoO 4)4(A=Ba, Sr and Ca)
+system for LTCC applications. J Alloy Comp 2013;550:169 –72.
+[8] Varghese J, Siponkoski T, Nelo M, Sebastian MT, Jantunen H. Microwave dielectric
+properties of low-temperature sinterable α-MoO 3. J Eur Ceram Soc 2017. http://dx.
+doi.org/10.1016/j.jeurceramsoc.2017.11.027 .
+[9]Zhu X, Wang Z, Su X, Vilarinho PM. New Cu 3TeO 6ceramics: phase formation and
+dielectric properties. ACS Appl Mater Interfaces 2014;6:11326 –32.
+[10] Zhou D, Guo D, Li WB, Pang LX, Yao X, Wang D-W, et al. Novel temperature stable
+high-ε rmicrowave dielectrics in the Bi 2O3-TiO 2-V2O5system. J Mater Chem C
+2016;4:5357 –62.
+[11] Pang L-X, Zhou D, Qi Z-M, Liu W-G, Yue ZX, Reaney IM. Structure property re-
+lationships of low sintering temperature scheelite-structured (1-x)BiVO 4–xLaNbO 4
+microwave dielectric ceramics. J Mater Chem C 2017;5:2695 –701.
+[12] Sebastian MT, Wang H, Jantunen H. Low temperature co- ﬁred ceramics with ul-
+tralow sintering temperature: a review. Curr Opin Solid State Mater Sci
+2016;20:151 –70.
+[13] Subodh G, Sebastian MT. Glass free Zn 2Te3O8microwave ceramic for LTCC appli-
+cations. J Am Ceram Soc 2007;90:2266 –8.
+[14] Honkamo J, Jantunen H, Subodh G, Sebastian MT, Mohanan P. Tape casting and
+dielectric properties of Zn 2Te3O8based ceramics with an ultra-low sintering tem-
+perature. Int J Appl Ceram Technol 2009;6:531 –6.
+[15] Varghese J, Gopinath S, Sebastian MT. E ﬀect of glass ﬁllers in Cu 2ZnNb 2O8cera-
+mics for advanced microwave applications. Mater Chem Phys 2013;137:811 –5.
+[16] Varghese J, Siponkoski T, Teirikangas M, Sebastian MT, Uusimaki A, Jantunen H.Structural, dielectric, and thermal Properties of Pb free molybdate based ultralow
+temperature glass. ACS Sustainable Chem Eng 2016;4:3897 –904.
+[17] Zhang GQ, Guo J, He L, Zhou D, Wang H, Koruza J, et al. Preparation and micro-wave dielectric properties of ultralow temperature sintering ceramics in K
+2O-MoO 3
+binary system. J Am Ceram Soc 2014;97:241 –5.
+[18] Zhang G, Wang H, Guo J, He L, Wei DD, Yuan QB. Ultra low sintering temperature
+microwave dielectric ceramics based on Na 2O-MoO 3binary system. J Am Ceram
+Soc 2015;98:528 –33.
+[19] Liao Q, Wang Y, Jiang F, Guo D. Ultra low glass free Li 3FeMo 3O12microwave di-
+electrics. J Am Ceram Soc 2014;97:2394 –6.
+[20] Zhou D, Randall CA, Wang H, Pang LX, Yao X. Microwave dielectric ceramics inLi
+2O-Bi 2O3-MoO 3system with ultra-low sintering temperatures. J Am Ceram Soc
+2010;93:1096 –100.
+[21] Wang SF, Wang YR, Hsu YF, Lu HC, Tsai JS. Ultra-low ﬁre Te 2(Mo 1-xWx)O7cera-
+mics: microstructure and microwave dielectric properties. J Am Ceram SocTable 2
+Comparison of the properties of pure and Ag 2O doped CMO.
+Properties CMO
+[43]Ag2O doped CMO (wt. %)
+0.5 1 2
+S.Ta(oC) 650 500 500 500
+Densiﬁcation (%) 96 96.0 96.3 96.8
+Qf (GHz) 53000 37000 32000 26000
+εr 7.9 8.0 8.3 8.8
+Porosity corrected εr 8.4 8.5 8.8 9.2
+τf(ppm/oC) −36 −32 −31 −33
+CTE (ppm/oC) 4.6 4.7 4.9 5.2
+aS.T. Sintering Temperature.
+Table 3Comparison of microwave dielectric properties of some low sintering temperature di-electric ceramics (400-500 °C).
+Composition S.T
+a(oC) εr Qf (GHz) τf(ppm/oC) Reactivity
+with Ag or AlRef.
+NaAgMoO 4 400 7.9 33000 −120 – [54]
+(Na 1.2Ag0.8)
+MoO 4410 8.1 44800 −82 – [55]
+Ag2MoO 4 450 8.1 17000 −133 – [65]
+K2Mo2O7 460 7.5 22300 −63 Yes for Ag, no
+for Al[17]
+CMO-0.5
+Ag2O500 8.0 37000 −32 Yes for Ag, no
+for AlThiswork
+CMO-1 Ag
+2O 500 8.3 32000 −31 Yes for Ag, no
+for AlThiswork
+CMO-0.5
+Ag
+2O500 8.8 26000 −33 Yes for Ag, no
+for AlThiswork
+aS.T. Sintering Temperature.N. Joseph et al. Composites Part B 141 (2018) 214–220
+219
+2010;93:4071 –4.
+[22] Xie HD, Xi HH, Chen C, Zhou D. Microwave dielectric properties of two low tem-
+perature sintering ceramics in the PbO –WO 3binary system. Ceram Int
+2015;41:10287 –1092 .
+[23] Pang LX, Zhou D, Guo J, Yue ZX, Yao X. Microwave dielectric properties of
+(Li0.5Ln0.5) MoO4 (Ln = Nd, Er, Gd, Y, Yb, Sm, and Ce) ceramics. J Am Ceram Soc
+2015;98:130 –5.
+[24] Zhou D, Randall CA, Pang LX, Wang H, Guo J, Zhang GQ, et al. Microwave di-
+electric properties of (AB) 1/2MoO 4(A = Li, Na, K, Rb, Ag) type ceramics with ultra-
+lowﬁring temperatures. Mater Chem Phys 2011;129:688 –92.
+[25] Wang SF, Wang YR, Hsu YF, Tsai JS. Densi ﬁcation, microstructure and microwave
+dielectric properties of ultra-low ﬁre BaTe 4O9-TiTe 3O8ceramic composites. J Eur
+Ceram Soc 2010;30:1737 –41.
+[26] Zhou D, Li WB, Guo J, Pang LX, Qi ZM, Shao T, et al. Structure phase evolution and
+microwave dielectric properties of (Ag0.5Bi0.5) (Mo0.5W0.5)O4 ceramic with
+ultra-low sintering temperature. Inorg Chem 2014;53:5712 –6.
+[27] Zhou D, Pang LX, Xie HD, Guo J, He B, Qi ZM, et al. Crystal structure and micro-wave dielectric properties of an ultralow temperature ﬁred (AgBi)
+0.5WO 4ceramic.
+Eur J Inorg Chem 2014;2014:296 –301.
+[28] Xu S, Chen L, Gong M, Hu X, Zhang X, Zhou Z. Characterization and engineeringapplication of a novel ceramic composite insulation material. Composites Part B
+2017;111:143 –7.
+[29] Baryshnikov SV, Charnaya EV, Milinskii AYu, Antonov AA, Bugaev AS. Phasetransitions in the (BaTiO
+3)x/(BiFeO 3)1-x composite ceramics: dielectric studies.
+Composites Part B 2015;80:15 –9.
+[30] Wang FJ, Li W, Xue MS, Yao JP, Lu JS. BaTiO 3-polyethersulfone nanocomposites
+with high dielectric constant and excellent thermal stability. Composites Part B
+2011;42:87 –91.
+[31] Halawani N, Auge JL, Morel H, Gain O, Pruvost S. Electrical, thermal and me-chanical properties of poly-etherimideepoxy-diamine blend. Composites Part B
+2017;110:530 –41.
+[32] Su J, Zhang J. Improvement of mechanical and dielectrical properties of ethylene
+propylene diene monomer (EPDM)/barium titanate (BaTiO
+3)by layered mica and
+graphite ﬂakes. Composites Part B 2017;112:148 –57.
+[33] Brito-Pereira R, Ribeiro C, Lanceros-Mendez S, Martins P. Magnetoelectric response
+on Terfenol-D/P(VDF-TrFE) two-phase composites. Composites Part B2017;120:97 –102.
+[34] Xu X-l, Yang C-j, Yang J-h, Huang T, Zhang N, Wang Y, et al. Excellent dielectricproperties of poly(vinylidene ﬂuoride) composites based on partially reduced gra-
+phene oxide. Composites Part B 2017;109:91 –100.
+[35] Joseph N, Varghese J, Sebastian MT. Graphite reinforced polyvinylidene ﬂuoride
+composites an e ﬃcient and sustainable solution for electromagnetic pollution.
+Composites Part B 2017;123:271 –8.
+[36] Suematsu K, Arimura M, Uchiyama N, Saita S, Makino T. Synthesis of BaTiO
+3/
+polymer composite ink to improve the dielctric properties of thin ﬁlms. Composites
+Part B 2016;104:80 –6.
+[37] Hui D, Lau KT. The Revolutionary creation of new advanced materials- carbonnanotube composites. Composite Part B 2002;33:263 –77.
+[38] Rajapakse YDS, Hui D. Marine composites: foreword. Composites Part B
+2004;35:447 –50.
+[39] Poh CL, Mariatti M, Noor AFM, Sidek O, Chuah TP, Chow SC. Dielectric propertiesof surface treated multi-walled carbon nanotube/epoxy thin ﬁlm composites.
+Composites Part B 2016;85:50 –8.
+[40] Goyal RK, Katkade SS, Mule DM. Dielectric, mechanical and thermal properties ofpolymer/BaTiO
+3composites for embedded capacitor. Composites: Part B
+2013;44:128 –32.
+[41] Costa P, Silva J, Mendez SL. Strong increase of the dielectric response of carbon
+nanotube/poly(vinylidene ﬂuoride) composites induced by carbon nanotube and
+pretreatment. Composites Part B 2016;93:310 –6.
+[42] Siponkoski T, Nelo M, Peräntie J, Juuti J, Jantunen H. BaTiO 3–P(VDF-TrFE) com-
+posite ink properties for printed decoupling capacitors. Composites: Part B
+2015;70:201 –5.[43] Joseph N, Varghese J, Siponkoski T, Teirikangas M, Sebastian MT, Jantunen H.Glass free CuMoO
+4ceramic with excellent dielectric properties for ultra-low tem-
+perature co ﬁred ceramic applications. ACS Sustain Chem Eng 2016;4:5632 –9.
+[44] Ito T, Takagi H, Asano T. Drastic and sharp change in color, shape, and magnetism
+in transition of CuMoO 4single crystals. Chem Mater 2009;21:3376 –9.
+[45] Thiry E, Gaudon M, Payen C, Daro N, Létard JF, Gorsse S, et al. On the cyclability ofthe thermochromism in CuMoO
+4and its tungsten derivatives CuMo 1–xWxO4
+(x < 0.12). Chem Mater 2008;20:2075 –7.
+[46] Yanasen I, Mizuno T, Kobayashi H. Structural phase transition and thermochromicbehavior of synthesized W-substituted CuMoO
+4. Ceram Int 2013;39:2059 –64.
+[47] Gaudon M, Riml C, Turpain A, Labrugere C, Delville MH. Investigation of thechromic phase transition of CuMo
+0.9W0.1O4induced by surface protonation. Chem
+Mater 2010;22:5905 –11.
+[48] Gaudon M, Deniard P, Demourgues A, Thiry AE, Carbonera C, Nestour AL, et al.Unprecedented “One-Finger-Push ”-induced phase transition with a drastic color
+change in an inorganic material. Adv Mater 2007;19:3517 –9.
+[49] Shadduck H, Truckai C. Medical instrument with thermochromic or piezochromic
+surface indicators. 2003. p. 1 –15. Pub. No.: US 2003/0216732 A1 .
+[50] Gutierrez VB, Cornu L, Demourgues A, Gaudon M. CoMoO
+4/CuMo 0.9W0.1O4mix-
+ture as an e ﬃcient piezochromic sensor to detect temperature/pressure shock
+parameters. ACS Appl Mater Interfaces 2015;7:7112 –7.http://dx.doi.org/10.1021/
+am508652h .
+[51] Hu Z-S, Hung F-Y, Chang S-J, Hsieh W-K, Chen K-J. Align Ag nanorods via oxidation
+reduction growth using RF-sputtering. J Nanomater 2012;2012:1 –6.http://dx.doi.
+org/10.1155/2012/345086 . Article ID 345086.
+[52] Wang C, Fang QF, Zhu ZG. Enhanced dielectric properties of low temperature
+sintered SrBi 2Nb2O9/Ag composites. Appl Phys Lett 2002;80:3578 –80.
+[53] Hwang HJ, Watari K, Sando M, Toriyama M. Low temperature sintering and highstrength Pb(Zr,Ti)O
+3- matrix composites incorporating silver particles. J Am Ceram
+Soc 1997;80:791 –3.
+[54] Zhou D, Pang L-X, Qi Z-M, Jin B-B, Yao X. Novel ultra- low temperature co ﬁred
+microwave dielectric ceramic at 400 degrees and its chemical compatibility with
+base metal. Sci Rep 2014;4(1 –4):5980 .
+[55] Zhou D, Li J, Pang L-X, Wang D-W, Reaney M. Novel water insoluble (Na xAg2-x)
+MoO 4(0≤x≤2) microwave dielectric ceramics with spinel structure sintered at
+410 degrees. J Mater Chem C 2017;5:6086 –91.
+[56] Sebastian MT. Dielectrics for wireless communications. UK: Elsevier; 2008 .
+[57] Pang LX, Liu WG, Zhou D, Yue ZX. Novel glass free low temperature ﬁred micro-
+wave dielectric ceramics: Bi(Ga 1/3Mo2/3)O4. Ceram Int 2016;42:4574 –7.
+[58] Chiang C, Wang SF, Wang YR, Wei WCJ. Densi ﬁcation and microwave dielectric
+properties of CaO-B 2O3-SiO 2system glass-ceramics. Ceram Int 2008;34:599 –604.
+[59] Bosman J, Havinga EE. Temperature dependence of dielectric constants of cubicionic compounds. Phys Rev 1963;129:1593 –600.
+[60] Jeong B-J, Joung M-R, Kweon S-H, Kim J-S, Nahm S, Choi J-W, et al. E ﬀect of Bi
+2O3
+doping on the sintering temperature and microwave dielectric properties of
+LiAlSiO 4. J Am Ceram Soc 2012;95:1811 –3.
+[61] Zhang TS, Ma J, Kong LB, Chan SH, Hing P, Kilner JA. Iron oxide as an e ﬀective
+sintering aid and a grain boundary scavenger for ceria-based electrolytes. SolidState Ionics 2004;167:203 –7.
+[62] Tianshu Z, Hing P, Huang H, Kilner J. Early-stage sintering mechanisms of Fe-dopedCeO
+2. J Mater Sci 2002;37:997 –1003 .
+[63] Lee Y, Yoo J, Lee K, Kim I, Song J, Park YW. Dielectric and piezoelectric char-acteristics of the non-stoichiometric (Na,K)NbO
+3ceramics doped with CuO. J Alloy
+Comp 2010;506:872 –6.
+[64] Zhou D, Randall CA, Pang LX, Wang H, Wu XG, Guo J, et al. Microwave dielectricproperties of Li
+2(M2+)2Mo3O12and Li 3(M3+)Mo 3O12(M = Zn, Ca, Al, and In)
+lyonsite related type ceramics with ultra-low sintering temperatures. J Am CeramSoc 2011;94:802 –5.
+[65] Zhou D, Li W-B, Pang L-X, Guo J, Qi Z-M, Shao T, et al. Sintering behavior anddielectric properties of ultra-low temperature ﬁred silver molybdate ceramics. J Am
+Ceram Soc 2014;97:3597 –601.N. Joseph et al.
+Composites Part B 141 (2018) 214–220
+220

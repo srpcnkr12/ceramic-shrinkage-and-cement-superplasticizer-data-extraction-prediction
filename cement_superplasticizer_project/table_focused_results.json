@@ -1,0 +1,15 @@
+{
+  "paper_name": "Table_Test_001",
+  "table_extraction": [],
+  "pattern_extraction": {
+    "pdi": [
+      "1.76"
+    ]
+  },
+  "combined_data": {
+    "polymer_data": {},
+    "experimental_data": {},
+    "performance_data": {},
+    "confidence_scores": {}
+  }
+}

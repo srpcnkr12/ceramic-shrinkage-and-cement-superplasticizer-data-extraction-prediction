@@ -1,0 +1,2226 @@
+{
+  "summary": {
+    "total_papers": 25,
+    "processed_papers": 25,
+    "total_figures": 235,
+    "papers_processed": [
+      {
+        "paper": "6-1-s2.0-S0008884618307907-main.pdf",
+        "figures_extracted": 6
+      },
+      {
+        "paper": "20-1-s2.0-S0950061818332161-main.pdf",
+        "figures_extracted": 9
+      },
+      {
+        "paper": "2-1-s2.0-S095894651930558X-main.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "23-ng2013.pdf",
+        "figures_extracted": 13
+      },
+      {
+        "paper": "1-1-s2.0-S0950061820315816-main.pdf",
+        "figures_extracted": 12
+      },
+      {
+        "paper": "10-1-s2.0-S0008884614000593-main.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "7-c3sm51030a.pdf",
+        "figures_extracted": 9
+      },
+      {
+        "paper": "18-materials-18-03416.pdf",
+        "figures_extracted": 5
+      },
+      {
+        "paper": "15-1-s2.0-S2352710221016442-main-2.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "21-1-s2.0-S0950061817314885-main.pdf",
+        "figures_extracted": 7
+      },
+      {
+        "paper": "9-1-s2.0-S0008884617301795-main.pdf",
+        "figures_extracted": 11
+      },
+      {
+        "paper": "16-1-s2.0-S0008884620316148-main.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "8-lange2015.pdf",
+        "figures_extracted": 6
+      },
+      {
+        "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement.pdf",
+        "figures_extracted": 11
+      },
+      {
+        "paper": "11-1-s2.0-S002197971200433X-main.pdf",
+        "figures_extracted": 8
+      },
+      {
+        "paper": "19-1-s2.0-S0950061823008905-main.pdf",
+        "figures_extracted": 9
+      },
+      {
+        "paper": "25-1-s2.0-S0008884620316239-main.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of.pdf",
+        "figures_extracted": 8
+      },
+      {
+        "paper": "4-schmid2021.pdf",
+        "figures_extracted": 8
+      },
+      {
+        "paper": "12-alonso2013.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "3-1-s2.0-S1359836821004613-main.pdf",
+        "figures_extracted": 12
+      },
+      {
+        "paper": "17-1-s2.0-S095006181631769X-main.pdf",
+        "figures_extracted": 10
+      },
+      {
+        "paper": "22-tian2019.pdf",
+        "figures_extracted": 14
+      },
+      {
+        "paper": "13-1-s2.0-S2352710220302795-main.pdf",
+        "figures_extracted": 7
+      },
+      {
+        "paper": "14-1-s2.0-S0958946524003585-main.pdf",
+        "figures_extracted": 10
+      }
+    ]
+  },
+  "all_figures": [
+    {
+      "paper": "6-1-s2.0-S0008884618307907-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "6-1-s2.0-S0008884618307907-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/6-1-s2.0-S0008884618307907-main_page1_fig1.jpeg",
+      "size_mb": 0.176,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "6-1-s2.0-S0008884618307907-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "6-1-s2.0-S0008884618307907-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/6-1-s2.0-S0008884618307907-main_page1_rendered.png",
+      "size_mb": 0.344,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "6-1-s2.0-S0008884618307907-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "6-1-s2.0-S0008884618307907-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/6-1-s2.0-S0008884618307907-main_page2_rendered.png",
+      "size_mb": 0.431,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "6-1-s2.0-S0008884618307907-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "6-1-s2.0-S0008884618307907-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/6-1-s2.0-S0008884618307907-main_page3_rendered.png",
+      "size_mb": 0.394,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "6-1-s2.0-S0008884618307907-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "6-1-s2.0-S0008884618307907-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/6-1-s2.0-S0008884618307907-main_page4_rendered.png",
+      "size_mb": 0.392,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "6-1-s2.0-S0008884618307907-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "6-1-s2.0-S0008884618307907-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/6-1-s2.0-S0008884618307907-main_page5_rendered.png",
+      "size_mb": 0.388,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "20-1-s2.0-S0950061818332161-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page1_fig1.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "20-1-s2.0-S0950061818332161-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page1_fig2.jpeg",
+      "size_mb": 0.029,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "20-1-s2.0-S0950061818332161-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page1_rendered.png",
+      "size_mb": 0.345,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "20-1-s2.0-S0950061818332161-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page2_rendered.png",
+      "size_mb": 0.505,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "20-1-s2.0-S0950061818332161-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page3_rendered.png",
+      "size_mb": 0.262,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "20-1-s2.0-S0950061818332161-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page4_rendered.png",
+      "size_mb": 0.424,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "20-1-s2.0-S0950061818332161-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page5_fig1.jpeg",
+      "size_mb": 0.303,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "20-1-s2.0-S0950061818332161-main_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page5_fig2.jpeg",
+      "size_mb": 0.339,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "20-1-s2.0-S0950061818332161-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "20-1-s2.0-S0950061818332161-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/20-1-s2.0-S0950061818332161-main_page5_rendered.png",
+      "size_mb": 0.788,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "2-1-s2.0-S095894651930558X-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page1_fig1.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "2-1-s2.0-S095894651930558X-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page1_fig2.jpeg",
+      "size_mb": 0.02,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "2-1-s2.0-S095894651930558X-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page1_rendered.png",
+      "size_mb": 0.35,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "2-1-s2.0-S095894651930558X-main_page2_fig1.png",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page2_fig1.png",
+      "size_mb": 0.029,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "2-1-s2.0-S095894651930558X-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page2_rendered.png",
+      "size_mb": 0.447,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "2-1-s2.0-S095894651930558X-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page3_rendered.png",
+      "size_mb": 0.481,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "2-1-s2.0-S095894651930558X-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page4_rendered.png",
+      "size_mb": 0.424,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "2-1-s2.0-S095894651930558X-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page5_fig1.jpeg",
+      "size_mb": 0.182,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "2-1-s2.0-S095894651930558X-main_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page5_fig2.jpeg",
+      "size_mb": 0.131,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "2-1-s2.0-S095894651930558X-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "2-1-s2.0-S095894651930558X-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/2-1-s2.0-S095894651930558X-main_page5_rendered.png",
+      "size_mb": 0.524,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "23-ng2013_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page1_fig2.jpeg",
+      "size_mb": 0.012,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 1,
+      "figure_index": 3,
+      "filename": "23-ng2013_page1_fig3.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page1_fig3.jpeg",
+      "size_mb": 0.064,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "23-ng2013_page1_rendered.png",
+      "filepath": "comprehensive_figures/23-ng2013_page1_rendered.png",
+      "size_mb": 0.418,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "23-ng2013_page2_fig1.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page2_fig1.jpeg",
+      "size_mb": 0.07,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 2,
+      "figure_index": 2,
+      "filename": "23-ng2013_page2_fig2.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page2_fig2.jpeg",
+      "size_mb": 0.039,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "23-ng2013_page2_rendered.png",
+      "filepath": "comprehensive_figures/23-ng2013_page2_rendered.png",
+      "size_mb": 0.526,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "23-ng2013_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page3_fig1.jpeg",
+      "size_mb": 0.051,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "23-ng2013_page3_rendered.png",
+      "filepath": "comprehensive_figures/23-ng2013_page3_rendered.png",
+      "size_mb": 0.413,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "23-ng2013_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page4_fig1.jpeg",
+      "size_mb": 0.078,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "23-ng2013_page4_rendered.png",
+      "filepath": "comprehensive_figures/23-ng2013_page4_rendered.png",
+      "size_mb": 0.531,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "23-ng2013_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page5_fig1.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "23-ng2013_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/23-ng2013_page5_fig2.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "23-ng2013",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "23-ng2013_page5_rendered.png",
+      "filepath": "comprehensive_figures/23-ng2013_page5_rendered.png",
+      "size_mb": 0.483,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "1-1-s2.0-S0950061820315816-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page1_fig1.jpeg",
+      "size_mb": 0.13,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "1-1-s2.0-S0950061820315816-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page1_fig2.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 1,
+      "figure_index": 3,
+      "filename": "1-1-s2.0-S0950061820315816-main_page1_fig3.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page1_fig3.jpeg",
+      "size_mb": 0.029,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "1-1-s2.0-S0950061820315816-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page1_rendered.png",
+      "size_mb": 0.362,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "1-1-s2.0-S0950061820315816-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page2_rendered.png",
+      "size_mb": 0.486,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "1-1-s2.0-S0950061820315816-main_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page3_fig1.jpeg",
+      "size_mb": 0.203,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "1-1-s2.0-S0950061820315816-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page3_rendered.png",
+      "size_mb": 0.498,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "1-1-s2.0-S0950061820315816-main_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page4_fig1.jpeg",
+      "size_mb": 0.255,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 4,
+      "figure_index": 2,
+      "filename": "1-1-s2.0-S0950061820315816-main_page4_fig2.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page4_fig2.jpeg",
+      "size_mb": 0.163,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "1-1-s2.0-S0950061820315816-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page4_rendered.png",
+      "size_mb": 0.443,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "1-1-s2.0-S0950061820315816-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page5_fig1.jpeg",
+      "size_mb": 0.132,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "1-1-s2.0-S0950061820315816-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "1-1-s2.0-S0950061820315816-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/1-1-s2.0-S0950061820315816-main_page5_rendered.png",
+      "size_mb": 0.243,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "10-1-s2.0-S0008884614000593-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page1_fig2.jpeg",
+      "size_mb": 0.012,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 1,
+      "figure_index": 3,
+      "filename": "10-1-s2.0-S0008884614000593-main_page1_fig3.jpeg",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page1_fig3.jpeg",
+      "size_mb": 0.064,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "10-1-s2.0-S0008884614000593-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page1_rendered.png",
+      "size_mb": 0.396,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "10-1-s2.0-S0008884614000593-main_page2_fig1.jpeg",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page2_fig1.jpeg",
+      "size_mb": 0.241,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "10-1-s2.0-S0008884614000593-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page2_rendered.png",
+      "size_mb": 0.395,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "10-1-s2.0-S0008884614000593-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page3_rendered.png",
+      "size_mb": 0.475,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "10-1-s2.0-S0008884614000593-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page4_rendered.png",
+      "size_mb": 0.457,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "10-1-s2.0-S0008884614000593-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page5_fig1.jpeg",
+      "size_mb": 0.069,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "10-1-s2.0-S0008884614000593-main_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page5_fig2.jpeg",
+      "size_mb": 0.155,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "10-1-s2.0-S0008884614000593-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "10-1-s2.0-S0008884614000593-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/10-1-s2.0-S0008884614000593-main_page5_rendered.png",
+      "size_mb": 0.525,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "7-c3sm51030a_page1_rendered.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page1_rendered.png",
+      "size_mb": 0.366,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "7-c3sm51030a_page2_rendered.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page2_rendered.png",
+      "size_mb": 0.409,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "7-c3sm51030a_page3_fig1.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page3_fig1.png",
+      "size_mb": 0.057,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "7-c3sm51030a_page3_rendered.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page3_rendered.png",
+      "size_mb": 0.449,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "7-c3sm51030a_page4_fig1.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page4_fig1.png",
+      "size_mb": 0.024,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "7-c3sm51030a_page4_rendered.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page4_rendered.png",
+      "size_mb": 0.379,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "7-c3sm51030a_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page5_fig1.jpeg",
+      "size_mb": 0.056,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "7-c3sm51030a_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page5_fig2.jpeg",
+      "size_mb": 0.059,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "7-c3sm51030a",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "7-c3sm51030a_page5_rendered.png",
+      "filepath": "comprehensive_figures/7-c3sm51030a_page5_rendered.png",
+      "size_mb": 0.508,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "18-materials-18-03416",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "18-materials-18-03416_page1_rendered.png",
+      "filepath": "comprehensive_figures/18-materials-18-03416_page1_rendered.png",
+      "size_mb": 0.362,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "18-materials-18-03416",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "18-materials-18-03416_page2_rendered.png",
+      "filepath": "comprehensive_figures/18-materials-18-03416_page2_rendered.png",
+      "size_mb": 0.389,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "18-materials-18-03416",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "18-materials-18-03416_page3_rendered.png",
+      "filepath": "comprehensive_figures/18-materials-18-03416_page3_rendered.png",
+      "size_mb": 0.403,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "18-materials-18-03416",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "18-materials-18-03416_page4_rendered.png",
+      "filepath": "comprehensive_figures/18-materials-18-03416_page4_rendered.png",
+      "size_mb": 0.194,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "18-materials-18-03416",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "18-materials-18-03416_page5_rendered.png",
+      "filepath": "comprehensive_figures/18-materials-18-03416_page5_rendered.png",
+      "size_mb": 0.309,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page1_fig1.jpeg",
+      "size_mb": 0.024,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page1_rendered.png",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page1_rendered.png",
+      "size_mb": 0.312,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page2_rendered.png",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page2_rendered.png",
+      "size_mb": 0.363,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page3_rendered.png",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page3_rendered.png",
+      "size_mb": 0.345,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page4_fig1.jpeg",
+      "size_mb": 0.232,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page4_rendered.png",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page4_rendered.png",
+      "size_mb": 0.285,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page5_fig1.jpeg",
+      "size_mb": 0.251,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page5_fig2.jpeg",
+      "size_mb": 0.263,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "15-1-s2.0-S2352710221016442-main-2",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "15-1-s2.0-S2352710221016442-main-2_page5_rendered.png",
+      "filepath": "comprehensive_figures/15-1-s2.0-S2352710221016442-main-2_page5_rendered.png",
+      "size_mb": 0.225,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "21-1-s2.0-S0950061817314885-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page1_fig2.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 1,
+      "figure_index": 3,
+      "filename": "21-1-s2.0-S0950061817314885-main_page1_fig3.jpeg",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page1_fig3.jpeg",
+      "size_mb": 0.029,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "21-1-s2.0-S0950061817314885-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page1_rendered.png",
+      "size_mb": 0.355,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "21-1-s2.0-S0950061817314885-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page2_rendered.png",
+      "size_mb": 0.517,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "21-1-s2.0-S0950061817314885-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page3_rendered.png",
+      "size_mb": 0.325,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "21-1-s2.0-S0950061817314885-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page4_rendered.png",
+      "size_mb": 0.38,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "21-1-s2.0-S0950061817314885-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "21-1-s2.0-S0950061817314885-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/21-1-s2.0-S0950061817314885-main_page5_rendered.png",
+      "size_mb": 0.377,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "9-1-s2.0-S0008884617301795-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page1_fig1.jpeg",
+      "size_mb": 0.023,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "9-1-s2.0-S0008884617301795-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page1_fig2.jpeg",
+      "size_mb": 0.011,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 1,
+      "figure_index": 3,
+      "filename": "9-1-s2.0-S0008884617301795-main_page1_fig3.png",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page1_fig3.png",
+      "size_mb": 0.028,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "9-1-s2.0-S0008884617301795-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page1_rendered.png",
+      "size_mb": 0.376,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "9-1-s2.0-S0008884617301795-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page2_rendered.png",
+      "size_mb": 0.411,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "9-1-s2.0-S0008884617301795-main_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page3_fig1.jpeg",
+      "size_mb": 0.102,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "9-1-s2.0-S0008884617301795-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page3_rendered.png",
+      "size_mb": 0.373,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "9-1-s2.0-S0008884617301795-main_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page4_fig1.jpeg",
+      "size_mb": 0.079,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "9-1-s2.0-S0008884617301795-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page4_rendered.png",
+      "size_mb": 0.395,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "9-1-s2.0-S0008884617301795-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page5_fig1.jpeg",
+      "size_mb": 0.127,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "9-1-s2.0-S0008884617301795-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "9-1-s2.0-S0008884617301795-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/9-1-s2.0-S0008884617301795-main_page5_rendered.png",
+      "size_mb": 0.465,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "16-1-s2.0-S0008884620316148-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page1_fig1.jpeg",
+      "size_mb": 0.021,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "16-1-s2.0-S0008884620316148-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "16-1-s2.0-S0008884620316148-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page1_rendered.png",
+      "size_mb": 0.377,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "16-1-s2.0-S0008884620316148-main_page2_fig1.jpeg",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page2_fig1.jpeg",
+      "size_mb": 0.23,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "16-1-s2.0-S0008884620316148-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page2_rendered.png",
+      "size_mb": 0.452,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "16-1-s2.0-S0008884620316148-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page3_rendered.png",
+      "size_mb": 0.465,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "16-1-s2.0-S0008884620316148-main_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page4_fig1.jpeg",
+      "size_mb": 0.106,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "16-1-s2.0-S0008884620316148-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page4_rendered.png",
+      "size_mb": 0.39,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "16-1-s2.0-S0008884620316148-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page5_fig1.jpeg",
+      "size_mb": 1.16,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "16-1-s2.0-S0008884620316148-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "16-1-s2.0-S0008884620316148-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/16-1-s2.0-S0008884620316148-main_page5_rendered.png",
+      "size_mb": 0.331,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "8-lange2015",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "8-lange2015_page1_rendered.png",
+      "filepath": "comprehensive_figures/8-lange2015_page1_rendered.png",
+      "size_mb": 0.2,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "8-lange2015",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "8-lange2015_page2_rendered.png",
+      "filepath": "comprehensive_figures/8-lange2015_page2_rendered.png",
+      "size_mb": 0.249,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "8-lange2015",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "8-lange2015_page3_rendered.png",
+      "filepath": "comprehensive_figures/8-lange2015_page3_rendered.png",
+      "size_mb": 0.225,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "8-lange2015",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "8-lange2015_page4_rendered.png",
+      "filepath": "comprehensive_figures/8-lange2015_page4_rendered.png",
+      "size_mb": 0.234,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "8-lange2015",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "8-lange2015_page5_fig1.png",
+      "filepath": "comprehensive_figures/8-lange2015_page5_fig1.png",
+      "size_mb": 0.072,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "8-lange2015",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "8-lange2015_page5_rendered.png",
+      "filepath": "comprehensive_figures/8-lange2015_page5_rendered.png",
+      "size_mb": 0.252,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page1_rendered.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page1_rendered.png",
+      "size_mb": 0.334,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page2_fig1.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page2_fig1.png",
+      "size_mb": 0.02,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page2_rendered.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page2_rendered.png",
+      "size_mb": 0.41,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page3_fig1.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page3_fig1.png",
+      "size_mb": 0.011,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page3_rendered.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page3_rendered.png",
+      "size_mb": 0.443,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_fig1.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_fig1.png",
+      "size_mb": 0.011,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 4,
+      "figure_index": 2,
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_fig2.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_fig2.png",
+      "size_mb": 0.015,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_rendered.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page4_rendered.png",
+      "size_mb": 0.405,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_fig1.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_fig1.png",
+      "size_mb": 0.021,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_fig2.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_fig2.png",
+      "size_mb": 0.013,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_rendered.png",
+      "filepath": "comprehensive_figures/5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement_page5_rendered.png",
+      "size_mb": 0.36,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "11-1-s2.0-S002197971200433X-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page1_fig1.jpeg",
+      "size_mb": 0.022,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "11-1-s2.0-S002197971200433X-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page1_fig2.jpeg",
+      "size_mb": 0.026,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "11-1-s2.0-S002197971200433X-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page1_rendered.png",
+      "size_mb": 0.398,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "11-1-s2.0-S002197971200433X-main_page2_fig1.jpeg",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page2_fig1.jpeg",
+      "size_mb": 0.069,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "11-1-s2.0-S002197971200433X-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page2_rendered.png",
+      "size_mb": 0.386,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "11-1-s2.0-S002197971200433X-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page3_rendered.png",
+      "size_mb": 0.457,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "11-1-s2.0-S002197971200433X-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page4_rendered.png",
+      "size_mb": 0.222,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "11-1-s2.0-S002197971200433X-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "11-1-s2.0-S002197971200433X-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/11-1-s2.0-S002197971200433X-main_page5_rendered.png",
+      "size_mb": 0.235,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "19-1-s2.0-S0950061823008905-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page1_fig1.jpeg",
+      "size_mb": 0.022,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "19-1-s2.0-S0950061823008905-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "19-1-s2.0-S0950061823008905-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page1_rendered.png",
+      "size_mb": 0.358,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "19-1-s2.0-S0950061823008905-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page2_rendered.png",
+      "size_mb": 0.452,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "19-1-s2.0-S0950061823008905-main_page3_fig1.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page3_fig1.png",
+      "size_mb": 0.486,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "19-1-s2.0-S0950061823008905-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page3_rendered.png",
+      "size_mb": 0.45,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "19-1-s2.0-S0950061823008905-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page4_rendered.png",
+      "size_mb": 0.281,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "19-1-s2.0-S0950061823008905-main_page5_fig1.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page5_fig1.png",
+      "size_mb": 0.156,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "19-1-s2.0-S0950061823008905-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "19-1-s2.0-S0950061823008905-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/19-1-s2.0-S0950061823008905-main_page5_rendered.png",
+      "size_mb": 0.383,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "25-1-s2.0-S0008884620316239-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page1_fig1.jpeg",
+      "size_mb": 0.021,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "25-1-s2.0-S0008884620316239-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "25-1-s2.0-S0008884620316239-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page1_rendered.png",
+      "size_mb": 0.361,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "25-1-s2.0-S0008884620316239-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page2_rendered.png",
+      "size_mb": 0.423,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "25-1-s2.0-S0008884620316239-main_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page3_fig1.jpeg",
+      "size_mb": 0.159,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "25-1-s2.0-S0008884620316239-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page3_rendered.png",
+      "size_mb": 0.395,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "25-1-s2.0-S0008884620316239-main_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page4_fig1.jpeg",
+      "size_mb": 0.07,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "25-1-s2.0-S0008884620316239-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page4_rendered.png",
+      "size_mb": 0.372,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "25-1-s2.0-S0008884620316239-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page5_fig1.jpeg",
+      "size_mb": 0.171,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "25-1-s2.0-S0008884620316239-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "25-1-s2.0-S0008884620316239-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/25-1-s2.0-S0008884620316239-main_page5_rendered.png",
+      "size_mb": 0.549,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page1_rendered.png",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page1_rendered.png",
+      "size_mb": 0.283,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page2_rendered.png",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page2_rendered.png",
+      "size_mb": 0.476,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_fig1.jpeg",
+      "size_mb": 0.059,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 3,
+      "figure_index": 2,
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_fig2.jpeg",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_fig2.jpeg",
+      "size_mb": 0.04,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_rendered.png",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page3_rendered.png",
+      "size_mb": 0.345,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page4_fig1.jpeg",
+      "size_mb": 0.04,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page4_rendered.png",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page4_rendered.png",
+      "size_mb": 0.335,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page5_rendered.png",
+      "filepath": "comprehensive_figures/24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of_page5_rendered.png",
+      "size_mb": 0.403,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "4-schmid2021_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/4-schmid2021_page1_fig1.jpeg",
+      "size_mb": 0.027,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "4-schmid2021_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/4-schmid2021_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "4-schmid2021_page1_rendered.png",
+      "filepath": "comprehensive_figures/4-schmid2021_page1_rendered.png",
+      "size_mb": 0.373,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "4-schmid2021_page2_rendered.png",
+      "filepath": "comprehensive_figures/4-schmid2021_page2_rendered.png",
+      "size_mb": 0.552,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "4-schmid2021_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/4-schmid2021_page3_fig1.jpeg",
+      "size_mb": 0.055,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "4-schmid2021_page3_rendered.png",
+      "filepath": "comprehensive_figures/4-schmid2021_page3_rendered.png",
+      "size_mb": 0.483,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "4-schmid2021_page4_rendered.png",
+      "filepath": "comprehensive_figures/4-schmid2021_page4_rendered.png",
+      "size_mb": 0.514,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "4-schmid2021",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "4-schmid2021_page5_rendered.png",
+      "filepath": "comprehensive_figures/4-schmid2021_page5_rendered.png",
+      "size_mb": 0.463,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "12-alonso2013_page1_rendered.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page1_rendered.png",
+      "size_mb": 0.459,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "12-alonso2013_page2_rendered.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page2_rendered.png",
+      "size_mb": 0.505,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "12-alonso2013_page3_fig1.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page3_fig1.png",
+      "size_mb": 0.171,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "12-alonso2013_page3_rendered.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page3_rendered.png",
+      "size_mb": 0.45,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "12-alonso2013_page4_fig1.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page4_fig1.png",
+      "size_mb": 0.159,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 4,
+      "figure_index": 2,
+      "filename": "12-alonso2013_page4_fig2.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page4_fig2.png",
+      "size_mb": 0.155,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "12-alonso2013_page4_rendered.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page4_rendered.png",
+      "size_mb": 0.418,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "12-alonso2013_page5_fig1.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page5_fig1.png",
+      "size_mb": 0.295,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "12-alonso2013_page5_fig2.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page5_fig2.png",
+      "size_mb": 0.162,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "12-alonso2013",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "12-alonso2013_page5_rendered.png",
+      "filepath": "comprehensive_figures/12-alonso2013_page5_rendered.png",
+      "size_mb": 0.315,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "3-1-s2.0-S1359836821004613-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page1_fig1.jpeg",
+      "size_mb": 0.017,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "3-1-s2.0-S1359836821004613-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "3-1-s2.0-S1359836821004613-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page1_rendered.png",
+      "size_mb": 0.352,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "3-1-s2.0-S1359836821004613-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page2_rendered.png",
+      "size_mb": 0.427,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "3-1-s2.0-S1359836821004613-main_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page3_fig1.jpeg",
+      "size_mb": 0.218,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "3-1-s2.0-S1359836821004613-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page3_rendered.png",
+      "size_mb": 0.424,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "3-1-s2.0-S1359836821004613-main_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page4_fig1.jpeg",
+      "size_mb": 0.256,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 4,
+      "figure_index": 2,
+      "filename": "3-1-s2.0-S1359836821004613-main_page4_fig2.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page4_fig2.jpeg",
+      "size_mb": 0.595,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 4,
+      "figure_index": 3,
+      "filename": "3-1-s2.0-S1359836821004613-main_page4_fig3.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page4_fig3.jpeg",
+      "size_mb": 0.314,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "3-1-s2.0-S1359836821004613-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page4_rendered.png",
+      "size_mb": 0.465,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "3-1-s2.0-S1359836821004613-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page5_fig1.jpeg",
+      "size_mb": 1.737,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "3-1-s2.0-S1359836821004613-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "3-1-s2.0-S1359836821004613-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/3-1-s2.0-S1359836821004613-main_page5_rendered.png",
+      "size_mb": 0.429,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "17-1-s2.0-S095006181631769X-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page1_fig2.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 1,
+      "figure_index": 3,
+      "filename": "17-1-s2.0-S095006181631769X-main_page1_fig3.jpeg",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page1_fig3.jpeg",
+      "size_mb": 0.029,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "17-1-s2.0-S095006181631769X-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page1_rendered.png",
+      "size_mb": 0.345,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "17-1-s2.0-S095006181631769X-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page2_rendered.png",
+      "size_mb": 0.303,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "17-1-s2.0-S095006181631769X-main_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page3_fig1.jpeg",
+      "size_mb": 0.657,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "17-1-s2.0-S095006181631769X-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page3_rendered.png",
+      "size_mb": 0.548,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "17-1-s2.0-S095006181631769X-main_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page4_fig1.jpeg",
+      "size_mb": 0.573,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "17-1-s2.0-S095006181631769X-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page4_rendered.png",
+      "size_mb": 0.52,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "17-1-s2.0-S095006181631769X-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page5_fig1.jpeg",
+      "size_mb": 0.389,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "17-1-s2.0-S095006181631769X-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "17-1-s2.0-S095006181631769X-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/17-1-s2.0-S095006181631769X-main_page5_rendered.png",
+      "size_mb": 0.586,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "22-tian2019_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page1_fig1.jpeg",
+      "size_mb": 0.045,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "22-tian2019_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page1_fig2.jpeg",
+      "size_mb": 0.025,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "22-tian2019_page1_rendered.png",
+      "filepath": "comprehensive_figures/22-tian2019_page1_rendered.png",
+      "size_mb": 0.363,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 2,
+      "figure_index": 1,
+      "filename": "22-tian2019_page2_fig1.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page2_fig1.jpeg",
+      "size_mb": 0.163,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 2,
+      "figure_index": 2,
+      "filename": "22-tian2019_page2_fig2.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page2_fig2.jpeg",
+      "size_mb": 0.11,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "22-tian2019_page2_rendered.png",
+      "filepath": "comprehensive_figures/22-tian2019_page2_rendered.png",
+      "size_mb": 0.343,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "22-tian2019_page3_fig1.png",
+      "filepath": "comprehensive_figures/22-tian2019_page3_fig1.png",
+      "size_mb": 0.048,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "22-tian2019_page3_rendered.png",
+      "filepath": "comprehensive_figures/22-tian2019_page3_rendered.png",
+      "size_mb": 0.182,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 4,
+      "figure_index": 1,
+      "filename": "22-tian2019_page4_fig1.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page4_fig1.jpeg",
+      "size_mb": 0.209,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 4,
+      "figure_index": 2,
+      "filename": "22-tian2019_page4_fig2.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page4_fig2.jpeg",
+      "size_mb": 0.132,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "22-tian2019_page4_rendered.png",
+      "filepath": "comprehensive_figures/22-tian2019_page4_rendered.png",
+      "size_mb": 0.525,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "22-tian2019_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page5_fig1.jpeg",
+      "size_mb": 0.188,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "22-tian2019_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/22-tian2019_page5_fig2.jpeg",
+      "size_mb": 0.398,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "22-tian2019",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "22-tian2019_page5_rendered.png",
+      "filepath": "comprehensive_figures/22-tian2019_page5_rendered.png",
+      "size_mb": 0.662,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "13-1-s2.0-S2352710220302795-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page1_fig1.jpeg",
+      "size_mb": 0.085,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "13-1-s2.0-S2352710220302795-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page1_rendered.png",
+      "size_mb": 0.34,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "13-1-s2.0-S2352710220302795-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page2_rendered.png",
+      "size_mb": 0.481,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "13-1-s2.0-S2352710220302795-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page3_rendered.png",
+      "size_mb": 0.31,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "13-1-s2.0-S2352710220302795-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page4_rendered.png",
+      "size_mb": 0.456,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "13-1-s2.0-S2352710220302795-main_page5_fig1.png",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page5_fig1.png",
+      "size_mb": 0.171,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "13-1-s2.0-S2352710220302795-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "13-1-s2.0-S2352710220302795-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/13-1-s2.0-S2352710220302795-main_page5_rendered.png",
+      "size_mb": 0.411,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 1,
+      "figure_index": 1,
+      "filename": "14-1-s2.0-S0958946524003585-main_page1_fig1.jpeg",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page1_fig1.jpeg",
+      "size_mb": 0.018,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 1,
+      "figure_index": 2,
+      "filename": "14-1-s2.0-S0958946524003585-main_page1_fig2.jpeg",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page1_fig2.jpeg",
+      "size_mb": 0.033,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 1,
+      "figure_index": "full_page",
+      "filename": "14-1-s2.0-S0958946524003585-main_page1_rendered.png",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page1_rendered.png",
+      "size_mb": 0.356,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 2,
+      "figure_index": "full_page",
+      "filename": "14-1-s2.0-S0958946524003585-main_page2_rendered.png",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page2_rendered.png",
+      "size_mb": 0.5,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 3,
+      "figure_index": 1,
+      "filename": "14-1-s2.0-S0958946524003585-main_page3_fig1.jpeg",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page3_fig1.jpeg",
+      "size_mb": 0.455,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 3,
+      "figure_index": "full_page",
+      "filename": "14-1-s2.0-S0958946524003585-main_page3_rendered.png",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page3_rendered.png",
+      "size_mb": 0.524,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 4,
+      "figure_index": "full_page",
+      "filename": "14-1-s2.0-S0958946524003585-main_page4_rendered.png",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page4_rendered.png",
+      "size_mb": 0.466,
+      "extraction_method": "page_render"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 5,
+      "figure_index": 1,
+      "filename": "14-1-s2.0-S0958946524003585-main_page5_fig1.jpeg",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page5_fig1.jpeg",
+      "size_mb": 0.581,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 5,
+      "figure_index": 2,
+      "filename": "14-1-s2.0-S0958946524003585-main_page5_fig2.jpeg",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page5_fig2.jpeg",
+      "size_mb": 0.405,
+      "extraction_method": "embedded_image"
+    },
+    {
+      "paper": "14-1-s2.0-S0958946524003585-main",
+      "page": 5,
+      "figure_index": "full_page",
+      "filename": "14-1-s2.0-S0958946524003585-main_page5_rendered.png",
+      "filepath": "comprehensive_figures/14-1-s2.0-S0958946524003585-main_page5_rendered.png",
+      "size_mb": 0.448,
+      "extraction_method": "page_render"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "single_objective": {
+    "optimal_parameters": {
+      "temperature": 803.1043364127675,
+      "soaking_time": 7.998238771608456,
+      "heating_rate": 9.331118246064435,
+      "cooling_rate": 15.972376857955904,
+      "particle_size": 0.3165983904552374,
+      "final_density": 85.10116196163104,
+      "temp_time_interaction": 14252.88779808348,
+      "heating_cooling_ratio": 0.5129731144774986,
+      "temp_efficiency": 977.9859705515142,
+      "has_additives": 0.0636952554953284,
+      "atmosphere_4%H2/Ar": 0.06256224799781293,
+      "atmosphere_N2": 0.9920868238489436,
+      "atmosphere_air": 0.9997921717822464,
+      "atmosphere_reducing (pet coke)": 0.9973634485495048,
+      "atmosphere_nan": 0.5322850736433223
+    },
+    "predicted_shrinkage": -2.17545605194249
+  },
+  "multi_objective": {
+    "optimal_parameters": {
+      "temperature": 841.6757340435195,
+      "soaking_time": 8.0,
+      "heating_rate": 8.340797929118366,
+      "cooling_rate": 18.403451377172136,
+      "particle_size": 0.9071360381907239,
+      "final_density": 92.61586863753641,
+      "temp_time_interaction": 13764.552956900035,
+      "heating_cooling_ratio": 0.5,
+      "temp_efficiency": 1057.9440318175748,
+      "has_additives": 0.10575095926299273,
+      "atmosphere_4%H2/Ar": 0.0,
+      "atmosphere_N2": 1.0,
+      "atmosphere_air": 0.5098712429978823,
+      "atmosphere_reducing (pet coke)": 0.8269453826255434,
+      "atmosphere_nan": 0.47290190888478023
+    },
+    "predicted_shrinkage": -1.8954373070255093
+  },
+  "sensitivity_analysis": {
+    "temperature": 0.7460255128903515,
+    "soaking_time": 0.7614992989075908,
+    "heating_rate": 0.49766503463899214,
+    "cooling_rate": 0.525337602997531,
+    "particle_size": 0.020302259793700816,
+    "final_density": 0.61620841539616,
+    "temp_time_interaction": 0.4919560657356259,
+    "heating_cooling_ratio": 0.042376435956255065,
+    "temp_efficiency": 2.0740904997635012
+  },
+  "recommendations": [
+    {
+      "parameters": {
+        "temperature": 800.038751186502,
+        "soaking_time": 8.0,
+        "heating_rate": 9.505120272450046,
+        "cooling_rate": 16.09933762152382,
+        "particle_size": 0.11965995883101073,
+        "final_density": 85.15844955517066,
+        "temp_time_interaction": 14341.78660487774,
+        "heating_cooling_ratio": 0.5,
+        "temp_efficiency": 942.3818614368064,
+        "has_additives": 0.011096751702287208,
+        "atmosphere_4%H2/Ar": 0.0966439861361004,
+        "atmosphere_N2": 1.0,
+        "atmosphere_air": 1.0,
+        "atmosphere_reducing (pet coke)": 1.0,
+        "atmosphere_nan": 0.5801823316108841
+      },
+      "predicted_shrinkage": -2.1979890885614073,
+      "recommendation_id": 4
+    },
+    {
+      "parameters": {
+        "temperature": 800.0,
+        "soaking_time": 8.0,
+        "heating_rate": 9.436173500528726,
+        "cooling_rate": 16.047894492517823,
+        "particle_size": 0.16765753370166092,
+        "final_density": 85.0,
+        "temp_time_interaction": 14400.0,
+        "heating_cooling_ratio": 0.5,
+        "temp_efficiency": 939.9073604216869,
+        "has_additives": 0.00797111940948112,
+        "atmosphere_4%H2/Ar": 0.09762399117185935,
+        "atmosphere_N2": 1.0,
+        "atmosphere_air": 1.0,
+        "atmosphere_reducing (pet coke)": 1.0,
+        "atmosphere_nan": 0.5553108048066829
+      },
+      "predicted_shrinkage": -2.196466102516458,
+      "recommendation_id": 3
+    },
+    {
+      "parameters": {
+        "temperature": 808.3806239234723,
+        "soaking_time": 8.0,
+        "heating_rate": 9.439176146793004,
+        "cooling_rate": 16.533087132937542,
+        "particle_size": 0.15562139706303235,
+        "final_density": 85.2248091759749,
+        "temp_time_interaction": 14380.940367997206,
+        "heating_cooling_ratio": 0.5,
+        "temp_efficiency": 976.6566810899292,
+        "has_additives": 0.051635145114898647,
+        "atmosphere_4%H2/Ar": 0.0957693349929136,
+        "atmosphere_N2": 1.0,
+        "atmosphere_air": 1.0,
+        "atmosphere_reducing (pet coke)": 1.0,
+        "atmosphere_nan": 0.47797510367119594
+      },
+      "predicted_shrinkage": -2.191406392432624,
+      "recommendation_id": 5
+    },
+    {
+      "parameters": {
+        "temperature": 805.358640422293,
+        "soaking_time": 8.0,
+        "heating_rate": 9.18815140517336,
+        "cooling_rate": 16.15317435237638,
+        "particle_size": 0.1,
+        "final_density": 85.15311462094844,
+        "temp_time_interaction": 14168.19475986195,
+        "heating_cooling_ratio": 0.5,
+        "temp_efficiency": 957.1607068942959,
+        "has_additives": 0.03365264166875974,
+        "atmosphere_4%H2/Ar": 0.08136997599283123,
+        "atmosphere_N2": 1.0,
+        "atmosphere_air": 1.0,
+        "atmosphere_reducing (pet coke)": 1.0,
+        "atmosphere_nan": 0.5479832328179189
+      },
+      "predicted_shrinkage": -2.187283557379019,
+      "recommendation_id": 1
+    },
+    {
+      "parameters": {
+        "temperature": 808.3141088076923,
+        "soaking_time": 7.979122522819183,
+        "heating_rate": 9.296048083325342,
+        "cooling_rate": 15.127096610973553,
+        "particle_size": 0.168448903814709,
+        "final_density": 85.15594501692188,
+        "temp_time_interaction": 14228.361888290934,
+        "heating_cooling_ratio": 0.5101501860830758,
+        "temp_efficiency": 971.1926445555846,
+        "has_additives": 0.05019593176831494,
+        "atmosphere_4%H2/Ar": 0.046855265105168575,
+        "atmosphere_N2": 0.98525867046569,
+        "atmosphere_air": 0.9604219700917215,
+        "atmosphere_reducing (pet coke)": 0.987818534457264,
+        "atmosphere_nan": 0.5455925113657505
+      },
+      "predicted_shrinkage": -2.1447070251392417,
+      "recommendation_id": 2
+    }
+  ]
+}

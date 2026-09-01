@@ -1,0 +1,226 @@
+Ceramics International 30 (2004) 869–874
+Sintering behavior of porous SiC ceramics
+Weiguang Chi∗, Dongliang Jiang, Zhengren Huang, Shouhong Tan
+Shanghai Institute of Ceramics, Chinese Academy of Sciences, Shanghai 200050, PR China
+Received 6 April 2003; received in revised form 2 July 2003; accepted 10 October 2003
+Available online 20 March 2004
+Abstract
+Yeast,anewporeformer,wasadoptedtofabricateporousSiCceramicsfortheﬁrsttime.Thedispersionandstabilityofslurrywerefound
+to depend strongly on the content of glycerol. In this work, the change of components of porous SiC ceramics in sintering process has beeninvestigated in detail. It was also found that sintering behavior of porous SiC ceramics showed a great difference with the change of thecontent of sintering aid (Al
+2O3) and the optimal content of Al 2O3was 5–10wt.%. In addition, the sintering temperature and hold time had
+great inﬂuence on sintering properties of porous SiC ceramics.© 2003 Elsevier Ltd and Techna Group S.r.l. All rights reserved.
+Keywords: A. Sintering; B. X-ray methods; C. Mechanical properties; D. SiC; D. Al 2O3
+1. Introduction
+Porous ceramics have been found many applications in-
+cluding catalyst supports, ﬁlters for molten metals and hotgases, lightweight cores for sandwich panels, radiant burn-ers, dust or soot collectors, heat exchangers, refractory lin-ings for furnaces, and porous implants in the areas of bio-materials and so on.
+PoresinporousSiCceramicscanbemadebyburningout
+theporeformerinsinteringprocess.Ingeneral,therearetwokindsofporeformer,inorganicmaterials(suchasNH
+4HCO3
+[1], C powder [2–5], and so on) and organic materials (such
+asstarch[6,7],PV A[8–10],PVB[11]).Asfortheseorganic
+materials, they are only common organic compounds andpolymers.Therearefewreportsaboutusingmicroorganismsasporeformer.Yeastisakindofmicroorganismandmainlycontains C, H, O, N, P, S elements. The purpose of thepresentworkistofabricateporousSiCceramicsusingyeastas pore former and to investigate their sintering behavior.
+2. Experimental procedures
+Commercialsiliconcarbide(SiC)powder( ρ=3.18g/cm
+3,
+d50=21.4/H9262m) was chosen as the major material, and
+∗Corresponding author. Tel.: +86-21-32120151;
+fax:+86-21-52413903.
+E-mail address: weiguangchi@hotmail.com (W. Chi).Al2O3powder ( ρ=3.97g/cm3,d50=15.0/H9262m) was added
+as a sintering aid. Clay was put in as agents for shapingand sintering. Ethanol was used as dispersion media andglycerol was used as both dispersion media and stabilizingagent. The ratio of weight of materials to that of aluminaball (used as grinding media) is 1:2. All the materials abovewere kept milling for 12h in a plastic bottle. Then, yeast(d=350–450 /H9262m) was put into the bottle and blended with
+the slurry for 30min. The slurry was dried for 7h to formpowder and the powder was pressed to form rectangularsamples[2]. Firing of the samples was conducted in a pro-
+grammable box furnace. The samples were ﬁrst heated at aheating rate of 1
+◦C/min from 0 to 900◦C to burn out the
+yeast, and then heated to sintering temperature at a heatingrate of 5
+◦C/min with a 1–5h soaking for sintering of the
+ceramic powder in air.
+The porosity, bulk density and skeletal density of yeast
+were measured by mercury porosimetry (Model PoreSizer9320, Micrometrics Instrument Group, Norcross, GA). Thestruts and the image of fracture surface of porous SiCceramics were observed by scanning electron microscopy(SEM) and the porosity and bulk density were measuredby Archimedes’ method. The specimens with a dimensionof approximately 36mm ×8mm ×6mm were used to
+test the ﬂexural strength in Instron 8501 materials testingmachine by three-point ﬂexure, using a span of 30mmand a crosshead speed 1mm/min. Phase analysis of thecombustion products was performed by X-ray diffraction(XRD).
+0272-8842/$30.00 © 2003 Elsevier Ltd and Techna Group S.r.l. All rights reserved.
+doi:10.1016/j.ceramint.2003.10.006
+870 W. Chi et al./Ceramics International 30 (2004) 869–874
+Fig. 1. TG curve of yeast at a heating rate of 10◦C/min.
+3. Results and discussion
+3.1. The character of yeast
+Yeast belongs to microorganism and is mainly composed
+of C, H, O, N, P, S. The surface of yeast has many pores.The result measured by mercury porosimetry shows that theporosity is 29.66%, the bulk density is 1.1062g/cm
+3, and
+the skeletal density is 1.5727g/cm3. Therefore, some slurry
+is adsorbed on the surface of yeast.
+Yeast completes its pyrolysis at higher temperature than
+general pore former, which relieves the closing of pores,withoutdeleteriousresiduaandreactionwiththegreenbody.Thermogravimetricanalysis(TGA)oftheyeastisperformedinairinordertodeterminethethermaldecompositionrange.Fig.1showsTGcurveofyeastataheatingrateof10
+◦C/min.
+It is observed that the yeast is decomposed in three steps inair.Intheﬁrststep(100–200
+◦C),thereisonlyalittlechange
+inweight.Inthesecondstep(200–900◦C),decompositionis
+basically completed through oxidation and generates muchgas, resulting in a dramatic loss in weight. At temperature>900
+◦C, the weight remains constant.
+3.2. Effect of the content of glycerol on sintering
+Gravityhasgreatinﬂuenceonthedispersionofslurrydue
+to the great difference of the densities of all the materials.Yeast and other materials are easy to settle if only ethanolis used as dispersion media. Because the densities of thesematerials are different, the rates of sedimentation are differ-ent and slurry splits into many layers after short time. In or-der to solve the problem, glycerol is adopted as stabilizingagent to decrease the inﬂuence of gravity. The glycerol hashigh viscosity (1499mPas) and can bind in the pores on thesurface of yeast. Then, it binds other materials in slurry andforms into uniform density grains. After milling with alu-minaballs,thesegrainsaredisperseduniformlytoformhighstabilityslurrywithoutfartheraggregation.Thesegrainsarenegativelycharged.ThenegativechargesgeneraterepulsionTable 1
+Comparison of properties of sintered porous SiC ceramics with differentcontent of glycerol
+Content ofglycerol (%)Porosity
+(%)Bulk density
+(g/cm
+3)Flexural
+strength (MPa)
+26.8 61.4 1.10 16.8 ±1.2
+23.1 64.0 0.97 14.6 ±1.5
+18.9 63.4 0.99 11.3 ±1.2
+16.7 62.1 1.04 8.3 ±1.1
+among the grains and make the grains disperse uniformly.
+In addition, sedimentation of these grains becomes difﬁcultbecause of the high viscosity of slurry with glycerol. Then,the slurry has high stability.
+The content of glycerol has great inﬂuence on sinter-
+ing and pressing. Table 1shows the porosity, bulk density
+and ﬂexural strength of porous SiC ceramics (sintered at1300
+◦C with 3-h hold) with different glycerol content.
+With the increase of glycerol content, the porosity and bulkdensity change little but ﬂexural strength increases sharply.With increase of glycerol content, sintered samples becometighter due to fewer defects and less easy to collapse. Thesurface also shows fewer bubbles. This is because the vis-cosity of slurry increases with the increase of glycerol con-tent. Then, different density materials are more difﬁcult tosegregate into different layers and the stability of the slurryimproves.Afterdrying,moreuniformpowderisformedandmore SiC and Al
+2O3are bound onto the surface of yeast
+particles. In the green body, glycerol takes up more spaceand decreases the air. So, increasing the content of glycerolimproves the sintering of porous SiC ceramics and makesthe strut denser. But, too much glycerol makes it difﬁcult todry and press. In this work, the optimal content of glycerolis 25–30wt.%. In this range, there are no bubbles on thesurface of sintered products.
+3.3. The component change in sintering
+In this work the main materials were SiC and Al
+2O3and
+they were sintered in air. The components changed duringthe sintering process. The differential scanning calorimetry(DSC) and TG analysis of dried green powder were per-formed in the work. From TG-DSC curve of green powder(Fig. 2), the component change can be seen clearly. Near
+217.8
+◦C, there is an endothermic peak in DSC curve and
+dramatic loss in weight also shows in TG curve becauseof the volatilization of glycerol. From 217.8 to 1176.1
+◦C,
+somelossinweightstillappearsbecausesomematerialsareburned out. At 1176.1
+◦C, the DSC curve shows an exother-
+mic peak and the weight of powder stops decreasing andbeginstoincrease.ThereasonisthatatthistemperatureSiCbegins to oxidize. The oxidation of SiC proceeds by eitheror both of the reactions [12,13]:
+SiC(s)+
+3
+2O2(g)↔SiO2(s)+CO(g) (1)
+SiC(s)+2O2(g)↔SiO2(s)+CO2(g) (2)
+W. Chi et al./Ceramics International 30 (2004) 869–874 871
+Fig. 2. TG-DSC curve of the dried powder at a heating rate of 10◦C/min.
+From 1176.1 to 1300◦C, the weight of powder increases
+because of the continued oxidation of SiC. At 1298.1◦C, an
+exothermic peak exists in the DSC curve. In Fig. 5c, there
+is a mullite peak in the XRD pattern but not in Fig. 5b.
+These indicate that mullite formation reaction (3Al 2O3+
+2SiO2↔3Al2O3·2SiO2) occurs at 1298.1◦C. There is
+also an exothermic peak at 1341.6◦C. The oxidation of SiC
+proceeds vigorously generating more SiO 2at this tempera-
+ture.Theseresultsrevealthatthemainphasesofthesinteredbody are SiC, SiO
+2, alumina, and mullite, which also can
+be seen from Fig. 3(the image of struts in sintered porous
+SiC ceramics at 1300◦C with 3-h hold). For struts in sin-
+tered porous SiC ceramics, energy dispersive spectroscopy(EDS) analysis shows that the main phases are coincident
+Fig. 3. SEM image of the fracture surface of the struts in SiC porous ceramics.to the reaction products discussed above. In Fig. 3,p a r t1i s
+mainly Al 2O3, part 2 is mainly SiC, part 3 is mainly mullite
+and part 4 is SiO 2.
+3.4. Effect of the content of Al 2O3on sintering
+Al2O3is used as sintering aid. The content of Al 2O3has
+great inﬂuence on sintering. In this work, the content ofAl
+2O3is investigated at 5, 10, 15, 20, and 30wt.%. Fig. 4
+shows the XRD patterns of the sintered SiC porous ceram-ics with (a) 5wt.% Al
+2O3, (b) 10wt.% Al 2O3, (c) 15wt.%
+Al2O3, (d) 20wt.% Al 2O3, (e) 30wt.% Al 2O3. In all these
+XRD patterns, there are four main phases present (SiC,Al
+2O3, mullite, SiO 2), in agreement with the EDS analysis
+872 W. Chi et al./Ceramics International 30 (2004) 869–874
+Table 2
+Comparison of properties of sintered porous SiC ceramics with differentcontent of Al
+2O3
+Content ofAl
+2O3(%)Porosity
+(%)Bulk density
+(g/cm3)Flexural
+strength (MPa)
+5 61.4 1.10 16.8 ±1.2
+10 60.8 1.11 15.2 ±0.9
+15 63.9 0.99 12.9 ±1.1
+20 61.7 1.09 11.2 ±0.8
+30 59.5 1.18 9.1 ±0.5
+of struts and reaction products of equations. From Fig. 4,
+it can be seen that the intensities of Al 2O3peak become
+higher with the increase of Al 2O3content. This means that
+thepeakintensityontheXRDpatternscanshowthechangein the population of the phases in the composition to someextent.Table 2shows the porosity and bulk density changes
+little but ﬂexural strength decreases obviously with the in-crease of Al
+2O3content. The reason is that more Al 2O3
+promotes melting green materials and thereby causes moreSiC to oxidize. Then, more gas releases and the struts havemore defects. It is found that the optimal content of Al
+2O3
+is 5–10wt.%.
+Fig. 4. XRD patterns of the sintered SiC porous ceramics with different Al 2O3content. (a) 5wt.% Al 2O3, (b) 10wt.% Al 2O3, (c) 15wt.% Al 2O3, (d)
+20wt.% Al 2O3, (e) 30wt.% Al 2O3.Table 3
+Inﬂuence of sintering temperature on porosity, bulk density, ﬂexuralstrength of sintered SiC porous ceramics
+Sinteringtemperature (
+◦C)Porosity
+(%)Bulk density
+(g/cm3)Flexural
+strength (MPa)
+1300 61.4 1.10 16.8 ±1.2
+1200 65.6 0.96 9.5 ±1.6
+1100 68.5 0.93 7.6 ±1.4
+3.5. Effect of the sintering temperature and hold time
+Table 3shows that porosity decreases, density increases
+and ﬂexural strength increases when sintering temperaturerises from 1100 to 1300
+◦C. The higher the sintering tem-
+perature, the more the liquid phase is and the lower its vis-cosity is. Thus, the liquid phase ﬁlls in pores and makes theproducts compact. In addition, the components also change.Fig. 5a–c show the change of phases at different tempera-
+ture. At 1100
+◦C, there are only two kinds of phases, SiC
+and Al2O3. SiO2peak appears at 1200◦C and mullite peak
+is found at 1300◦C. The results show SiC is oxidized from
+1100 to 1200◦C and mullite is generated from 1200 to
+W. Chi et al./Ceramics International 30 (2004) 869–874 873
+Fig. 5. XRD patterns of the sintered SiC porous ceramics heated at different temperature with different hold time: (a) sintering at 1100◦C with 3-h
+hold, (b) sintering at 1200◦C with 3-h hold, (c) sintering at 1300◦C with 3-h hold, (d) sintering at 1300◦C with 1-h hold, (e) sintering at 1300◦C with
+5-h hold.
+1300◦C, which is consistent with the TG-DSC analysis of
+dried powder. At 1400◦C, plenty of bubbles cover the sur-
+face of sintered products. This is because viscosity of theliquid phase decreases sharply with temperature increasingand the liquid phase ﬂows over the surface to form bubblesdue to high pressure CO or CO
+2[14,15]. So, the sintering
+temperature should be chosen at 1300◦C. The properties of
+sinteredproductsat1400◦Chavenotbeeninvestigatedhere
+because the products are over-sintered.
+FromTable 4, the inﬂuence of hold time on the poros-
+ity and bulk density of sintered porous SiC ceramics is not
+Table 4
+Inﬂuence of hold time on porosity, bulk density, ﬂexural strength ofsintered SiC porous ceramics
+Hold time(h)Porosity
+(%)Bulk density
+(g/cm
+3)Flexural
+strength (MPa)
+1 61.6 1.03 13.3 ±2.2
+3 61.4 1.10 16.8 ±1.2
+5 60.1 1.12 17.2 ±1.5very obvious. This result suggests that hold time has little
+effect on densiﬁcation. Flexural strength of sintered prod-ucts with 1-h hold is lower than that with 3-h hold. Theﬂexural strength of sintered products with 3- and 5-h holdare similar. The reason is that oxidation of SiC increasesand more SiO
+2appears from 1- to 3-h hold, as shown in
+Fig. 5d and c . The peak intensity of SiO 2inFig. 5dis
+much lower than that in Fig. 5c. But from 3- to 5-h hold,
+little oxidation of SiC occurs because almost all the sur-face of the product is covered by SiO
+2. The peak inten-
+sities of SiO 2have little difference in Fig. 5e and c . So,
+the content of SiO 2hardly changes. The optimal hold time
+is 3h.
+3.6. Product with optimal components and techniques
+With all the optimal components and techniques above,
+porousSiCceramicsarefabricatedbyadding60wt.%yeastpowderasporeformer.Theporosityoftheproductis61.4%,its bulk density is 1.10g/cm
+3and the ﬂexural strength is
+874 W. Chi et al./Ceramics International 30 (2004) 869–874
+Fig. 6. SEM image of the fracture surface of porous SiC ceramics.
+Fig. 7. Pore size distribution of porous SiC ceramics.
+16.8±1.2MPa.Fig. 6. shows the SEM image of the frac-
+ture surface of porous SiC ceramics. Through analysis ofmany SEM pictures by Leica Qwin software, the statisticof pore size distribution is showed in Fig. 7. The main poresize is 340–430 /H9262m, which is close to the size of yeast.
+The reason is that the shrinkage is very low, only 1.7%.In addition, there are a few pores which size is larger thanthe yeast size. This is because some pores join together af-ter yeast burned out and are regarded as one pore duringanalysis.
+4. Conclusions
+A microorganism, yeast is used as a novel kind of pore
+former to fabricate porous ceramics successfully. The re-sultspresentedinthisworkshowthatthesinteringofporousSiC ceramics is inﬂuenced by many factors. Glycerol canimprove the dispersion and stability of slurry and then thesintering. The optimal content of glycerol is 25–30wt.%.As sintering aid, Al
+2O3has great effect on sintering. The
+content of Al 2O3is chosen from 5 to 10wt.% because too
+much Al 2O3makes a lot of defects. Sintering temperature
+and hold time are determined to be 1300◦C and 3h, respec-
+tively, through comparing the properties of porous SiC ce-ramics at different sintering temperature with different holdtime. The ﬁnal components of sintered products are SiC,Al
+2O3, mullite, SiO 2.
+References
+[1] NGK Spark Plug Co. Ltd., Jpn. Kokai Tokkyo Koho, JP59, 83 (1984)
+972.
+[2] J.-F. Yang, J. Am. Ceram. Soc. 84 (7) (2001) 1639–1641.[3] H.T. Wang, Mater. Res. Bull. 32 (12) (1997) 1705–1712.[4] Y. Gu, Ceram. Int. 25 (1999) 705–709.[5] Y. Tanabe, J. Mater. Res. 14 (4) (1999) 1515–1523.[6] O. Lyckfeldt, J.M.F. Ferreira, J. Eur. Ceram. Soc. 18 (1998).[7] R.C.E. Guy, J.R.G. Evans, Br. Ceram. Trans. 96 (4) (1997) 165–
+169.
+[8] Sonuparlak B., et al., United States Patent, US 4,777,153 (1988).[9] Kiefer W., et al., United States Patent, US 4,588,540 (1986).
+[10] W.J. Chao, K.S. Chou, Key Eng. Mater. 114 (1995) 93–108.[11] D.M. Liu, J. Mater. Sci. Lett. 15 (1996) 419–421.[12] R.C.A. Harris, J. Am. Ceram. Soc. 58 (1/2) (1975) 7–9.[13] W.L. Vaughn, H.G. Maahs, J. Am. Ceram. Soc. 73 (6) (1990) 1540–
+1543.
+[14] K.L. Luthra, J. Am. Ceram. Soc. 74 (5) (1991) 1095–1103.[15] D.M. Miesskowski, T.E. Mitchell, A.H. Heuer, J. Am. Ceram. Soc.
+67 (1984) C17–C18.

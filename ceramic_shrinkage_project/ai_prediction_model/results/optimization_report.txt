@@ -1,0 +1,50 @@
+================================================================================
+ CERAMIC SHRINKAGE OPTIMIZATION REPORT
+================================================================================
+
+🎯 MINIMUM SHRINKAGE OPTIMIZATION
+----------------------------------------
+Predicted Minimum Shrinkage: -2.175%
+
+Optimal Parameters:
+  temperature: 803.1°C
+  soaking_time: 8.00h
+  heating_rate: 9.3°C/min
+  cooling_rate: 16.0°C/min
+  particle_size: 0.317
+  final_density: 85.101
+  temp_time_interaction: 14252.89h
+  heating_cooling_ratio: 0.513
+  temp_efficiency: 977.986
+  has_additives: 0.064
+  Atmosphere: N2
+  Atmosphere: air
+  Atmosphere: reducing (pet coke)
+  Atmosphere: nan
+
+🔍 PARAMETER SENSITIVITY ANALYSIS
+----------------------------------------
+Most Influential Parameters:
+  temp_efficiency: 2.0741
+  soaking_time: 0.7615
+  temperature: 0.7460
+  final_density: 0.6162
+  cooling_rate: 0.5253
+
+📋 ALTERNATIVE RECOMMENDATIONS
+----------------------------------------
+
+Option 1 (Predicted Shrinkage: -2.198%):
+  Temperature: 800.0°C
+  Soaking Time: 8.00h
+  Heating Rate: 9.5°C/min
+
+Option 2 (Predicted Shrinkage: -2.196%):
+  Temperature: 800.0°C
+  Soaking Time: 8.00h
+  Heating Rate: 9.4°C/min
+
+Option 3 (Predicted Shrinkage: -2.191%):
+  Temperature: 808.4°C
+  Soaking Time: 8.00h
+  Heating Rate: 9.4°C/min

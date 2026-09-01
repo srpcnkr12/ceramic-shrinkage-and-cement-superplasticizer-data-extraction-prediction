@@ -1,0 +1,680 @@
+Electric ﬁeld effects during spark plasma sintering of ceramic
+nanoparticles
+R. Chaim
+Received: 4 July 2012 / Accepted: 21 July 2012 / Published online: 3 August 2012
+/C211Springer Science+Business Media, LLC 2012
+Abstract The effects of the applied electric ﬁeld during
+the spark plasma sintering of ceramic nanoparticles were
+examined at various stages of the process. It was assumedthat local intensiﬁcation of the electric ﬁeld arises due to
+the nanoscale structural features. Enhanced surface con-
+ductivity is expected in the nanoparticles during the heat-ing, which otherwise are electrically non-conducting as a
+bulk. Percolation of the electric current at ‘‘optimal’’
+electrical conductivity is obtained by fractal dimension.The defective nanoparticle surfaces experience charging–
+discharge cycles which lead to local breakdown and to
+plasma formation due to the ionized surface molecules.High local temperatures which evolved in a nonlinear
+fashion at the particle surfaces lead to enhanced sintering
+and densiﬁcation kinetics, consistent with the ﬂash sinter-ing phenomenon. The contribution of the pondermotive
+force to the enhancement of the diffusion kinetics is dis-
+cussed. Temperature windows for enhanced densiﬁcationkinetics via plastic deformation or plasma-assisted pro-
+cesses are estimated for MgO, Al
+2O3, and YAG.
+Introduction
+During the last decade, rapid sintering of ceramics assisted
+by the application of the electric ﬁeld has been attracting
+much attention due to the retention of the nanosize grainsin the fully dense ceramics. Various versions of this tech-
+nique, whether called spark plasma sintering (SPS) or ﬁeld
+activated sintering technology (FAST), beneﬁt from thesurface effects during the densiﬁcation. However, the ori-
+gin of the enhanced densiﬁcation kinetics especially at
+lower sintering temperatures is yet to be clariﬁed. Severalpapers in support of plasma formation during the ﬁrst
+stages of the SPS were challenged by experimental works,
+albeit without decisive conclusions [ 1–5]. The claim that
+the low applied voltages in SPS (10–30 V) are too low to
+induce any plasma in the ceramic specimen is correct only
+for solid specimens. However, a signiﬁcantly differentpicture may emerge for loose nanopowders subjected to
+low voltage, where percolation of the electric current
+depends on the local arrangement of the nanoparticles, theelectrical conductivity of which is temperature dependent.
+Following the current passed through the micrometer size
+ZnO powders compacts, accountable currents were mea-sured during the SPS [ 6]. However, such high currents
+(i.e., 500 A) may form due to the percolation on the par-
+ticle surfaces. In conducting powders, local temperatures atthe neck may increase up to the melting point and result in
+non-conventional necking process [ 7,8].
+Recently, extensive investigations have shown enhanced
+sintering rates and grain growth retardation by application of
+a weak electric ﬁeld on zirconia and alumina alloys [ 9–11].
+The ﬁeld-assisted and ﬂash sintering processes in MgO-
+doped alumina were related to the formation of high con-
+centration of Frenkel pairs at the particle surfaces, which inturn enhances the mass transport [ 12,13]. Strong coupling
+was found between the onset temperature for ﬂash sintering
+and a sharp increase in the electrical conductivity. Theenhanced sintering in zirconia alloys was related to the
+interaction between the applied ﬁeld and the space charge
+present at the particle surfaces [ 14]. Flash welding by
+electric current activated sintering of Y-TZP granules,
+10–100 lm in size and 30 nm in crystallite size, revealed
+avalanche process by rapid increase of the current at
+R. Chaim ( &)
+Department of Materials Science and Engineering,Technion—Israel Institute of Technology, 32000 Haifa, Israele-mail: rchaim@technion.ac.il
+123J Mater Sci (2013) 48:502–510
+DOI 10.1007/s10853-012-6764-9
+constant voltage [ 15]. The protrusions formed on the particle
+surfaces were believed to represent intermediate micro-
+structures in the neck formation [ 16]. Pressureless SPS of
+zirconia ceramics was considered to exhibit a non-classicalsintering mechanism by ordered coalescence of the nano-
+particles aided by pre-melting of the particle surface layers
+[17].
+These observations with respect to the enhanced sin-
+tering and densiﬁcation kinetics, aided by low voltage
+applied electric ﬁeld, will be discussed in this article. These
+will include enhanced surface conductivity in the nano-
+particles during the heating, the different stages of surfacecharging, intensiﬁcation of the electric ﬁeld, surface dis-
+charge, and plasma formation. The possibilities for plasma
+formation and particle surface melting and the corre-sponding densiﬁcation mechanisms will be discussed in
+terms of the changes in the electrical and the mechanical
+properties of the ceramic nanoparticles with temperature.
+Electric ﬁeld effects
+Electric ﬁeld intensiﬁcation
+Evaluation of the ﬁeld distribution and its enhancement in
+high voltage systems has been developed using numerical
+ﬁeld calculation methods and analytical expressions. Takumaand coworkers [ 18–22] systematically investigated the elec-
+tric ﬁeld behavior for various conﬁgurations in composite
+dielectric arrangements. In this respect, in macroscopiccomposite systems, composed of materials with different
+dielectric properties (i.e., ceramic and air during the SPS),
+ﬁeld singularity, and enhancement were expected at the pointsof contact (with the conducting medium) [ 18,19]. Different
+contact conditions were examined depending on the contact
+angle. Assuming that intensiﬁcation of the electric ﬁeld ispurely geometric and depends only on the permittivity ratio of
+the materials, these theories may be applied to the micro-
+scopic and nanometric scale of the ceramic powders.Assuming zero conductivity, the electric ﬁeld inside elliptical
+pores can be intensiﬁed by tenfold for a permittivity ratio of
+10 [18]. For contact angles between 0 /C176and 908, i.e., particles
+with angular shapes and morphologies, the ﬁeld concentration
+near a contact point is expressed by [ 18]
+E
+E0¼K/C1lm; ð1Þ
+where Kis a constant which depends on the contact angle
+a, and on the permittivity ratio of the two dielectrics.
+The exponent mis expressed by [ 18]
+tannaþestannp/C0a ðÞ ¼ 0 ð2Þ
+The smallest positive solution of nis equal to ( m?1).The exponent mequals zero at a=0/C176and 90 8, therefore
+no ﬁeld singularity exists at the contact points.
+The local ﬁeld at the contact points of the string of
+spherical dielectric particles is enhanced by more thanthree orders of magnitude when the permittivity ratio of the
+particle and its surrounding medium reaches 60 [ 20].
+Nevertheless, for nanosize geometries, any increase in thesurface conductivity from *10
+-9to*10-5(X-1cm-1)i s
+expected to unify the 50 Hz ﬁeld throughout the system;
+the ‘‘optimal’’ electric conductivity (as will be shown
+below) is expected to fall within this range [ 18,21].
+Moreover, the resistive rather than capacitance componentdetermines the ﬁeld distribution. On the other hand,
+increase in the volume conductivity was found to enhance
+the ﬁeld intensiﬁcation due to its dependence on theabsolute value of the complex relative permittivity [ 22]. It
+turns out that spherical particles with contact points are
+more favorable for ﬁeld intensiﬁcation than particles withpolyhedral morphologies; in the latter case, the ﬁeld
+intensiﬁcation behavior depends on the contact type (point,
+line, and surface).
+Microfocusing of the ﬁeld and the polarization effects
+were calculated and proved to be active at the necks in the
+dielectric ceramic powders at different conditions, such asmicrowave processing [ 23–25]. The improved mass trans-
+port was related to the pondermotive effects which act in
+the immediate vicinity of the surface defects. Charging andﬂashover (surface breakdown), induced by surface polari-
+zation relaxation process, were found to occur at ﬁeld
+strengths lower by two orders of magnitudes than thevacuum breakdown of the bulk [ 26]. These surface relax-
+ation processes were related to trapping/detrapping of
+electrons in the surface defects of wide band gap insulators[27].
+Low voltage (6 V) electric pulse was used to form necks
+between sub-millimeter conducting copper spheres at dif-ferent applied pressures [ 28]. Spark was observed at the
+inter-particle contacts under low pressures; inter-particle
+necks in the initial stage of sintering were formed by localheating, up to melting, due to the spark. Analyses of the
+macroscopic and microscopic current densities have shown
+local temperature increase of up to 10
+5–106K in the initially
+random closed packed arrangement (i.e., 64 % relative
+density). The temperature gradient decreased exponentially
+to 102–103K at 74 % relative density. Intuitively, as the
+relative density increases, the number of contact points
+increases, resulting in conducting network. Consequently,
+the local current density at the contact points and necksdecreases. Therefore, current partition between the different
+contacts has a self-adjusting mechanism [ 7]. The phase shift
+in the voltage–current characteristic during FAST ofmicrometer size Ni particles was related to the inherent
+capacitance of the inter-particle contacts [ 29]. This isJ Mater Sci (2013) 48:502–510 503
+123
+associated with the non-conducting grain boundaries or
+oxide layers present on the metallic particle surfaces.
+A different current ﬂow behavior is expected in ceramic
+and non-conducting nanopowders. Almost all the electriccurrent at room temperature is expected to ﬂow through the
+conducting (graphite) die. The electrical conductivity of the
+most insulating oxides ranges between 10
+-18and 10-16
+(X-1cm-1)[30]. However, the electric conductivity may
+increase to the 10-11–10-6(X-1cm-1) range at elevated
+temperature ( *700/C176C) [31]. In addition, surface conduc-
+tivities higher by 2–3 orders of magnitude are expected
+compared to the bulk conductivity. This is deduced from thedivision of the bulk conductivity by the value of the skin
+depth which is expected to be of the order of hundreds of
+micrometers in metals, for the SPS pulse frequency (milli-seconds) [ 32]. An increase in the electrical conductivity of
+zirconia by two orders of magnitude from 4 910
+-8to
+1.3910-6(X-1cm-1) was reported with a decrease of the
+particle size from the micrometer to the nanometer scale.
+Enhanced sintering and densiﬁcation of mechanochemically
+formed nanocrystalline Y-TZP by SPS was related to itspseudo-spherical morphology, hence improved particle
+rearrangement and sliding [ 33]. However, the effect of the
+nanoparticle morphology on possible ﬁeld intensiﬁcationwas not discussed.
+Particle chargingCharging of dielectric spherical particles in the electrical
+ﬁeld was theoretically treated albeit with some limitingassumptions [ 34]. Assuming charging that occurs due to
+the electric ﬁeld, and neglecting charging that occurs due to
+thermal diffusion, the maximal charge may be expressed interms of the Pauthenier’s equation [ 35]
+Q
+1
+P¼4pe03es
+esþ2/C18/C19
+r2E0; ð3Þ
+where ris the particle radius, E0is the applied electric ﬁeld,
+e0andesare the permittivity of vacuum and specimen,
+respectively.
+The accumulated charge on the particle surface via
+external DC ﬁeld reached its maximum at [ 34]
+qj¼4pe0; ð4Þ
+where qis the electric current density and jis the electron
+charge mobility.
+At high permittivities (i.e., es=104), the specimen may
+be considered as a conductor hence the charge may be
+uniformly distributed over the particle surface. At low
+permittivity, there is a local concentration of charge in thedirection of the ﬁeld, which may hamper further charging.
+This effect may have two implications. First, for the
+alternating electric ﬁeld, the charge on the particle may bedoubled. Second, as the DC mode was proved to be more
+efﬁcient during the SPS of ceramic powders, one may
+conclude that the rate of the particle discharge should be
+much faster than the typical frequency of the alternatingﬁeld to double-charge the particle. Furthermore, preferred
+electron charge transfer has been predicted from the larger
+to the ﬁner particles [ 35]. As the particle size decreases,
+more surface per unit area is available. The distorted nature
+of the surface atoms with respect to the bulk provides a
+high concentration of charge trapping sites. Therefore, as
+the charge accumulates on the particle surfaces during the
+heating, there is a threshold temperature at which perco-lation of the electric current should take place. The sudden
+nature of the current ﬂow in ﬂash sintering may indicate the
+fractal character of the current propagation pattern [ 35],
+similar to the electriﬁcation phenomena in granular sys-
+tems, and to lightning [ 36].
+Surface discharge
+Comprehensive review by Miller on surface ﬂashover of
+insulators has explained the various stages of the surface
+charging followed by the initiation of the ﬂashover at local
+critical points [ 37,38]. Different mechanisms were pro-
+posed for the development of the discharge, once it has been
+initiated, such as secondary electron emission avalanche,
+electron cascade, or electrons striking the surface. However,I will not discuss this aspect here. Surface charging equili-
+bration is a matter of pulses of a few microseconds. Nev-
+ertheless, optimal pulse duration is expected for a given gapin the green microstructure, across which the discharge takes
+place. Such optimal pulse duration can be related to the
+effect of the mass of the gas molecules present on the surface[37]. The assumption is that desorption of the adsorbed gas
+molecules forms a positively ionized cloud as plasma near
+the surface. Although such plasma may be very local, it canincrease the particle surface temperature above the local
+melting point. Postmortem evidence for the presence of the
+melt in the SPS processed oxide nanoparticles was observedwhere micrometer size faceted crystals were found in the
+residual cavities in the partially densiﬁed alumina [ 39] and
+YAG (Y
+3Al5O12)[40]. Large faceted grains were also
+observed on the residual pore surfaces of the conducting
+SnO 2subjected to SPS, in contrast to the sub-micrometer
+size equiaxed grains in the adjacent dense regions [ 41]. This
+microstructure evolution was related to an evaporation–
+condensation mechanism during the SPS. Different SPS
+studies have conﬁrmed the sintering and densiﬁcationkinetics due to enhanced surface diffusion, especially at
+lower temperatures [ 38–40,42,43].
+In order to reach the relatively high breakdown voltages
+(hundreds of kV) by ﬁeld intensiﬁcation, some level of
+electrical conductivity should be attained. Appropriate504 J Mater Sci (2013) 48:502–510
+123
+electrical conductance, dictated by the size, morphology,
+and contiguity of the ceramic particles as well as the
+temperature, should provide percolation of the electrical
+current in a fractal fashion, as mentioned above. Therefore,high voltages are expected to develop across the nanos-
+tructure/sub-micrometer features (pores, gaps between
+particles) at the fractal initiation or termination loci [ 2]. In
+this respect, variation of the electrical conductivity with
+temperature has a major effect on plasma formation and
+will be discussed below.
+The electrical properties
+One of the main objections to the signiﬁcant effects of the
+electric ﬁeld on sintering enhancement either by plasma
+formation or by Joule heating is the extremely low electric
+conductivity of the oxides. Different experiments performedto measure the current density fraction passing through the
+powder compact found this to be negligibly low [ 44].
+However, as was mentioned above, enhanced surface con-ductivity is expected in the nanoparticle compacts during the
+heating. Therefore, the lack of measured current may also be
+indicative of the local plasma formation, where the electricdischarge energy is consumed for the gas ionization, close to
+the ‘‘optimal’’ conductivity. Further densiﬁcation of the
+compact to the dense polycrystalline bulk is expected toexhibit the electrical conductivity of ceramic expressed by
+its lattice and grain boundary conductivities. In this respect,
+TiC
+0.5N0.5nanoparticles were added to Y-TZP nanopowders
+to form electrically conducting composites for the SPS [ 45].
+Assuming homogeneous distribution of the conducting
+second phase particles, the maximum densiﬁcation rate wasobtained at a temperature (i.e., 1050 /C176C) below the theo-
+retically calculated percolation temperature (i.e., 1080 /C176C).
+This is in accordance with the percolation threshold, whereplasma formation may be ceased.
+The internal pulse current passed through the microm-
+eter size ZnO (n-type semiconductor) powder compactwith small additions of Al
+2O3, TiO 2, and CaO and sub-
+jected to SPS under 30 MPa was measured using a mag-
+netic probe [ 6]. Signiﬁcant decrease by ﬁve orders of
+magnitude was measured in the compact electric resistance
+between 180 and 350 /C176C, which may indicate a percolative
+current ﬂow. Although the authors attributed this behaviorto the oxygen vacancies, the exact reason was not clariﬁed.
+The internal current was found to increase with the sin-
+tering current and temperature and ﬂuctuated between 0and 6 % of the maximum probe current. However, densi-
+ﬁcation started around 730 /C176C only, with its maximum rate
+at 870 /C176C[6], which may indicate Joule heating.
+The electrical conductivity of the oxide nanoparticles
+signiﬁcantly increases with the temperature increase, aswas mentioned above. However, intensiﬁcation of the local
+ﬁeld and the accumulated charge on the particle surfaces
+also strongly depends on the permittivity of the material
+and its surrounding medium. In this respect, any moleculeabsorbed on the particle surface, such as humidity, for
+example, may increase the medium permittivity up to two
+orders of magnitude, albeit it may contribute also to anincrease in the surface conductivity. In high- kdielectrics,
+the electric ﬁeld is expected to distort or weaken the polar
+molecular bonds [ 46]. The distorted bonds are then more
+susceptible to break, either by a thermal process or via
+hole-capture which lowers the breakdown voltage. HighDC electric ﬁeld (i.e., 3 V lm
+-1) was found to degrade the
+electric resistivity of Mn-doped BaTiO 3ceramics [ 47].
+This was related to injection of oxygen vacancies whichwas accompanied by reduction of the Mn cation. On one
+hand, in high- kdielectrics (especially ferroelectric ceram-
+ics) with low breakdown voltage, intensiﬁcation of thelocal electric ﬁeld during SPS is expected due to an
+increase in their permittivity ratio with respect to the sur-
+rounding media. On the other hand, high permittivity isoften associated with higher electric conductivity. As was
+mentioned earlier, the increase in the electrical conduc-
+tivity from *10
+-9to*10-5(X-1cm-1) is expected to
+unify the ﬁeld throughout the system; this is the surface
+conductivity range, where percolation of the electric cur-
+rent in the particle system may form high local voltagesacross the nanostructure features (pores, inter-particle
+gaps)—appropriate for ionization breakdown. Conse-
+quently, possible formation of plasma or high local surfacetemperatures may take place only at the very early stage of
+the SPS process [ 48] at ‘‘optimal’’ conductivity. Due to the
+many microstructural parameters and property depen-dences, speciﬁc conditions may be needed to form plasma
+in the PZT (lead zirconate titanate) systems [ 49]. In this
+respect, application of microsecond high DC electric pulsesover anti-ferroelectric La-doped lead zirconate stannate
+titanate ceramic has led to strong electron emissions [ 50].
+This was considered as a co-effect of the surface plasmaand the accumulated charge at the surface of the ceramic.
+Although these experiments were performed for dense bulk
+discs, the physical phenomena should persist for thenanoparticles subjected to high local electric ﬁelds.
+One conclusion from the above discussion is that an open
+pore system is a necessary condition for the formation ofplasma and particle surface heating. Nevertheless, ﬂash
+sintering experiments with different oxides have shown that
+the composition of the particle surface may also have asigniﬁcant effect on the particle surface heating [ 12,13,51–53].
+The onset temperatures for ﬂash observed in Y-TZP (yttria
+tetragonal zirconia polycrystals) and Mg-doped aluminawere absent in pure zirconia [ 53] and undoped alumina [ 12].
+The temperature distribution during ﬂash sintering ofJ Mater Sci (2013) 48:502–510 505
+123
+zirconia was modeled and the rapid densiﬁcation was
+explained in terms of local overheating, when temperatures
+as high as 1600 /C176C were reached within 3 s from 850 /C176C
+[53]. This sudden temperature increase was related to the
+exponentially increasing electric conductivity of Y-TZP
+with temperature. Therefore, alloying or doping of these
+oxides was necessary for the ﬂash sintering to take place. Onthe other hand, the effect of the reduced particle size (albeit
+in the micrometer range 1–10 lm) to decrease the ﬂash
+sintering temperature was also established [ 52]. Conse-
+quently, one may deduce that the concentration of the sur-
+face defects, i.e., speciﬁc surface area and its composition,are the key factors for ﬂash sintering activation. This is in
+agreement with the proposed Frenkel pair defect formation
+at the particle surfaces [ 52]. This may also explain possible
+plasma formation during the SPS, as surface composition,
+defect concentration, and bond strength are crucial for sur-
+face softening or melting, as was discussed above. Electricconduction becomes important especially at low frequen-
+cies, as will be discussed below with respect to microwave
+processing conditions.
+Enhanced process kinetics
+The enhanced kinetics of the sintering and densiﬁcation
+processes during the SPS, compared to their counterparts byconventional heating, is well accepted. This highlights the
+effect of the electric ﬁeld, whatsoever, to promote the pro-
+cess kinetics. Historically, application of high DC electricﬁelds (i.e., 4 kV cm
+-1) was found to effectively enhance the
+inter-diffusion in oxide systems [ 54–57] and phase separa-
+tion in glasses [ 58–60]. These were explained in terms
+of enhanced cation mobilities under the applied ﬁeld. In
+MgO–Al 2O3binary system, diffusion of Mg took place
+along grain boundaries and by evaporation–condensationinto the porous alumina [ 55]. The change in the free energy
+for formation of the critical nucleus size was related to the
+applied electric ﬁeld; the reduction or increase in this freeenergy depend on the ratio of the dielectric constants of the
+old and the new phases [ 59]. Therefore, electric ﬁeld can
+inhibit or stimulate the nucleation process. The experimen-tally based effect of the heating rate on the enhancement of
+the SPS sintering kinetics [ 61,62] will serve as the basis for
+the discussion below. In this respect, the contributions ofthermal runaway as a thermal process and of pondermotive
+force as an athermal source will be discussed.
+Thermal runaway
+Application of the electromagnetic ﬁeld during microwave
+sintering of ceramics is well established as the means bywhich high local surface temperatures develop [ 63,64].
+Although the models were developed for microwave sin-
+tering of ceramics [ 65–68], they can be adopted, under
+some considerations, for the SPS process, as will be shownbelow.
+The thermal runaway during the microwave sintering is
+related to the instability of the surface temperature of theceramic particles, due to the autocatalytic increase in the
+dielectric loss by the temperature increase. Therefore, high
+surface temperatures may develop due to the skin depth at
+which the penetrated intensity of the electric ﬁeld decays to
+1/eof its incident value. I assume that the physical pro-
+cesses which may occur due to this high local surface
+temperature, i.e., surface softening or melting [ 69], and the
+associated rapid diffusion kinetics through it, should besimilar in the SPS process.
+The mobility of the surface defects (vacancies, di-
+vacancies, interstitials) sim ultaneously subjected to
+nonlinear periodic potential ( i.e., lattice potential), and
+external applied electric ﬁeld (i.e., microwave), and
+their stochastic interaction w ith their environment, was
+modeled based on experimental results [ 65,66]. The
+equation of motion of such energy absorbing defects is
+given by [ 66]
+m
+d2x
+dt2þmcdx
+dtþdUxðÞ
+dx¼qEcos xtðÞ þ RtðÞ ; ð5Þ
+where mandqare the mass and effective charge of the
+defect, respectively, Eandxare the amplitude and fre-
+quency of the microwave ﬁeld, respectively. cis the
+effective damping constant, tis time, and xis the defect
+coordinate.
+The defect is said to interact with two forces in Eq ( 5):
+the nonlinear lattice potential U(x) and the stochastic force
+R(t), due to the thermal ﬂuctuations.
+In this model, the number of the defects available for
+energy absorption changes from a low value at a low
+temperature to a large value at a high temperature.Experimental results on various ceramics (SrTiO
+3, SiO 2,
+ZnO, Fe 2O3, and Al 2O3) were used to express the tem-
+perature–time relationship in the following form [ 65,67]:
+dT
+dt¼kAþkMfTðÞ ½/C138 P/C0r1T4; ð6Þ
+where Pis the incident power, r1is proportional to the
+Stephan–Boltzmann constant, kAandkMare related to the
+absorption coefﬁcients of the defect species, which are
+either absorbing (A) or conditional absorbing (M) (two-state nature, i.e., its absorption is activated by the switching
+factor f(T)). All constants ( k
+A,kM,P, andr1) can explicitly
+be determined in terms of the geometry and the properties
+of the material system, as noted in Refs. [ 65,67]; I will
+skip this step here.506 J Mater Sci (2013) 48:502–510
+123
+The switching factor f(T) is given by
+fTðÞ ¼ 2e/C0D
+kT
+1þe/C0D
+kTð7Þ
+where Dis the energy barrier for the defect ( M-type)
+activation, kis the Boltzmann constant, and Tis the
+absolute temperature.
+The switching factor in Eq ( 7) is in the normalized form
+so that its value ranges between 0 and 1 as the temperatureincreases from zero to inﬁnity. The steepness of the
+switching function is then related to the periodic potential
+features (more complex but accurate expressions of theswitching function, i.e., stochastic, were developed, to
+accurately calculate the energy barrier of the defects D,
+from the runaway experiments compared to those from thediffusion experiments [ 67]).
+Finally, the mobility of the defect simultaneously sub-
+jected to a nonlinear periodic potential and applied electricﬁeld is expressed by [ 66]
+l¼l
+0fTðÞ ; ð8Þ
+where l0is the mobility in the absence of stochastic
+interactions ( l0=q/mc).
+At this stage, some notes and reservations should be
+stated with respect to the adoption of the above equations
+to the SPS processes. First, to solve the Fokker–Planckequation for the stochastic process in the steady state, a DC
+ﬁeld was assumed [ 66]. Therefore, these equations fulﬁll
+the demand for DC conditions most often used in the SPS
+processes. Second, the electric ﬁeld absorption is based on
+the relaxation absorption and not on the resonance mech-anism [ 70]. Therefore, the lower the electric ﬁeld fre-
+quency with respect to the frequencies of the material
+system, the higher the damping rate and absorption. Con-sequently, the very low frequency of the DC pulses (of the
+order of milliseconds) suites the conditions of high
+damping and high dielectric loss with the temperatureincrease. Increase in the defect mobility due to applied
+external DC current was reported in ordered inter-metallics
+[71]. Enhanced mobility of the surface atoms was also
+deduced during plasma sintering of pure iron powder [ 72].
+The relation of the enhanced SPS kinetics to the dis-
+charge processes was considered at several different cera-mic systems [ 1–3,49,73]. The thermal runaway was ﬁrmly
+proven by ﬂash sintering experiments to be a consequence
+of an applied external electric ﬁeld, regardless of its fre-quency. Therefore, percolative electric conduction and the
+charging–discharge processes, as described in section
+‘‘Electric ﬁeld effects ’’, can provide conditions for local
+plasma formation and sudden increase in the particle sur-
+face temperatures. Consequently, enhanced mobility of the
+surface defects may be realized via Eq. ( 8), provided that
+the various constants in Eq. ( 6) are calibrated for the SPSconditions. The high temperature gradient was also mod-
+eled by thermal diffusion, as an additional driving force,
+during the SPS sintering via the vacancy mechanism [ 74].
+The pondermotive force
+The pondermotive (time-averaged non-zero) force model
+was developed to express the athermal nature of the electric
+ﬁeld effect as an additional driving force (rather than
+enhanced defect mobility) to enhance the diffusion kinetics
+during the microwave- and plasma-assisted microwave sin-tering [ 23,24,75]. The drift motion of vacancies at the
+surfaces was assumed as non-thermal effect of the applied
+microwave ﬁeld on the mass transport in ionic crystals. Thevacancy ﬂux in crystals with no vacancy sources and sinks in
+its volume are solely determined by the distribution of the
+surface stress. The surface vacancy ﬂux in the presence of anapplied electric ﬁeld is then expressed by a regular diffusion
+term and the drift term of the affected ﬁeld [ 24]
+J¼/C0D
+srCsþDsCsqE
+kT; ð9Þ
+where Dsand Csare the ambipolar surface diffusion
+coefﬁcient and surface vacancy concentration, respec-
+tively, ris the concentration gradient; the other terms are
+mentioned above.
+The second term in Eq. ( 9) may be expressed more
+explicitly as [ 75]
+J¼Di
+sCi
+s
+kTz2
+ie2Ed
+d; ð10Þ
+where Diis the diffusion coefﬁcient of the least mobile
+charged defect, zis its valence, eis the electron charge,
+Edis the electric ﬁeld applied over the particle with
+diameter d.
+As was noted by Rybakov and Semenov [ 68], the drift
+term of the ﬂux in Eq ( 9) exceeds the diffusion term
+already at low electric ﬁelds, of the order of 3 V/cm for1lm particle size. The pondermotive effect of the micro-
+wave ﬁeld was ﬁrst considered perpendicular to the crystal
+surfaces. However, further analysis has shown moreeffective mass transport imposed by the tangential com-
+ponent of the electric ﬁeld (i.e., parallel to the crystal
+surface) [ 23]. This force was also considered to be active in
+solid state ionic plasmas [ 76], such that may form by the
+surface discharges during the SPS. Consequently, the
+pondermotive force has been considered as a driving forcefor sintering in the presence of an externally applied ﬁeld
+[74,77]. The effect of the heating rate during DC electric
+ﬁeld sintering of 3Y-TZP ceramic on the decrease of thegrain size was related to the grain mobility; the electric
+ﬁeld effects were related to changes in the driving force for
+grain growth [ 78].J Mater Sci (2013) 48:502–510 507
+123
+It is clear that the major part of the densiﬁcation during
+the SPS takes place during the heating stage. Therefore, in
+the absence of severe plastic deformation at the particle
+contacts, the particles are in motion during the heating, dueto the applied stress. This means that the surface diffusion
+has an important contribution to the densiﬁcation process.
+As was mentioned above, the percolative nature of theelectric current may provide high local voltage across the
+nanostructure features characteristic of the nanopowder
+compacts. Therefore, high local ﬂux of surface vacancies,
+hence atoms, are expected even under relatively small
+voltages, to effectively enhance the diffusion kinetics.
+Densiﬁcation temperature and process
+Based on the discussions above, and following the changes
+in the yield stress and the electric conductivity in non-conducting oxides, one may estimate the temperature
+windows for enhanced densiﬁcation kinetics assisted by
+either plastic yield or by plasma softening, as shown inFig. 1. The temperature windows refer to the temperature
+range within which enhanced densiﬁcation kinetics is
+achieved, during the early stages of the SPS (i.e., during theheating). The average plastic yield and electrical conduc-
+tivity behavior with temperature in air, of MgO, Al
+2O3, and
+YAG (Y 3Al5O12) were plotted in Fig. 1; the data were
+accumulated from the literature for conventional single and
+polycrystalline oxides [ 31,79–84]. Plasma can form in the
+nanopowder compact only prior to the formation of stablenecks, due to the percolative nature of the electric current
+in powders. Therefore, in the absence of applied pressure,
+such as in pressureless SPS [ 85], the process at the lower
+temperature window should dominate. However, under
+external applied pressure (i.e., 100 MPa in Fig. 1), plasma
+may be formed only when the ‘‘plasma formation window’’occurs at a lower temperature than the ‘‘plastic deformation
+window.’’ This condition is fulﬁlled for Al
+2O3(Fig. 1b)
+and YAG (Fig. 1c), but is absent for MgO (Fig. 1a).
+Consequently, under the present conditions, MgO powder
+compact is expected to undergo densiﬁcation by plastic
+deformation, whereas Al 2O3and YAG are expected to
+undergo densiﬁcation by plasma assisted mechanisms, such
+as particle surface softening, liquid layer formation, etc.
+The corresponding temperature at which the plasticdeformation starts is *680/C176C for MgO, compared to the
+temperature ranges of 625–970 and 520–890 /C176C, where
+plasma may be formed in Al
+2O3and YAG, respectively. It
+should be noted that Fig. 1represents the general picture of
+these systems and may be used as a guide; the exact tem-
+perature windows for each process depend on the nano-powder characteristics (purity, particle size) and its actual
+Fig. 1 Yield stress and electric conductivity versus temperature for
+asoft MgO, bintermediate a-Al 2O3, and cnon-deformable YAG. The
+temperature windows for the plastic deformation under 100 MPa SPSpressure and for possible plasma formation were shown508 J Mater Sci (2013) 48:502–510
+123
+mechanical and electric properties, as well as on the SPS
+process conditions.
+Summary and conclusions
+Different aspects of the electric ﬁeld applied to nanopow-
+der compacts during the SPS were analyzed. Enhanced
+surface conductivity is expected in the nanoparticles during
+heating, which otherwise are electrically non-conducting as
+a bulk. The increase in the surface electric conductivity of
+the nanoparticles with the temperature increase is expectedto trigger the percolative nature of the current ﬂow, prop-
+agation in the fractal dimension. This may lead to the
+intensiﬁcation of the electric ﬁeld and charge accumulationacross nanostructure features, such as pores, inter-grain
+gaps, and grains followed by discharge and ionization
+breakdown. The lack of measured current through thenanoconducting nanopowders compacts may be attributed
+to the consumption of the discharge energy for gas ioni-
+zation and local plasma. Temporary high local surfacetemperatures are expected to enhance the diffusion kinetics
+by which sintering and densiﬁcation take place, assisted by
+the applied pressure and the electric ﬁeld. Based on themechanical and electric behavior of three different oxides
+(MgO, Al
+2O3, and YAG), the temperature windows for
+enhanced densiﬁcation kinetics by either plastic deforma-tion or plasma-assisted diffusional mechanisms were
+estimated.
+Acknowledgements The ﬁnancial supports of the Israel Ministry
+of Science and the Israel Ministry of Defense are gratefully
+acknowledged.
+References
+1. Tokita M (1993) Jpn Soc Powder Technol 30:7902. Groza JR, Garcia M, Schneider JA (2001) J Mater Res 16:2863. Chaim R (2007) Mater Sci Eng A 443:254. Hulbert DM, Anders A, Andersson J, Lavernia EJ, Mukherjee AK
+(2009) Scripta Mater 60:835
+5. Holland TH, Anselmi-Tamburini U, Quach DV, Tran TB, Muk-
+herjee AK (2012) J Eur Ceram Soc 32:3659
+6. Misawa T, Shikatani N, Kawakami Y, Enjoji T, Ohtsu Y, Fujita
+H (2009) J Mater Sci 44:1641. doi: 10.1007/s10853-008-2906-5
+7. Song X, Liu X, Zhang J (2006) J Am Ceram Soc 89:4948. Aman Y, Garnier V, Djurado E (2012) J Mater Sci 47:5766.
+doi:10.1007/s10853-012-6469-0
+9. Ghosh S, Chokshi AH, Lee P, Raj R (2009) J Am Ceram Soc
+92:1856
+10. Yang D, Conrad H (2010) Scripta Mater 63:328
+11. Yang D, Raj R, Conrad H (2010) J Am Ceram Soc 93:2935
+12. Cologna M, Francis JSC, Raj R (2011) J Eur Ceram Soc 31:282713. Raj R (2012) J Eur Ceram Soc 32:229314. Yang D, Conrad H (2011) Mater Sci Eng A 528:1221
+15. Muccillo R, Kleitz M, Muccillo ENS (2011) J Eur Ceram Soc
+31:151716. Cordier A, Kleitz M, Steil MC (2012) J Eur Ceram Soc 32:1473
+17. Salamon D, Maca K, Shen Z (2012) Scripta Mater 66:899
+18. Takuma T (1991) IEEE Trans Electr Insul 26:50019. Takuma T, Kouno T, Matsuda H (1978) IEEE Trans Electr Insul
+EI-13:426
+20. Techaumnat B, Takuma T (2003) IEEE Trans Dielectr Electr
+Insul 10:623
+21. Takuma T, Kawamoto T, Fujinami H (1982) IEEE Trans Electr
+Insul EI-17:269
+22. Techaumnat B, Hamada S, Takuma T (2001) IEEE Trans
+Dielectr Electr Insul 8:930
+23. Rybakov KI, Semenov VE (1995) Phys Rev B 52:3030
+24. Rybakov KI, Olevsky EA, Semenov VE (2012) Scripta Mater
+66:1049
+25. Birnboim A, Calame JP, Carmel Y (1999) J Appl Phys 85:47826. Blaise G, Le Gressus C (1991) J Appl Phys 69:6334
+27. Le Gressus C, Blaise G (1992) IEEE Trans Electr Insul 27:472
+28. Yanagisawa O, Kuramoto H, Matsugi K, Komatsu M (2003)
+Mater Sci Eng A 350:184
+29. Aldica G, Khodash V, Badica P, Groza JR, Optoelectron J (2007)
+J Optoelectron Adv Mater 9:3863
+30. Hench LL, West KK (1990) Principles of electronic ceramics.
+Wiley, New York
+31. Kingery WD, Bowen HK, Uhlmann DR (1976) Introduction to
+Ceramics. Wiley, New York
+32. Moulson AJ, Herbert JM (1990) Electroceramics: materials,
+properties, applications. Chapman & Hall, London
+33. Muroi M, Trotter G, McCormick PG, Kawahara M, Tokita M
+(2008) J Mater Sci 43:6376. doi: 10.1007/s10853-008-2559-4
+34. Masuda A, Washizu M (1979) J Electrostat 6:57
+35. Enokizono M, Tsutsumi H (1994) IEEE Trans Magnet 30:2936
+36. Kok JF, Lacks DJ (2009) Phys Rev E 79:05130437. Miller HC (1989) IEEE Trans Electr Insul 24:76538. Anderson RA, Brainard JP (1980) J Appl Phys 51:1414
+39. Kumeda K, Nakamura Y, Takata A, Ishizaki K (1999) J Ceram
+Soc Jpn 107:187
+40. Chaim R, Marder-Jaeckel R, Shen JZ (2006) Mater Sci Eng A
+429:74
+41. Park WJ, Jo W, Kim DY, Lee JH (2005) J Mater Sci 40:3825.
+doi:10.1007/s10853-005-2560-0
+42. Stanciu L, Quach D, Faconti C, Groza JR, Raether F (2007) J Am
+Ceram Soc 90:2716
+43. Shen Z, Xiong Y, Hoche T, Salamon D, Fu Z, Belova L (2010)
+Nanotechnology 21:205602
+44. Munir ZA, Anselmi-Tamburini U, Ohyanagi M (2006) J Mater
+Sci 41:763. doi: 10.1007/s10853-006-6555-2
+45. Vanmeensel K, Huang SG, Laptev A, Salehi SA, Swarnakar AK,
+Van der Biest O, Vleugels J (2008) J Mater Sci 43:6435. doi: 10.1007/
+s10853-008-2631-0
+46. McPherson J, Kim JY, Shanware A, Mogul H (2003) Appl Phys
+Lett 82:2121
+47. Ro ¨del J, Tomandl G (1984) J Mater Sci 19:3515. doi: 10.1007/
+BF00552265
+48. Tamari N, Tanaka T, Tanaka K, Kondoh I, Kawahara M, Tokita
+M (1995) J Ceram Soc Jpn 103:740
+49. Wu YJ, Li J, Chen XM, Kakegawa K (2010) Mater Sci Eng A
+527:5157
+50. Sheng ZX, Feng YJ, Xu Z, Sun XL (2009) J Mater Sci 44:556.
+doi:10.1007/s10853-008-3070-7
+51. Cologna M, Rashkova B, Raj R (2010) J Am Ceram Soc 93:
+3556
+52. Francis JSC, Cologna M, Raj R (2012) J Eur Ceram Soc 32:312953. Grasso S, Sakka Y, Rendtorff N, Hu C, Maizza G, Borodianska
+H, Vasylkiv O (2011) J Ceram Soc Jpn 119:144
+54. Brown IWM, Mackenzie KJD (1982) J Mater Sci 17:3663.
+doi:10.1007/BF00589823J Mater Sci (2013) 48:502–510 509
+123
+55. Mackenzie KJD, Ryan MJ (1981) J Mater Sci 16:579.
+doi:10.1007/BF02402773
+56. Mackenzie KJD, Banerjee RK (1979) J Mater Sci 14:339.
+doi:10.1007/BF00589824
+57. Mackenzie KJD, Banerjee RK, Kasaai MR (1979) J Mater Sci
+14:333. doi: 10.1007/BF00589823
+58. Liu W, Liang KM, Gu XM, Zheng YK, Gu SR (1999) J Mater Sci
+34:3455. doi: 10.1023/A:1004601719874
+59. Liu W, Chen H, Zheng YK, Liang KM (2000) J Mater Sci
+35:1507. doi: 10.1023/A:1004797316452
+60. Shyu JJ, Chen YH (2004) J Mater Sci 39:159. doi: 10.1023/
+B:JMSC.0000007740.53058.66
+61. Shen Z, Johnsson M, Zhao Z, Nygren M (2002) J Am Ceram Soc
+85:1921
+62. Olevsky EA, Kandukuri S, Froyen L (2007) J Appl Phys
+102:114913
+63. Sutton WH (1989) Am Ceram Soc Bull 68:376
+64. Roy R, Peelamedu R, Hurtt L, Cheng J, Agrawal D (2002) Mat
+Res Innovat 6:128
+65. Kenkre VM, Skala L, Weiser MW, Katz JD (1991) J Mater Sci
+26:2483. doi: 10.1007/BF01130199
+66. Kus M, Kenkre VM (1992) Phys Rev B 45:969567. Kenkre VM, Kus M, Katz JD (1992) Phys Rev B 46:13825
+68. Rybakov KI, Semenov VE (1994) Phys Rev B 49:6469. Nightingale SA (2001) Ionics 7:327
+70. Katz JD (1992) Ann Rev Mater Sci 22:153
+71. Garay JE, Glade SC, Anselmi-Tamburini U, Asoka-Kumar P,
+Munir ZA (2004) Appl Phys Lett 85:573
+72. Lourenco JM, Maliska AM, Klein AN, Muzart JLR (2004) Mater
+Res 7:269
+73. Demirskyi D, Borodianska H, Grasso S, Sakka Y, Vasylkiv O
+(2011) Scripta Mater 65:683
+74. Olevsky EA, Froyen L (2009) J Am Ceram Soc 92:S122
+75. Freeman SA, Brooske JH, Cooper RF (1995) Phys Rev Lett
+74:2042
+76. Booske JH, Cooper RF, Freeman SA, Rybakov KI, Semenov VE
+(1998) Phys Plasmas 5:1664
+77. Raj R, Cologna M, Francis JSC (2011) J Am Ceram Soc 94:194178. Obare J, Grifﬁn WD, Conrad H (2012) J Mater Sci 47:5141.
+doi:10.1007/s10853-012-6391-5
+79. Lewis TJ, Wright AJ (1968) Brit J Appl Phys (J Phys D) 1:441
+80. Ritger RJ, Sandor BI (1973) IEEE Trans Electr Insul EI-8:13381. Wilson IO (1981) IEE Proc 128:159
+82. Pappis J, Kingery WD (1961) J Am Ceram Soc 44:459
+83. Carney CM, Mah TI (2008) J Am Ceram Soc 91:344884. Lambert Bates J, Garneir JE (1981) J Am Ceram Soc 64:C-13885. Salamon D, Shen Z (2008) Mater Sci Eng A 475:105510 J Mater Sci (2013) 48:502–510
+123

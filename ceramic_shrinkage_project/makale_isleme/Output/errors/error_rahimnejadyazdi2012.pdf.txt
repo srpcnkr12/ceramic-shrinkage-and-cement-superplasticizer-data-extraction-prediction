@@ -1,0 +1,75 @@
+Hata: Error embedding content: Timeout of 60.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2a00:1450:4017:810::200a%5D:443: connect: No route to host (65)
+Traceback (most recent call last):
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/grpc_helpers.py", line 76, in error_remapped_callable
+    return callable_(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/grpc/_interceptor.py", line 277, in __call__
+    response, ignored_call = self._with_call(
+                             ^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/grpc/_interceptor.py", line 332, in _with_call
+    return call.result(), call
+           ^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/grpc/_channel.py", line 440, in result
+    raise self
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/grpc/_interceptor.py", line 315, in continuation
+    response, call = self._thunk(new_method).with_call(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/grpc/_channel.py", line 1198, in with_call
+    return _end_unary_response_blocking(state, call, True, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/grpc/_channel.py", line 1006, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2a00:1450:4017:810::200a%5D:443: connect: No route to host (65)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2a00:1450:4017:810::200a%5D:443: connect: No route to host (65)", grpc_status:14, created_time:"2025-07-17T18:01:19.397245+03:00"}"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py", line 144, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ServiceUnavailable: 503 failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2a00:1450:4017:810::200a%5D:443: connect: No route to host (65)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/langchain_google_genai/embeddings.py", line 228, in embed_documents
+    result = self.client.batch_embed_contents(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 1392, in batch_embed_contents
+    response = rpc(
+               ^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py", line 293, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py", line 153, in retry_target
+    _retry_error_helper(
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/google/api_core/retry/retry_base.py", line 221, in _retry_error_helper
+    raise final_exc from source_exc
+google.api_core.exceptions.RetryError: Timeout of 60.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2a00:1450:4017:810::200a%5D:443: connect: No route to host (65)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sarpcnkr/Desktop/Bitirme/makale_isleme/drive_process.py", line 859, in main
+    ingest_documents([doc])
+  File "/Users/sarpcnkr/Desktop/Bitirme/makale_isleme/rag_integration.py", line 146, in ingest_documents
+    vectordb.add_texts(texts=texts, metadatas=metadatas)
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/langchain_community/vectorstores/chroma.py", line 277, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sarpcnkr/Desktop/Bitirme/venv/lib/python3.11/site-packages/langchain_google_genai/embeddings.py", line 232, in embed_documents
+    raise GoogleGenerativeAIError(f"Error embedding content: {e}") from e
+langchain_google_genai._common.GoogleGenerativeAIError: Error embedding content: Timeout of 60.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2a00:1450:4017:810::200a%5D:443: connect: No route to host (65)

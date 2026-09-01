@@ -1,0 +1,23 @@
+{
+  "total_samples": 1275,
+  "features": {
+    "paper_name": "categorical",
+    "molecular_weight": "numerical",
+    "side_chain_length": "numerical",
+    "dosage": "numerical",
+    "water_cement_ratio": "numerical",
+    "temperature": "numerical",
+    "cement_fineness": "numerical",
+    "cement_type": "categorical",
+    "synthesis_route": "categorical",
+    "slump_flow": "numerical",
+    "yield_stress": "numerical",
+    "zeta_potential": "numerical",
+    "data_source": "categorical",
+    "completeness_score": "numerical"
+  },
+  "created_from": [
+    "manual_excel",
+    "automated_extraction"
+  ]
+}

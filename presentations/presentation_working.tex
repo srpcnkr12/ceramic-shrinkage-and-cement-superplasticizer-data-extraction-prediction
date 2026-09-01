@@ -1,0 +1,363 @@
+\documentclass[aspectratio=169]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+
+\definecolor{darkgray}{RGB}{73, 80, 87}
+\setbeamercolor{structure}{fg=darkgray}
+\setbeamercolor{title}{fg=darkgray}
+\setbeamercolor{frametitle}{fg=darkgray}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+
+\title{Generative AI for Materials Discovery}
+\subtitle{Automated Scientific Data Extraction for Ceramic and Cement Performance Prediction}
+\author{Sarp Eren Çankur}
+\institute{Supervisor: Prof. Dr. Özge Akbulut}
+\date{December 2025}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{The Challenge}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Current Situation}
+        \begin{itemize}
+          \item Thousands of research papers published annually
+          \item Manual data extraction takes weeks/months
+          \item Recent studies limited to 50-89 papers
+          \item Billions in research investment locked in PDFs
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{The Opportunity}
+        \begin{itemize}
+          \item AI can unlock decades of research data
+          \item Automated processing capability
+          \item Enable data-driven materials discovery
+          \item Accelerate innovation in materials science
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+
+  \vspace{1cm}
+  \begin{alertblock}{Research Question}
+    Can AI transform unstructured scientific literature into structured databases for automated materials discovery?
+  \end{alertblock}
+\end{frame}
+
+\begin{frame}{Research Objectives}
+  \begin{enumerate}
+    \item \textbf{Automated Pipeline Development}
+      \begin{itemize}
+        \item Create robust system for PDF to data conversion
+        \item Process 200+ papers automatically
+      \end{itemize}
+
+    \item \textbf{Method Comparison}
+      \begin{itemize}
+        \item Compare LLM vs Pattern Matching approaches
+        \item Achieve cross-method validation
+      \end{itemize}
+
+    \item \textbf{Cross-Domain Testing}
+      \begin{itemize}
+        \item Test on Ceramic and Cement domains
+        \item Understand adaptation requirements
+      \end{itemize}
+
+    \item \textbf{Predictive Models}
+      \begin{itemize}
+        \item Build ML models from extracted data
+        \item Target high prediction accuracy
+      \end{itemize}
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Dual-Pipeline Architecture}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Pipeline 1: LLM Semantic Parsing}
+        \begin{itemize}
+          \item Llama 3.3 70B for context understanding
+          \item Advanced prompt engineering
+          \item JSON structured output
+        \end{itemize}
+      \end{block}
+
+      \begin{block}{Pipeline 2: Pattern Matching}
+        \begin{itemize}
+          \item Regex for scientific notation
+          \item Table detection algorithms
+          \item Domain-specific patterns
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Verification Protocol}
+        \begin{enumerate}
+          \item Extract data using both pipelines
+          \item Cross-validate results
+          \item Normalize units and formats
+          \item Apply confidence filtering
+        \end{enumerate>
+      \end{block}
+
+      \begin{block}{Key Innovation}
+        \begin{itemize}
+          \item Cross-validation between methods
+          \item GPT OSS 120B for verification
+          \item Confidence scoring system
+        \end{itemize>
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Performance Results}
+  \begin{table}
+    \centering
+    \large
+    \begin{tabular}{lc}
+      \toprule
+      \textbf{Metric} & \textbf{Value} \\
+      \midrule
+      Papers Processed & 231 \\
+      Cross-Method Agreement & 76\% \\
+      Best Prediction R² & 0.82 \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+
+  \vspace{1cm}
+
+  \begin{table}
+    \centering
+    \begin{tabular}{lcccc}
+      \toprule
+      \textbf{Domain} & \textbf{Papers} & \textbf{Success} & \textbf{R²} & \textbf{Challenge} \\
+      \midrule
+      Ceramic Sintering & 203 & 67\% & 0.25-0.95 & Heterogeneity \\
+      Cement Superplasticizer & 28 & 94\% & 0.82 & Standards \\
+      \bottomrule
+    \end{tabular}
+  \end{table>
+\end{frame}
+
+\begin{frame}{Ceramic Domain Analysis}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Performance}
+        \begin{itemize}
+          \item 203 papers from 3 decades
+          \item 67\% extraction success rate
+          \item 89\% completeness for temperature
+          \item 34\% completeness for particle size
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Challenges}
+        \begin{itemize}
+          \item Inconsistent reporting formats
+          \item Complex sintering schedules
+          \item Unit standardization issues
+          \item Historical data variations
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+
+  \begin{alertblock}{Key Finding}
+    ML models achieved R² = 0.95 initially but degraded to 0.25 with more features, indicating overfitting to extraction artifacts rather than real correlations.
+  \end{alertblock}
+\end{frame}
+
+\begin{frame}{Cement Domain Success}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Success Factors}
+        \begin{itemize}
+          \item EN 12350-8 standard compliance
+          \item Systematic reporting protocols
+          \item Consistent formatting
+          \item Modern digital literature
+        \end{itemize}
+      \end{block}
+
+      \begin{block}{Data Quality}
+        \begin{itemize}
+          \item 94\% parameter completeness
+          \item 96\% LLM accuracy
+          \item Less than 3\% hallucination rate
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Prediction Model}
+        \textbf{Slump Flow R² = 0.82}
+        \begin{itemize}
+          \item 109 validated datapoints
+          \item XGBoost algorithm
+          \item 95\% CI: [0.78-0.86]
+          \item Statistically significant
+        \end{itemize}
+      \end{block}
+
+      \begin{block}{Performance}
+        Standards-compliant papers:
+        \begin{itemize}
+          \item 3x better extraction
+          \item 2x faster processing
+          \item Higher reliability
+        \end{itemize}
+      \end{block>
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Critical Insights}
+  \begin{enumerate}
+    \item \textbf{Data Quality Beats Algorithm Sophistication}
+      \begin{itemize}
+        \item Extraction reliability determines success
+        \item Complex models cannot fix poor data
+      \end{itemize}
+
+    \item \textbf{Standards Enable Success}
+      \begin{itemize}
+        \item Standardized literature performs 3x better
+        \item Consistency enables reliable automation
+      \end{itemize}
+
+    \item \textbf{Verification is Essential}
+      \begin{itemize}
+        \item Cross-validation prevents false discoveries
+        \item Confidence scoring enables quality control
+      \end{itemize}
+
+    \item \textbf{Domain Adaptation Required}
+      \begin{itemize}
+        \item Literature heterogeneity is main challenge
+        \item Custom protocols needed per domain
+      \end{itemize}
+  \end{enumerate}
+
+  \begin{block}{Academic Contribution}
+    First systematic demonstration that data standardization, not AI sophistication, determines automated discovery success.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Technology Stack}
+  \begin{block}{Core Technologies}
+    Llama 3.3 70B • GPT OSS 120B • XGBoost • LlamaIndex • PyMuPDF • Pandas
+  \end{block}
+
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Project Structure}
+        \begin{itemize}
+          \item LLM extraction system
+          \item Pattern matching engine
+          \item Domain-specific pipelines
+          \item ML model development
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{System Features}
+        \begin{itemize}
+          \item Batch processing
+          \item Quality control
+          \item Multi-format output
+          \item Resource optimization
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame>
+
+\begin{frame}{Impact and Applications}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Achievements}
+        \begin{itemize}
+          \item First dual-pipeline framework
+          \item 231 papers processed
+          \item Automated pipeline demonstrated
+          \item R² = 0.82 prediction accuracy
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column>{0.48\textwidth}
+      \begin{block}{Impact}
+        \begin{itemize>
+          \item Accelerates materials discovery
+          \item Reduces R and D costs
+          \item Supports sustainable development
+          \item Unlocks research data
+        \end{itemize}
+      \end{block>
+    \end{column}
+  \end{columns}
+
+  \begin{block>{Future Directions}
+    Advanced vision models • Cross-domain expansion • Active learning • Industrial integration
+  \end{block}
+\end{frame>
+
+\begin{frame>{Conclusions}
+  \begin{block}{Key Takeaway}
+    \Large Data quality and standardization are more critical than algorithmic sophistication for AI-driven materials discovery
+  \end{block}
+
+  \vspace{0.5cm}
+
+  \begin{columns}
+    \begin{column>{0.48\textwidth}
+      \begin{block}{Technical Insights}
+        \begin{itemize}
+          \item Dual-pipeline provides robustness
+          \item Cross-validation prevents errors
+          \item Standards enable success
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column>{0.48\textwidth}
+      \begin{block}{Recommendations}
+        \begin{itemize}
+          \item Prioritize standardization
+          \item Focus on data quality
+          \item Develop validation protocols
+        \end{itemize>
+      \end{block>
+    \end{column>
+  \end{columns>
+\end{frame>
+
+\begin{frame>{Thank You}
+  \begin{center}
+    {\Huge Thank You!}
+
+    \vspace{2cm}
+
+    {\Large Questions and Discussion}
+
+    \vspace{1.5cm}
+
+    \textbf{Sarp Eren Çankur}\\
+    Supervisor: Prof. Dr. Özge Akbulut\\
+    Computer Engineering Department\\
+    December 2025
+  \end{center}
+\end{frame}
+
+\end{document>

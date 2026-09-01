@@ -1,0 +1,17 @@
+# Pure Python Extraction System Requirements
+# No LLM/AI dependencies
+
+# PDF processing
+PyPDF2==3.0.1
+PyMuPDF==1.23.8
+pdfplumber==0.10.3
+
+# Data handling
+pandas==2.1.4
+openpyxl==3.1.2
+
+# Google Drive API
+google-api-python-client==2.111.0
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0

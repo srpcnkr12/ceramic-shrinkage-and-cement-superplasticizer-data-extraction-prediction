@@ -1,0 +1,15 @@
+temperature_C,time_h,heating_rate_C_min,cooling_rate_C_min,atmosphere,particle_size_um,additives,additive_amount_pct,linear_shrinkage_pct,volumetric_shrinkage_pct,density_pct,porosity_pct,grain_size_um,strength_MPa,hardness,confidence,source_context
+2.0,3.0,,,,,,,15.0,,,,,,,0.7,Table row: Al2O3-15SiC
+2.0,3.0,,,,,,,20.0,,,,,,,0.7,Table row: Al2O3-20SiC
+2.0,3.0,,,,,,,25.0,,,,,,,0.7,Table row: Al2O3-25SiC
+2.0,3.0,,,,,,,30.0,,,,,,,0.7,Table row: Al2O3-30SiC
+2020.0,10.0,,,,,,,1337.0,,,,,,,0.7,"Table row: Metals 2020, 10, 1337"
+5.0,2.0,,,,,,,3.0,,,,,,,0.7,Table row: Figure 5. SEM secondary electron (SEM-SE) images of sintered (a) pure Al2O3; (b) fractured surface
+2.0,3.0,,,,,,,2.0,,3.0,,,,,0.7,Table row: of pure Al2O3; (c) Al2O3-30SiC; (d) fracture surface of Al2O3-30SiC; (e) Al2O3-25SiC; (f) Al2O3-20Si
+2.0,3.0,,,,,,,20.0,,25.0,,,,,0.7,"Table row: of friction as compared to pure Al2O3. In contrast, higher vol.% additions (20, 25, and 30) decrease"
+22.0,2.0,,,,,,,3.0,,,,,,,0.7,"Table row: For example, the same coeﬃcient of friction was achieved after 22 m for monolithic Al2O3, while it"
+47.0,2.0,,,,,,,3.0,,15.0,,,,,0.7,"Table row: took 47 m for the Al2O3-15SiC composite. In addition, as seen in Figure 7 and Table 4, the wear trac"
+30.0,,,,,,,,41.0,,43.0,,,,,0.7,Table row: additions of up to 30 vol.%. The brighter regions were previously reported [41–43] as Al2O3 and the
+7.0,2.0,,,,,,,3.0,,2.0,,,,,0.7,"Table row: Figure 7. Optical microscope images of the wear tracks for (a) monolithic Al2O3, (b) Al2O3-15SiC,"
+2.0,3.0,,,,,,,20.0,,2.0,,,,,0.7,"Table row: (c) Al2O3-20SiC, (d) Al2O3-25SiC, and (e) Al2O3-30SiC."
+8.0,2.0,,,,,,,3.0,,15.0,,,,,0.7,Table row: Figure 8. SEM-SE images of wear track details for (a) Al2O3-15SiC (b) Al2O3-25SiC composites showing

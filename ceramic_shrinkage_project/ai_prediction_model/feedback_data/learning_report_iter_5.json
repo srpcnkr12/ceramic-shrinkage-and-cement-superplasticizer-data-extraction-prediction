@@ -1,0 +1,30 @@
+{
+  "iteration": 5,
+  "timestamp": "2025-09-17T22:18:01.559296",
+  "total_lab_tests": 5,
+  "performance_history": [],
+  "best_result": {
+    "shrinkage": 0.5572819135176226,
+    "parameters": {
+      "iteration": 3,
+      "timestamp": "2025-09-17T22:18:00.903427",
+      "temperature": 1463.4007309523668,
+      "soaking_time": 8.0,
+      "heating_rate": 6.764586948404288,
+      "cooling_rate": 8.541811563484494,
+      "particle_size": 0.1,
+      "green_density": 62.09362262842812,
+      "final_density": 85.0,
+      "atmosphere": "air",
+      "has_additives": false,
+      "predicted_shrinkage": 2.0834560638403015,
+      "actual_shrinkage": 0.5572819135176226,
+      "error": -1.526174150322679,
+      "notes": "Simulated lab test 3"
+    }
+  },
+  "learning_metrics": {
+    "mae": 0.8943619196320339,
+    "rmse": 1.0252265415503627
+  }
+}

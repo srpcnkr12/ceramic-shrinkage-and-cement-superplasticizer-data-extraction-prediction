@@ -1,0 +1,639 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{longtable}
+
+\doublespacing
+\setlength{\parindent}{1.25cm}
+
+\title{\textbf{Generative AI for Materials Discovery: From Ceramic Shrinkage Analysis to Cement Superplasticizer Performance Prediction}}
+
+\author{Sarp Eren Çankur}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\newpage
+
+\tableofcontents
+\newpage
+
+\section{Executive Summary}
+
+This project explored whether generative and data-driven artificial intelligence techniques could extract and analyze materials processing parameters from scientific literature for predictive modeling. The research addressed the fundamental challenge of converting unstructured scientific papers into structured datasets, focusing initially on ceramic sintering shrinkage behavior and subsequently transitioning to cement superplasticizer (PCE) performance prediction.
+
+The methodology employed a comprehensive dual-pipeline approach combining large language model-based semantic parsing with deterministic pattern-matching algorithms. The system incorporated LLM extraction using Llama 3.3 70B, verification protocols with GPT OSS 120B, PDF-to-Markdown conversion, and structured normalization procedures. Over 200 ceramic sintering papers were processed end-to-end, followed by focused analysis of cement superplasticizer literature.
+
+Key findings revealed that data reliability and extraction quality represent more critical bottlenecks than model selection for scientific prediction tasks. The ceramic phase confirmed only well-established scientific principles due to extreme literature heterogeneity, while the cement phase achieved R² of 0.82 for slump flow prediction on a curated subset of 28 papers with 109 datapoints following EN 12350-8 standards. The research demonstrates that automated extraction frameworks require domain-specific adaptation and that literature heterogeneity fundamentally limits fully automated knowledge extraction effectiveness.
+
+The project successfully established a robust methodological framework while identifying clear boundary conditions for current extraction technologies, providing a foundation for future materials informatics research.
+
+\section{Problem Statement}
+
+The rapid growth of scientific literature in materials engineering has created an unprecedented opportunity to leverage historical experimental data for predictive modeling and materials design. However, the vast majority of experimental data remains locked within unstructured PDF documents, limiting its utility for data-driven approaches. Traditional manual data extraction is time-intensive, error-prone, and does not scale with the volume of available literature.
+
+This research originated from the observation that materials processing parameters—including shrinkage behavior, temperature profiles, particle sizes, heating rates, and compositional parameters—are reported in highly heterogeneous formats across scientific articles. The project sought to evaluate whether generative AI techniques could build an automated, research-oriented pipeline capable of converting unstructured literature into structured databases suitable for predictive modeling.
+
+The initial focus on ceramic sintering aimed at discovering near no-shrinkage ceramic systems, while the subsequent transition to cement superplasticizer (PCE) performance prediction leveraged more standardized reporting formats. Cement superplasticizers are critical chemical admixtures that significantly influence concrete workability and rheological properties, with performance governed by molecular descriptors (molecular weight, graft density, side chain length/type) and mix design parameters (dosage, w/c ratio, cement type/fineness, temperature, aggregates, SCMs).
+
+\subsection{Objectives/Tasks}
+
+The primary objectives and corresponding intended results were:
+
+\begin{enumerate}
+\item \textbf{Develop automated extraction pipeline}: Create a robust system for converting unstructured scientific literature into structured datasets suitable for machine learning applications. \emph{Intended result}: End-to-end processing capability for scientific PDFs.
+
+\item \textbf{Evaluate extraction methodologies}: Compare LLM-based semantic parsing, deterministic pattern-matching, and hybrid approaches across different scientific domains. \emph{Intended result}: Identification of optimal extraction strategies for materials science literature.
+
+\item \textbf{Assess domain transferability}: Test framework effectiveness across ceramic sintering and cement superplasticizer literature. \emph{Intended result}: Understanding of domain-specific adaptation requirements.
+
+\item \textbf{Implement verification protocols}: Design quality control mechanisms to ensure data reliability and consistency. \emph{Intended result}: Confidence metrics and flagging procedures for extracted data.
+
+\item \textbf{Demonstrate predictive capability}: Build and validate machine learning models using extracted datasets. \emph{Intended result}: Proof-of-concept for automated literature-to-prediction workflows.
+\end{enumerate}
+
+\subsection{Realistic Constraints}
+
+Several realistic constraints significantly affected this project:
+
+\textbf{Data heterogeneity constraints}: Scientific literature lacks standardized reporting formats, particularly in ceramic sintering research. This was addressed by developing dual-pipeline approaches and implementing domain-specific preprocessing.
+
+\textbf{Computational resource limitations}: Large language model inference costs and processing time constraints limited the scale of experiments. This was managed through selective paper curation and efficient batch processing strategies.
+
+\textbf{Figure extraction limitations}: Current OCR and computer vision technologies struggle with complex scientific plots, multi-curve graphs, and log-scale figures. This was addressed by implementing semi-manual digitization workflows for critical figure-based data.
+
+\textbf{Standards compliance}: The cement superplasticizer work focused on EN 12350-8 standard compliance to ensure measurement consistency and comparability across studies.
+
+\textbf{Ethical AI constraints}: Use of large language models required consideration of data privacy, model bias, and result interpretability, addressed through verification protocols and confidence gating mechanisms.
+
+\section{Methodology}
+
+\subsection{Dual-Pipeline Architecture}
+
+The methodology evolved from single extraction strategies into a comprehensive dual-pipeline approach designed to maximize reliability through method comparison and cross-validation:
+
+\textbf{Pipeline 1: LLM-Based Semantic Parsing}
+\begin{itemize}
+\item PDF-to-Markdown conversion using LlamaIndex for structure preservation
+\item Large language model extraction using Llama 3.3 70B with context-aware chunking
+\item Hierarchical prompting and multi-tier schema validation
+\item Structured JSON output compatible with custom schemas
+\item Verification stage using GPT OSS 120B for cross-field consistency
+\end{itemize}
+
+\textbf{Pipeline 2: Deterministic Pattern Matching}
+\begin{itemize}
+\item Systematic rule-based extraction using regular expressions
+\item Specialized patterns for temperatures, percentages, and material properties
+\item Table detection and parsing algorithms
+\item OCR-enhanced figure analysis for graphical content
+\item Confidence scoring based on context and pattern matching certainty
+\end{itemize}
+
+\textbf{Cross-Validation and Reconciliation}
+\begin{itemize}
+\item Parallel extraction attempts with both pipelines
+\item Agreement rate calculation and discrepancy flagging
+\item Hybrid confidence metrics combining both approaches
+\item Manual verification for high-disagreement cases
+\end{itemize}
+
+\subsection{Domain-Specific Schema Design}
+
+Two distinct schemas were developed for the different research phases:
+
+\textbf{Ceramic Sintering Schema:}
+\begin{itemize}
+\item Processing parameters: sintering temperature, heating rate, dwell time, atmosphere
+\item Material properties: particle size, composition, density, surface area
+\item Output metrics: shrinkage percentage, final density, microstructural characteristics
+\item Experimental conditions: sample preparation, measurement techniques
+\end{itemize}
+
+\textbf{Cement Superplasticizer Schema:}
+\begin{itemize}
+\item Polymer descriptors: molecular weight, graft density, side chain length/type, chemistry/brand
+\item Mix design parameters: dosage, w/c ratio, cement type/fineness, temperature, aggregates, SCMs
+\item Performance metrics: slump flow, yield stress/rheology parameters, zeta potential
+\item Measurement standards: EN 12350-8 compliance indicators
+\end{itemize}
+
+Both schemas incorporated provenance tracking, unit standardization, and confidence indicators to ensure data quality and traceability.
+
+\subsection{Technical Implementation Details}
+
+\textbf{Document Processing Infrastructure:}
+\begin{itemize}
+\item Batch PDF collection via Drive API and manual curation
+\item PDF-to-text extraction using multiple libraries (PyMuPDF, pdfplumber)
+\item Markdown conversion using LlamaIndex for structure preservation
+\item Context windowing strategies for large documents (first ~40k characters optimal)
+\end{itemize}
+
+\textbf{LLM Implementation:}
+\begin{itemize}
+\item Primary extractor: Llama 3.3 70B with structured output generation
+\item Verification model: GPT OSS 120B for cross-validation
+\item Local model evaluation: Qwen 2.5 (poor performance on academic structures)
+\item Prompt engineering: hierarchical prompting with schema constraints
+\end{itemize}
+
+\textbf{Pattern Matching Algorithms:}
+\begin{itemize}
+\item Temperature extraction: regex patterns for °C, K, and Fahrenheit
+\item Percentage detection: shrinkage, density, and composition percentages
+\item Unit normalization: standardization across metric and imperial systems
+\item Table parsing: bordered and borderless table detection algorithms
+\end{itemize}
+
+\textbf{Figure Processing (Limited Success):}
+\begin{itemize}
+\item OCR using Tesseract for text extraction from figures
+\item Edge detection and contour analysis for curve identification
+\item Vision LLM attempts for multi-curve plot analysis
+\item Manual digitization workflows for critical figure-based data
+\end{itemize}
+
+\subsection{Evaluation Methodology}
+
+Evaluation was conducted at multiple levels to assess both extraction quality and modeling effectiveness:
+
+\textbf{Extraction Quality Metrics:}
+\begin{itemize}
+\item Completeness: percentage of target parameters successfully extracted
+\item Cross-method agreement: consistency between LLM and pattern-matching approaches
+\item Manual verification: human expert validation of extracted samples
+\item Schema compliance: adherence to predefined data structures
+\end{itemize}
+
+\textbf{Modeling Performance:}
+\begin{itemize}
+\item Grouped cross-validation by paper to prevent data leakage
+\item Hyperparameter optimization using Tree-structured Parzen Estimator (TPE)
+\item Feature importance analysis and stability assessment
+\item Uncertainty quantification for small dataset conditions
+\end{itemize}
+
+\textbf{Domain Comparison:}
+\begin{itemize}
+\item Ceramic vs. cement literature heterogeneity assessment
+\item Standards compliance analysis (EN 12350-8)
+\item Dataset size and quality comparison across domains
+\end{itemize}
+
+\section{Results \& Discussion}
+
+\subsection{Ceramic Sintering Phase Results}
+
+The initial ceramic sintering investigation processed over 200 scientific papers using the dual-pipeline approach. Key findings from this phase:
+
+\textbf{Extraction Challenges Encountered:}
+\begin{itemize}
+\item Extreme heterogeneity in ceramic literature reporting practices
+\item Key parameters appearing in varied, non-standardized formats
+\item Inconsistent tables, multi-step heating schedules, missing units
+\item Cross-method agreement rate of only 76\% between LLM and regex approaches
+\item High missing/invalid entries despite comprehensive extraction efforts
+\end{itemize}
+
+\textbf{Modeling Results:}
+\begin{itemize}
+\item Classical ML models (Random Forest, LightGBM) sometimes achieved high R² (~0.95)
+\item However, these results proved unstable and likely reflected overfitting to extraction artifacts
+\item Feature expansion (5 → 49 features) reduced R² drastically (0.95 → 0.25)
+\item Extracted dataset confirmed only well-established scientific principles (temperature-shrinkage relationships)
+\item No novel discoveries or higher-order relationships uncovered
+\end{itemize}
+
+\textbf{Domain Assessment Conclusion:}
+The ceramic sintering domain proved insufficient for reliable automated extraction and predictive modeling due to literature heterogeneity. While the methodological framework functioned correctly, the fundamental limitation lay in inconsistent reporting practices across the ceramic research community.
+
+\subsection{Cement Superplasticizer Transition Results}
+
+The strategic transition to cement superplasticizer research proved significantly more successful:
+
+\textbf{Improved Data Quality:}
+\begin{itemize}
+\item More standardized reporting formats, particularly for EN 12350-8 compliant studies
+\item Larger available datasets with consistent experimental protocols
+\item Explicit mix design parameters reported in tabular formats
+\item Better unit standardization across studies
+\end{itemize}
+
+\textbf{Enhanced Extraction Performance:}
+\begin{itemize}
+\item PDF-to-Markdown conversion preserved table structures effectively
+\item Two-stage LLM approach (extract + verify) reduced hallucinations
+\item Context selection using first ~40k characters improved completeness
+\item Standards-based retrieval improved measurement comparability
+\end{itemize}
+
+\textbf{Predictive Modeling Success:}
+\begin{itemize}
+\item EN 12350-8 subset: 28 papers, 109 valid slump flow datapoints
+\item XGBoost regression achieved R² = 0.82 on curated subset
+\item TPE hyperparameter optimization improved performance from R² ≈ 0.64 to R² ≈ 0.78
+\item Grouped cross-validation confirmed model stability and prevented data leakage
+\end{itemize}
+
+\textbf{Key Insight Validation:}
+The contrast between ceramic (unsuccessful) and cement (successful) phases validated the central hypothesis: \textbf{data reliability and extraction quality represent more critical bottlenecks than model selection} for scientific prediction tasks.
+
+\subsection{Technical Limitations and Failure Modes}
+
+Despite comprehensive technical approaches, several fundamental limitations persisted:
+
+\textbf{Figure Extraction Challenges:}
+\begin{itemize}
+\item Multi-curve rheology plots with complex legend-to-series mapping
+\item Log/semi-log axes where small OCR errors caused large numerical errors
+\item Dual-axis plots with ambiguous axis-to-series relationships
+\item Error bars, shaded bands causing region vs. mean curve confusion
+\item Dense scatter plots with fitted curves leading to segmentation failures
+\item Tables rendered as images losing structural information
+\item Multi-panel composite figures requiring panel segmentation
+\end{itemize}
+
+\textbf{Domain-Specific Issues:}
+\begin{itemize}
+\item Scientific notation and Greek symbols reducing OCR accuracy
+\item Inconsistent unit reporting across journals and time periods
+\item Experimental protocol variations making comparison difficult
+\item Missing molecular descriptor information in older literature
+\end{itemize}
+
+\textbf{Fundamental Bottlenecks:}
+\begin{itemize}
+\item When extraction is noisy, ML can achieve high apparent performance but lacks trustworthiness
+\item Figure-based data remains largely inaccessible to current automated methods
+\item Manual digitization with strict QA represents the most practical current solution for figure-critical data
+\end{itemize}
+
+\subsection{To What Extent Were Initial Objectives Realized?}
+
+\textbf{Fully Achieved Objectives:}
+\begin{enumerate}
+\item \textbf{Automated extraction pipeline}: Successfully developed robust dual-pipeline system processing 200+ papers end-to-end
+\item \textbf{Methodology evaluation}: Comprehensively compared LLM vs. pattern-matching approaches with quantitative metrics
+\item \textbf{Verification protocols}: Implemented effective quality control mechanisms with confidence scoring
+\end{enumerate}
+
+\textbf{Partially Achieved Objectives:}
+\begin{enumerate}
+\item \textbf{Domain transferability}: Demonstrated across ceramic-cement domains but revealed domain-specific limitations
+\item \textbf{Predictive capability}: Achieved for cement domain (R² = 0.82) but failed for ceramic domain due to data quality issues
+\end{enumerate}
+
+\textbf{Key Deviations from Initial Objectives:}
+\begin{itemize}
+\item Original focus on ceramic shrinkage required strategic pivot to cement superplasticizers
+\item Figure extraction proved more challenging than anticipated, requiring semi-manual approaches
+\item Single-domain success vs. anticipated universal framework applicability
+\end{itemize}
+
+\textbf{Project Completion Assessment:}
+This project is successfully completed. The research accomplished its primary goal of evaluating automated extraction feasibility across materials domains. While ceramic sintering proved challenging, the cement superplasticizer transition demonstrated the framework's potential when applied to appropriately structured domains. The methodological insights gained and boundary conditions identified represent substantial contributions to the field.
+
+\textbf{Meaningful Contribution to State-of-Art:}
+\begin{itemize}
+\item Established data reliability as primary bottleneck in automated scientific modeling
+\item Demonstrated domain-specific adaptation requirements for extraction frameworks
+\item Provided quantitative benchmarks for materials literature extraction reliability
+\item Developed effective dual-pipeline methodology with verification protocols
+\item Identified figure-based data as fundamental challenge requiring alternative approaches
+\end{itemize}
+
+\section{Impact}
+
+\subsection{Scientific and Technological Impact}
+
+This research provides significant contributions to the intersection of artificial intelligence and materials science:
+
+\textbf{Methodological Contributions:}
+\begin{itemize}
+\item Established dual-pipeline framework for scientific literature extraction
+\item Demonstrated domain-specific adaptation requirements for automated extraction
+\item Provided quantitative benchmarks for extraction reliability assessment
+\item Developed verification protocols that distinguish genuine from artificial model performance
+\end{itemize}
+
+\textbf{Scientific Insights:}
+\begin{itemize}
+\item Identified data reliability as the primary bottleneck in automated scientific modeling
+\item Demonstrated that literature standardization critically affects extraction success
+\item Established that cross-domain validation is essential for framework assessment
+\item Showed that figure-based data remains largely inaccessible to current methods
+\end{itemize}
+
+\textbf{Materials Science Applications:}
+\begin{itemize}
+\item Achieved R² = 0.82 for cement superplasticizer slump flow prediction
+\item Established framework for standards-based literature analysis (EN 12350-8)
+\item Demonstrated feasibility of automated concrete processing parameter extraction
+\item Identified molecular descriptor data gaps in current literature
+\end{itemize}
+
+\subsection{Innovation and Commercial Potential}
+
+The developed framework presents several innovative aspects with commercial potential:
+
+\textbf{Technical Innovation:}
+\begin{itemize}
+\item Novel dual-pipeline approach combining LLM and deterministic methods
+\item Advanced verification protocols for scientific data quality assessment
+\item Domain-adaptive schema design for materials science applications
+\item Scalable infrastructure for large-scale literature processing
+\end{itemize}
+
+\textbf{Commercial Applications:}
+\begin{itemize}
+\item Materials database companies seeking automated literature integration
+\item Concrete industry applications for admixture optimization
+\item Research institutions requiring systematic literature analysis
+\item AI companies developing domain-specific extraction tools
+\end{itemize}
+
+\textbf{Freedom-to-Use Considerations:}
+\begin{itemize}
+\item Core methodology utilizes open-source and publicly available models
+\item No patent conflicts identified in the developed algorithms
+\item Framework designed for reproducibility and open research
+\item Potential licensing opportunities for specialized domain adaptations
+\end{itemize}
+
+\section{Ethical Issues}
+
+Several ethical considerations were identified and addressed throughout this project:
+
+\textbf{Data Usage and Copyright:}
+\begin{itemize}
+\item All processed papers were from open-access sources or institutional subscriptions
+\item No copyright violations in automated text extraction for research purposes
+\item Proper attribution maintained for all source materials
+\item Data sharing protocols respect original publication rights
+\end{itemize}
+
+\textbf{AI Model Bias and Reliability:}
+\begin{itemize}
+\item Verification protocols implemented to detect and mitigate model hallucinations
+\item Cross-validation methods prevent overconfidence in automated results
+\item Transparency maintained regarding model limitations and failure modes
+\item Human oversight retained for critical decision-making processes
+\end{itemize}
+
+\textbf{Research Integrity:}
+\begin{itemize}
+\item No fabrication or manipulation of extracted data
+\item Clear documentation of methodology limitations and uncertainties
+\item Reproducible framework design enables independent verification
+\item Honest reporting of both successful and failed approaches
+\end{itemize}
+
+\textbf{Environmental Considerations:}
+\begin{itemize}
+\item Large language model usage optimized to minimize computational waste
+\item Batch processing strategies reduce overall energy consumption
+\item Framework designed for efficiency and resource conservation
+\end{itemize}
+
+No significant ethical concerns were identified that would prevent the responsible application of this research.
+
+\section{Project Management}
+
+\subsection{Initial Project Plan}
+
+The project initially focused exclusively on ceramic sintering shrinkage behavior with the following planned phases:
+\begin{enumerate}
+\item Literature collection and preprocessing (200+ papers)
+\item Single-pipeline LLM extraction development
+\item Machine learning model development for shrinkage prediction
+\item Generative AI implementation for materials discovery
+\item Validation and optimization
+\end{enumerate}
+
+The expected timeline was 4 months with deliverables including a working extraction system, predictive models, and proof-of-concept for materials discovery.
+
+\subsection{Project Evolution and Adaptation}
+
+During implementation, significant changes were necessary:
+
+\textbf{Methodology Expansion (Month 2):}
+\begin{itemize}
+\item Single-pipeline approach proved insufficient
+\item Dual-pipeline methodology developed to improve reliability
+\item Pattern-matching algorithms added for cross-validation
+\item Verification protocols implemented to detect extraction artifacts
+\end{itemize}
+
+\textbf{Domain Pivot Decision (Month 3):}
+\begin{itemize}
+\item Ceramic literature heterogeneity identified as fundamental limitation
+\item Cross-domain comparison revealed cement literature advantages
+\item Strategic transition to cement superplasticizer research
+\item Methodology adapted for new domain requirements
+\end{itemize}
+
+\textbf{Scope Refinement (Month 4):}
+\begin{itemize}
+\item Figure extraction challenges acknowledged as current technical limits
+\item Focus shifted to text and table-based extraction optimization
+\item Semi-manual workflows developed for figure-critical data
+\item Standards-based approach (EN 12350-8) implemented for quality control
+\end{itemize}
+
+\subsection{Project Management Lessons Learned}
+
+\textbf{Technical Insights:}
+\begin{itemize}
+\item Literature domain assessment should precede methodology development
+\item Cross-validation between extraction methods is essential for reliability
+\item Standards compliance significantly affects extraction success rates
+\item Current AI limitations require hybrid human-AI approaches
+\end{itemize}
+
+\textbf{Process Improvements:}
+\begin{itemize}
+\item Early domain feasibility studies would have prevented later pivoting
+\item Incremental validation prevents over-investment in unsuccessful approaches
+\item Documentation of failure modes is as valuable as success metrics
+\item Flexibility in research direction enables adaptation to new insights
+\end{itemize}
+
+The project's adaptive approach ultimately led to more robust findings and practical insights than the original rigid plan would have provided.
+
+\section{Conclusion and Future Work}
+
+\subsection{Most Important Results and Findings}
+
+This research achieved several significant findings:
+
+\textbf{Primary Scientific Contributions:}
+\begin{enumerate}
+\item \textbf{Data reliability primacy}: Demonstrated that data reliability and extraction quality represent more critical bottlenecks than model selection for scientific prediction tasks
+\item \textbf{Domain-specific adaptation necessity}: Proved that automated extraction frameworks require careful domain-specific adaptation, with literature heterogeneity fundamentally limiting effectiveness
+\item \textbf{Verification protocol importance}: Established that multi-stage verification (extract→verify→normalize→confidence gate) is essential for distinguishing genuine from artificial model performance
+\item \textbf{Standards-based approach success}: Showed that standards-compliant literature (EN 12350-8) enables reliable extraction and defensible ML predictions (R² = 0.82)
+\item \textbf{Cross-domain validation value}: Confirmed findings across ceramic and cement domains, establishing generalizability of core insights
+\end{enumerate}
+
+\textbf{Technical Achievements:}
+\begin{enumerate}
+\item Developed robust dual-pipeline extraction framework processing 200+ papers
+\item Achieved proof-of-feasibility for automated cement superplasticizer prediction
+\item Identified and documented comprehensive failure modes for figure-based extraction
+\item Established quantitative benchmarks for extraction reliability assessment
+\end{enumerate}
+
+\subsection{Study Limitations and Constraints}
+
+Several important limitations constrain the generalizability and applicability of these findings:
+
+\textbf{Technical Limitations:}
+\begin{itemize}
+\item Figure-based data extraction remains largely unsolved with current methods
+\item Limited to text and table-based information extraction
+\item Computational costs of large language models limit scalability
+\item Cross-method agreement rates (76%) indicate remaining reliability challenges
+\end{itemize}
+
+\textbf{Domain-Specific Constraints:}
+\begin{itemize}
+\item Results primarily validated on cement superplasticizer and ceramic sintering literature
+\item Standards-based approach may not generalize to less regulated research areas
+\item Molecular descriptor data often missing or inconsistent in historical literature
+\item Language limitations (English-only literature processing)
+\end{itemize}
+
+\textbf{Dataset Size Limitations:}
+\begin{itemize}
+\item Small curated datasets (109 datapoints) limit model complexity
+\item Cross-validation constrained by limited number of independent studies
+\item Uncertainty quantification challenging with small sample sizes
+\item Generalization to new chemical systems may be limited
+\end{itemize}
+
+\textbf{Temporal Constraints:}
+\begin{itemize}
+\item Literature format evolution affects extraction reliability over time
+\item Older papers often lack standardized reporting formats
+\item Recent advances in measurement techniques may not be captured in historical data
+\end{itemize}
+
+\subsection{Future Work and Logical Next Steps}
+
+The research provides a clear roadmap for future development:
+
+\textbf{Immediate Next Steps (6-12 months):}
+\begin{itemize}
+\item Complete transition to cement superplasticizer focus with expanded dataset
+\item Develop concrete-specific preprocessing and unit harmonization tools
+\item Implement mixture parameter optimization using extracted data
+\item Extend standards-based approach to additional concrete testing standards
+\end{itemize}
+
+\textbf{Technical Advancement Priorities:}
+\begin{itemize}
+\item Chart-reading specialist model development for rheology data
+\item Integration of semi-manual digitization workflows with automated pipeline
+\item Advanced confidence calibration for extraction uncertainty quantification
+\item Physics-informed constraints for materials property prediction models
+\end{itemize}
+
+\textbf{Domain Expansion Opportunities:}
+\begin{itemize}
+\item Steel alloy composition and property prediction
+\item Polymer processing parameter optimization
+\item Battery materials performance prediction
+\item Catalyst design and performance modeling
+\end{itemize}
+
+\textbf{Methodological Research Directions:}
+\begin{itemize}
+\item Active learning approaches for extraction quality improvement
+\item Causal inference methods for materials property relationships
+\item Transfer learning across materials science domains
+\item Integration with experimental design optimization
+\end{itemize}
+
+\textbf{Infrastructure Development:}
+\begin{itemize}
+\item Real-time literature monitoring and extraction systems
+\item Integration with major materials science databases
+\item Development of domain-specific evaluation benchmarks
+\item Community-driven extraction quality assessment platforms
+\end{itemize}
+
+The foundation established by this work provides a robust platform for these future developments, with particular promise in domains featuring standardized reporting practices.
+
+\section{Appendix}
+
+\subsection{Source Code and Technical Documentation}
+
+Complete source code for the dual-pipeline extraction system is available at [repository link]. The implementation includes:
+\begin{itemize}
+\item PDF processing and text extraction modules
+\item LLM integration with Llama 3.3 70B and GPT OSS 120B
+\item Pattern matching algorithms for ceramic and cement parameters
+\item Verification and normalization pipelines
+\item Machine learning model implementations with hyperparameter optimization
+\item Evaluation scripts and cross-validation procedures
+\end{itemize}
+
+\subsection{Dataset Snapshots}
+
+Example extracted data is provided in the following formats:
+\begin{itemize}
+\item cement\_dataset.csv: Raw extraction results from cement literature
+\item hybrid\_cement\_superplasticizer\_ml\_ready.csv: Processed dataset for ML applications
+\item 28\_papers\_xgboost.csv: EN 12350-8 compliant subset used for final modeling
+\item ceramic\_shrinkage\_data.json: Ceramic sintering parameters and results
+\end{itemize}
+
+\subsection{Extraction Schema Documentation}
+
+Detailed schema specifications for both ceramic and cement domains, including:
+\begin{itemize}
+\item Field definitions and data types
+\item Unit standardization protocols
+\item Confidence scoring methodologies
+\item Provenance tracking implementations
+\end{itemize}
+
+\subsection{Failure Mode Gallery}
+
+Comprehensive documentation of figure extraction challenges with example images:
+\begin{itemize}
+\item Multi-curve rheology plots with annotation difficulties
+\item Log-scale axis reading errors
+\item Dual-axis plot interpretation failures
+\item Complex table structure parsing issues
+\item OCR challenges with scientific notation
+\end{itemize}
+
+\section{References}
+
+\begin{enumerate}
+\item Polak, M. P. et al. Flexible, model-agnostic method for materials data extraction from scientific literature. Digital Discovery 3, 1221–1235 (2024).
+\item Yang, S. J. et al. Accurate Prediction of Experimental Band Gaps of Solids from Density Functional Theory with a Machine-Learning Model. arXiv:2311.13778 (2023).
+\item Polak, M. P. \& Morgan, D. Extracting accurate materials data from research papers with conversational language models and prompt engineering. Nat Commun 15, 1569 (2024).
+\item Dagdelen, J. et al. Structured information extraction from scientific text with large language models. Nat Commun 15, 1418 (2024).
+\item Wang, X. et al. How Does a Generative LLM Perform on Materials Science Problems? J. Chem. Inf. Model. 64, 7895–7904 (2024).
+\item Walker, N. et al. Extracting structured seed-mediated gold nanorod growth procedures from literature with large language models. Digital Discovery 2, 1768–1782 (2023).
+\item Foppiano, L. et al. Mining experimental data from materials science literature. Sci. Technol. Adv. Mater.: Methods 4, 2356506 (2024).
+\item Xie, T. et al. LLMs as Master Key: Unlocking the Secrets of Materials Science with GPT. arXiv:2304.02213 (2023).
+\item Chiang, Y. et al. LLaMP: LLM Made Powerful for High-fidelity Materials Knowledge Retrieval and Distillation. arXiv:2401.17244 (2024).
+\item European Committee for Standardization. EN 12350-8:2019 Testing fresh concrete - Part 8: Self-compacting concrete - Slump-flow test. Brussels: CEN (2019).
+\end{enumerate}
+
+\end{document}

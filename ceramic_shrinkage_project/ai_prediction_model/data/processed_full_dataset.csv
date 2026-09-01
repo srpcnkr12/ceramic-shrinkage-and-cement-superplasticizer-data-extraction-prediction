@@ -1,0 +1,114 @@
+paper_source,extraction_method,temperature,additives,soaking_time,heating_rate,final_density,linear_shrinkage,grain_size,cooling_rate,particle_size,atmosphere,flexural_strength,hardness,porosity,data_source,source_file,confidence_score,temperature_C,additive_amount_pct,volumetric_shrinkage_pct,strength_MPa,source_context,temp_time_interaction,heating_cooling_ratio,temp_efficiency,atmosphere_4%H2/Ar,atmosphere_N2,atmosphere_air,atmosphere_reducing (pet coke),atmosphere_nan,has_additives
+chatterjee1998.pdf,vision,,Al2O3,,,0.996,0.88,17.0,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,1
+1-s2.0-S0272884225007898-main.pdf,vision,1200.0,,,,,2.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884225007898-main.pdf,vision,,,,,1.85,4.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Journal of the American Ceramic Society - 2024 - Shao - Low sintering shrinkage and high strength of porous mullite.pdf,vision,,,,,1.04,5.96,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Journal of the American Ceramic Society - 2024 - Shao - Low sintering shrinkage and high strength of porous mullite.pdf,vision,,,,,0.69,6.69,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884224046017-main.pdf,vision,500.0,,,,,4.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of claussen1994.pdf,vision,,"40 Al, 30 Al2O3, 30 vol% SiC, Mullite, SiC, Al2O3, ZrO2",,,,49.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,1
+pontikes2009.pdf,llm,1000.0,,,5.0,,1.8,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+pontikes2009.pdf,llm,1000.0,,,5.0,,1.9,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+pontikes2009.pdf,llm,1000.0,,,5.0,,5.5,,,,4%H2/Ar,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,True,False,False,False,False,0
+10.3390@ceramics3030029.pdf,llm,1400.0,,2.0,10.0,92.0,8.2,1.2,,0.5,air,,,8.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+10.3390@ceramics3030029.pdf,llm,1400.0,,2.0,10.0,93.0,9.1,1.5,,0.5,air,,,7.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+10.3390@ceramics3030029.pdf,llm,1400.0,,2.0,10.0,94.0,9.8,1.8,,0.5,air,,,6.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+10.3390@ceramics3030029.pdf,llm,1600.0,,2.0,10.0,96.0,12.5,2.1,,0.5,air,,,4.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+10.3390@ceramics3030029.pdf,llm,1600.0,,2.0,10.0,97.0,13.8,2.7,,0.5,air,,,3.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+10.3390@ceramics3030029.pdf,llm,1600.0,,2.0,10.0,97.5,14.5,3.0,,0.5,air,,,2.5,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+Copy of holz1996.pdf,llm,,,,,96.0,0.6,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of holz1996.pdf,llm,,,,,97.0,1.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0167577X11001327-main.pdf,llm,,,,,,2.0,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+1-s2.0-S0167577X11001327-main.pdf,llm,,,,,,2.1,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+1-s2.0-S0167577X11001327-main.pdf,llm,,,,,,1.8,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+1-s2.0-S0167577X11001327-main.pdf,llm,,,,,,1.6,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+1-s2.0-S0167577X11001327-main.pdf,llm,,,,,,1.5,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+1-s2.0-S0167577X11001327-main.pdf,llm,,,,,,1.4,,,,N2,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,True,False,False,False,0
+wang2018.pdf,llm,725.0,,,,,2.4,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+wang2018.pdf,llm,700.0,,,,,0.4,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+wang2018.pdf,llm,700.0,,7.0,,,0.4,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,4900.0,,99.99998571428776,False,False,False,False,True,0
+s10717-020-00213-8.pdf,llm,1050.0,,,,,3.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S1005030223002980-main.pdf,llm,1400.0,,,,,0.08,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884222021630-main(1).pdf,llm,,,,5.0,,1.1,,2.0,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,2.499998750000625,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884222021630-main-2(1).pdf,llm,,,,5.0,,9.5,,2.0,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,2.499998750000625,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884222021630-main-2(1).pdf,llm,,,,5.0,,6.4,,2.0,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,2.499998750000625,,False,False,False,False,True,0
+1-s2.0-S095522192100666X-main.pdf,llm,,,,,,0.52,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+1-s2.0-S095522192100666X-main.pdf,llm,,,,,,5.55,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+1-s2.0-S095522192100666X-main.pdf,llm,,,,,,0.91,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+Copy of 1-s2.0-S0272884224030128-main.pdf,llm,,,,,,20.3,,,,,,,87.32,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884224030128-main.pdf,llm,,,,,,22.8,,,,,,,91.64,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884224030128-main.pdf,llm,,,,,,18.6,,,,,,,89.27,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884224030128-main.pdf,llm,,,,,,17.7,,,,,,,93.35,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of Ultrastrong_Hierarchical_Porous_Materials_via_Coll.pdf,llm,,,10.0,0.3,,0.44,,,,air,,,47.6,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+Copy of claussen1994.pdf,llm,1400.0,,1.0,,,3.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,1400.0,,1399.9986000014,False,False,False,False,True,0
+Copy of claussen1994.pdf,llm,,,,,90.0,3.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of claussen1994.pdf,llm,,,,,71.0,0.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of claussen1994.pdf,llm,1400.0,,24.0,,90.0,3.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,33600.0,,58.333330902777874,False,False,False,False,True,0
+Ultrastrong_Hierarchical_Porous_Materials_via_Coll.pdf,llm,1200.0,,,0.3,,0.44,,,,air,,,47.6,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,8.0,,,4.3,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,11200.0,,174.99997812500274,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1000.0,,,5.0,,0.8,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1100.0,,,5.0,,1.8,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1200.0,,,5.0,,2.8,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,5.0,,4.3,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,4.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1000.0,,,5.0,,0.9,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1100.0,,,5.0,,2.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1200.0,,,5.0,,3.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,5.0,,5.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,6.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1000.0,,,5.0,,0.7,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1100.0,,,5.0,,1.7,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1200.0,,,5.0,,2.7,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,5.0,,4.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,4.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,5.0,,3.8,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,3.8,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,5.0,,3.3,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,3.3,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1100.0,,,5.0,,1.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1200.0,,,5.0,,2.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,5.0,,1.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,1.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,2.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,2.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,5.0,,3.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,,,1.7,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0950061824003854-main.pdf,llm,1400.0,,2.0,10.0,93.0,7.8,1.1,,0.5,air,,,7.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+Copy of 1-s2.0-S0950061824003854-main.pdf,llm,1400.0,,2.0,10.0,94.0,7.5,1.0,,0.5,air,,,6.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+Copy of 1-s2.0-S0950061824003854-main.pdf,llm,1600.0,,2.0,10.0,91.0,11.8,1.6,,0.5,air,,,9.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+Copy of 1-s2.0-S0950061824003854-main.pdf,llm,1600.0,,2.0,10.0,92.0,11.2,1.5,,0.5,air,,,8.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+Copy of BF02385721.pdf,llm,1400.0,,2.0,10.0,91.0,8.5,1.1,,0.5,air,,,9.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+Copy of BF02385721.pdf,llm,1400.0,,2.0,10.0,90.0,8.8,1.0,,0.5,air,,,10.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+Copy of BF02385721.pdf,llm,1600.0,,2.0,10.0,87.0,12.8,1.7,,0.5,air,,,13.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+Copy of BF02385721.pdf,llm,1600.0,,2.0,10.0,86.0,13.0,1.6,,0.5,air,,,14.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+lv2019.pdf,llm,,,,4.0,,7.79,,,,air,294.5,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,,,4.3,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,,,4.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,,,5.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,,,3.7,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1200.0,,,,,2.6,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,,,3.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1200.0,,,,,2.4,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1300.0,,,,,3.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,,,3.5,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,,,1.8,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,,,1.6,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884218315293-main.pdf,llm,1400.0,,,,,2.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0950061824003854-main.pdf,llm,1400.0,,2.0,10.0,93.0,8.9,1.1,,0.5,air,,,7.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+1-s2.0-S0950061824003854-main.pdf,llm,1400.0,,2.0,10.0,94.0,9.4,1.0,,0.5,air,,,6.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,2800.0,,699.9996500001749,False,False,True,False,False,0
+1-s2.0-S0950061824003854-main.pdf,llm,1600.0,,2.0,10.0,97.0,13.2,1.7,,0.5,air,,,3.0,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+Copy of Journal of the American Ceramic Society - 2022 - Li - Porous ceramics with near_E2_80_90zero shrinkage and low thermal conductivity.pdf,llm,1500.0,,,2.0,,2.13,,,,,77.92,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of Journal of the American Ceramic Society - 2022 - Li - Porous ceramics with near_E2_80_90zero shrinkage and low thermal conductivity.pdf,llm,1400.0,,,2.0,,0.63,,,,,40.45,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of Journal of the American Ceramic Society - 2022 - Li - Porous ceramics with near_E2_80_90zero shrinkage and low thermal conductivity.pdf,llm,1400.0,,,2.0,,5.25,,,,,52.48,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0925838825004104-main.pdf,llm,1600.0,,2.0,10.0,97.5,13.5,1.6,,0.5,air,,,2.5,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,3200.0,,799.9996000002,False,False,True,False,False,0
+Copy of 1-s2.0-S0272884224037180-main(1).pdf,llm,,,,10.0,,17.1,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S0272884224037180-main(1).pdf,llm,,,,10.0,,2.9,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S0955221902004272-main.pdf,llm,,,2.0,,,0.0,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+1-s2.0-S095522192200499X-main.pdf,llm,,,,,,17.4,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+1-s2.0-S095522192200499X-main.pdf,llm,,,,,,7.7,,,,reducing (pet coke),,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,True,False,0
+1-s2.0-S095522192200499X-main.pdf,llm,,,,,,8.6,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+1-s2.0-S095522192200499X-main.pdf,llm,,,,,,2.2,,,,reducing (pet coke),,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,True,False,0
+1-s2.0-S095522192200499X-main.pdf,llm,,,,,,8.3,,,,air,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,True,False,False,0
+Copy of 1-s2.0-S2666359724000209-main-2.pdf,llm,1100.0,,,,,2.14,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S2666359724000209-main-2.pdf,llm,1150.0,,,,,3.73,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S2666359724000209-main-2.pdf,llm,1180.0,,,,,6.2,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0
+Copy of 1-s2.0-S2666359724000209-main-2.pdf,llm,1200.0,,,,,7.45,,,,,,,,llm_vision,COMPREHENSIVE_ALL_PARAMETERS.csv,,,,,,,,,,False,False,False,False,True,0

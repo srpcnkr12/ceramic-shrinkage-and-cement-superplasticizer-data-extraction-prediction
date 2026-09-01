@@ -1,0 +1,1094 @@
+{
+  "6-1-s2.0-S0008884618307907-main": {
+    "Paper": "6-1-s2.0-S0008884618307907-main",
+    "full_text_length": 54743,
+    "extracted_properties": {
+      "molecular_weight": [
+        "960",
+        "2000",
+        "44"
+      ],
+      "side_chain_length": [
+        "5",
+        "1",
+        "68"
+      ],
+      "water_cement_ratio": [
+        "0.3",
+        "2"
+      ],
+      "dosage": [
+        "76",
+        "90",
+        "15"
+      ],
+      "slump_flow": [
+        "160"
+      ],
+      "temperature": [
+        "1",
+        "23",
+        "5"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementi",
+        "cementpastes.thi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "acrylicacid"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "20-1-s2.0-S0950061818332161-main": {
+    "Paper": "20-1-s2.0-S0950061818332161-main",
+    "full_text_length": 52410,
+    "extracted_properties": {
+      "molecular_weight": [
+        "7000"
+      ],
+      "side_chain_length": [
+        "6",
+        "7"
+      ],
+      "water_cement_ratio": [
+        "0.29"
+      ],
+      "dosage": [
+        "0.5",
+        "0.15"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "668",
+        "1",
+        "2"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementhydrati",
+        "cementpasteweresystemati"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "hpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "2-1-s2.0-S095894651930558X-main": {
+    "Paper": "2-1-s2.0-S095894651930558X-main",
+    "full_text_length": 52052,
+    "extracted_properties": {
+      "molecular_weight": [
+        "7000",
+        "1000000",
+        "10000"
+      ],
+      "side_chain_length": [
+        "5",
+        "7",
+        "89"
+      ],
+      "water_cement_ratio": [
+        "0.40",
+        "0.3",
+        "44"
+      ],
+      "dosage": [
+        "0.12",
+        "0.03",
+        "0.7"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "20",
+        "1",
+        "49"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementandconcretecomposi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "hpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "23-ng2013": {
+    "Paper": "23-ng2013",
+    "full_text_length": 45080,
+    "extracted_properties": {
+      "molecular_weight": [
+        "184000",
+        "19700"
+      ],
+      "side_chain_length": [
+        "45",
+        "30",
+        "3"
+      ],
+      "water_cement_ratio": [
+        "15",
+        "0.5",
+        "0.52"
+      ],
+      "dosage": [
+        "40",
+        "0.1",
+        "0.05"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "25",
+        "002",
+        "3800"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementunderactualappli"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "1-1-s2.0-S0950061820315816-main": {
+    "Paper": "1-1-s2.0-S0950061820315816-main",
+    "full_text_length": 42548,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "25",
+        "26",
+        "23"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "100",
+        "130",
+        "60"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "119576",
+        "1",
+        "3"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementblendedwi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "10-1-s2.0-S0008884614000593-main": {
+    "Paper": "10-1-s2.0-S0008884614000593-main",
+    "full_text_length": 42107,
+    "extracted_properties": {
+      "molecular_weight": [
+        "10000"
+      ],
+      "side_chain_length": [
+        "4",
+        "40",
+        "3"
+      ],
+      "water_cement_ratio": [
+        "45",
+        "0.45"
+      ],
+      "dosage": [
+        "0.12",
+        "0.08",
+        "0.13"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "25",
+        "1",
+        "3537"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementpasteadmi",
+        "cementpastesadmi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "7-c3sm51030a": {
+    "Paper": "7-c3sm51030a",
+    "full_text_length": 45228,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "2",
+        "0",
+        "2005"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "0.5",
+        "0.1"
+      ],
+      "slump_flow": [
+        "180"
+      ],
+      "temperature": [
+        "2",
+        "5",
+        "10"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementthemai",
+        "cementi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": false,
+      "side_chain_mentioned": true,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "18-materials-18-03416": {
+    "Paper": "18-materials-18-03416",
+    "full_text_length": 62137,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "1",
+        "2009",
+        "35"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "0.4",
+        "0.2",
+        "0.08"
+      ],
+      "slump_flow": [
+        "308"
+      ],
+      "temperature": [
+        "2025",
+        "18143416",
+        "1"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cement-basedmateri",
+        "cement.thefi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "peg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "15-1-s2.0-S2352710221016442-main-2": {
+    "Paper": "15-1-s2.0-S2352710221016442-main-2",
+    "full_text_length": 56808,
+    "extracted_properties": {
+      "molecular_weight": [
+        "59733",
+        "20670"
+      ],
+      "side_chain_length": [
+        "19",
+        "1",
+        "40"
+      ],
+      "water_cement_ratio": [
+        "50",
+        "500",
+        "10000"
+      ],
+      "dosage": [
+        "0.12",
+        "0.20",
+        "50"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "5",
+        "1",
+        "3"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementdi",
+        "cementhydrati"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "peg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": false,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "21-1-s2.0-S0950061817314885-main": {
+    "Paper": "21-1-s2.0-S0950061817314885-main",
+    "full_text_length": 60217,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "0",
+        "2",
+        "80"
+      ],
+      "water_cement_ratio": [
+        "3"
+      ],
+      "dosage": [
+        "2.2",
+        "0.4",
+        "1.0"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "750",
+        "3",
+        "400"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "9-1-s2.0-S0008884617301795-main": {
+    "Paper": "9-1-s2.0-S0008884617301795-main",
+    "full_text_length": 47098,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "31"
+      ],
+      "water_cement_ratio": [
+        "0.4",
+        "0.45"
+      ],
+      "dosage": [
+        "0.7"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "1000",
+        "800",
+        "50"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cement(opc)decreasetheworkabi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "peg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "16-1-s2.0-S0008884620316148-main": {
+    "Paper": "16-1-s2.0-S0008884620316148-main",
+    "full_text_length": 47051,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "14",
+        "23",
+        "0"
+      ],
+      "water_cement_ratio": [
+        "0.5"
+      ],
+      "dosage": [
+        "0.35",
+        "40"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "2",
+        "3",
+        "52"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementsconsi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "8-lange2015": {
+    "Paper": "8-lange2015",
+    "full_text_length": 22333,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "34"
+      ],
+      "water_cement_ratio": [
+        "0.5",
+        "0.3"
+      ],
+      "dosage": [
+        "0.5",
+        "1"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "2",
+        "1",
+        "30"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementhydrati"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": false,
+      "side_chain_mentioned": true,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement": {
+    "Paper": "5-ce papers - 2023 - Wagner - Rheological Investigation of a Set of PCE Superplasticizers in Cement",
+    "full_text_length": 31874,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "113",
+        "23",
+        "45"
+      ],
+      "water_cement_ratio": [
+        "0.38",
+        "0.36"
+      ],
+      "dosage": [
+        "0.035"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "1",
+        "25",
+        "4"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementhydrati"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "peg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "11-1-s2.0-S002197971200433X-main": {
+    "Paper": "11-1-s2.0-S002197971200433X-main",
+    "full_text_length": 44497,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "1",
+        "18",
+        "36"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [],
+      "slump_flow": [],
+      "temperature": [
+        "231",
+        "2",
+        "3"
+      ],
+      "cement_type": [
+        "cementi",
+        "cementclayparti",
+        "cementandleadi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "19-1-s2.0-S0950061823008905-main": {
+    "Paper": "19-1-s2.0-S0950061823008905-main",
+    "full_text_length": 88209,
+    "extracted_properties": {
+      "molecular_weight": [
+        "28700",
+        "62000",
+        "2100"
+      ],
+      "side_chain_length": [
+        "7",
+        "2400",
+        "21"
+      ],
+      "water_cement_ratio": [
+        "0.35",
+        "0.32",
+        "3"
+      ],
+      "dosage": [
+        "0",
+        "0.25",
+        "0.20"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "3",
+        "9",
+        "1"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementi",
+        "cementshavi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "peg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "25-1-s2.0-S0008884620316239-main": {
+    "Paper": "25-1-s2.0-S0008884620316239-main",
+    "full_text_length": 76414,
+    "extracted_properties": {
+      "molecular_weight": [
+        "47195",
+        "5000"
+      ],
+      "side_chain_length": [
+        "2",
+        "10",
+        "600"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "2"
+      ],
+      "slump_flow": [
+        "5"
+      ],
+      "temperature": [
+        "1",
+        "87",
+        "47"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementi",
+        "cement-si"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "peg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of": {
+    "Paper": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of",
+    "full_text_length": 64850,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "2"
+      ],
+      "water_cement_ratio": [
+        "0.29"
+      ],
+      "dosage": [
+        "3",
+        "0.3",
+        "0.5"
+      ],
+      "slump_flow": [
+        "320"
+      ],
+      "temperature": [
+        "40",
+        "120",
+        "60"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementparti",
+        "cementpasteandthesi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "hpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "4-schmid2021": {
+    "Paper": "4-schmid2021",
+    "full_text_length": 71534,
+    "extracted_properties": {
+      "molecular_weight": [
+        "2000",
+        "30000"
+      ],
+      "side_chain_length": [
+        "20",
+        "30",
+        "0"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "1.0",
+        "0.5"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "1",
+        "3",
+        "5"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "12-alonso2013": {
+    "Paper": "12-alonso2013",
+    "full_text_length": 32224,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "5500",
+        "0",
+        "1"
+      ],
+      "water_cement_ratio": [
+        "0.4"
+      ],
+      "dosage": [
+        "30"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "70",
+        "15",
+        "25"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementpastes.part1:compati"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "acrylicacid"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "3-1-s2.0-S1359836821004613-main": {
+    "Paper": "3-1-s2.0-S1359836821004613-main",
+    "full_text_length": 43100,
+    "extracted_properties": {
+      "molecular_weight": [
+        "350"
+      ],
+      "side_chain_length": [
+        "7",
+        "35",
+        "50"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "0.05",
+        "0.3",
+        "1"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "250",
+        "52",
+        "41"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementpasteswhi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "hpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  },
+  "17-1-s2.0-S095006181631769X-main": {
+    "Paper": "17-1-s2.0-S095006181631769X-main",
+    "full_text_length": 28842,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "3",
+        "29",
+        "31"
+      ],
+      "water_cement_ratio": [
+        "0.46"
+      ],
+      "dosage": [
+        "0.20",
+        "2.60",
+        "7"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "3",
+        "91",
+        "1"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementsobtai"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "mpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "22-tian2019": {
+    "Paper": "22-tian2019",
+    "full_text_length": 70959,
+    "extracted_properties": {
+      "molecular_weight": [
+        "7000",
+        "58500",
+        "94500"
+      ],
+      "side_chain_length": [
+        "13",
+        "1",
+        "2"
+      ],
+      "water_cement_ratio": [
+        "0.35"
+      ],
+      "dosage": [
+        "2.0",
+        "0.5",
+        "0.4"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "25",
+        "2",
+        "120"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementandsulfoalumi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "hpeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "13-1-s2.0-S2352710220302795-main": {
+    "Paper": "13-1-s2.0-S2352710220302795-main",
+    "full_text_length": 77400,
+    "extracted_properties": {
+      "molecular_weight": [],
+      "side_chain_length": [
+        "32",
+        "0013",
+        "31"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "5",
+        "25"
+      ],
+      "slump_flow": [],
+      "temperature": [
+        "40",
+        "4100",
+        "70"
+      ],
+      "cement_type": [
+        "opc",
+        "portlandcement",
+        "cementpastescontai"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": false,
+      "cement_mentioned": true
+    }
+  },
+  "14-1-s2.0-S0958946524003585-main": {
+    "Paper": "14-1-s2.0-S0958946524003585-main",
+    "full_text_length": 82088,
+    "extracted_properties": {
+      "molecular_weight": [
+        "7000"
+      ],
+      "side_chain_length": [
+        "1100",
+        "300",
+        "2006224"
+      ],
+      "water_cement_ratio": [],
+      "dosage": [
+        "0.11",
+        "0.15",
+        "0.13"
+      ],
+      "slump_flow": [
+        "100",
+        "300"
+      ],
+      "temperature": [
+        "4000",
+        "2024",
+        "1"
+      ],
+      "cement_type": [
+        "portlandcement",
+        "cementhydrati",
+        "cementpasteflowabi"
+      ],
+      "polymer_type": [
+        "pce",
+        "polycarboxylate",
+        "ipeg"
+      ]
+    },
+    "key_terms_found": {
+      "pcr_mentioned": true,
+      "molecular_weight_mentioned": true,
+      "side_chain_mentioned": true,
+      "slump_mentioned": true,
+      "cement_mentioned": true
+    }
+  }
+}

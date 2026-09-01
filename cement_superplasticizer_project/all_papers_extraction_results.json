@@ -1,0 +1,223 @@
+[
+  {
+    "paper_name": "paper_001",
+    "table_extraction": [
+      {
+        "page": 4,
+        "table_id": 0,
+        "headers": [
+          "table2\nmolecularpropertiesandanionicchargeamountsofthepcesmeasuredindiwaterand\ncementporesolution."
+        ],
+        "raw_data": [
+          [
+            "Property 45PC1.5 45PC3 45PC6 45PC6.a 45PC6b 45PC6c 45PC6d"
+          ],
+          [
+            "MolarmassMn 60,500 50,120 43,680 79,900 16,800 15,100 9800\n[g/mol]\nMolarmass 170,600 156,700 156,400 184,400 45,700 35,100 19,700\nMw[g/mol]\nPolydispersity 2.8 3.2 3.6 2.3 2.7 2.3 2.0\nindex(PDI)\nMAA:MPEG- 1.5:1 3:1 6:1 6:1 6:1 6:1 6:1\nMAAmolar\nratio\nHydrodynamic 9.5 9.5 9.9 10.1 4.3 4.1 3.3\nradius[nm]\nSpecificanionic 290a 760a 1530a 1850a 1790a 1930a 1700a\ncharge 111b 125b 148b 154b 153b 156b 151b\namount\n[\u03bceq/g]"
+          ],
+          [
+            ""
+          ],
+          [
+            "a MeasuredinDIwater."
+          ],
+          [
+            "b"
+          ]
+        ],
+        "extracted_data": {
+          "w_c_ratio": [
+            "451.5 453 456 456. 456 456 456",
+            "60500 50120 43680 79900 16800 15100 9800\n\n 170600 156700 156400 184400 45700 35100 19700\n\n 2.8 3.2 3.6 2.3 2.7 2.3 2.0\n\n- 1.51 31 61 61 61 61 61\n\n\n 9.5 9.5 9.9 10.1 4.3 4.1 3.3\n\n 290 760 1530 1850 1790 1930 1700\n 111 125 148 154 153 156 151",
+            "."
+          ]
+        },
+        "relevance_score": 3
+      }
+    ],
+    "pattern_extraction": {
+      "side_chain_length": [
+        "P=59"
+      ],
+      "molecular_weight": [
+        "19700 g/mol",
+        "184400 g/mol"
+      ],
+      "polymer_dosage": [
+        "0.1% bwoc",
+        "0.05% bwoc"
+      ],
+      "water_cement_ratio": [
+        "0.5",
+        "0.52"
+      ],
+      "pdi": [
+        "2.0",
+        "2.3"
+      ]
+    },
+    "combined_data": {
+      "polymer_data": {
+        "side_chain_length": [
+          "P=59"
+        ],
+        "molecular_weight": [
+          "19700 g/mol",
+          "184400 g/mol"
+        ]
+      },
+      "experimental_data": {
+        "water_cement_ratio": [
+          "451.5 453 456 456. 456 456 456",
+          "60500 50120 43680 79900 16800 15100 9800\n\n 170600 156700 156400 184400 45700 35100 19700\n\n 2.8 3.2 3.6 2.3 2.7 2.3 2.0\n\n- 1.51 31 61 61 61 61 61\n\n\n 9.5 9.5 9.9 10.1 4.3 4.1 3.3\n\n 290 760 1530 1850 1790 1930 1700\n 111 125 148 154 153 156 151",
+          "."
+        ],
+        "polymer_dosage": [
+          "0.1% bwoc",
+          "0.05% bwoc"
+        ]
+      },
+      "performance_data": {},
+      "confidence_scores": {
+        "water_cement_ratio": 1.2,
+        "side_chain_length": 0.7,
+        "molecular_weight": 0.6,
+        "polymer_dosage": 0.6
+      }
+    },
+    "original_filename": "23-ng2013.pdf"
+  },
+  {
+    "paper_name": "paper_002",
+    "table_extraction": [],
+    "pattern_extraction": {
+      "polymer_dosage": [
+        "0.4% bwoc",
+        "1.0% bwoc",
+        "0.8% bwoc"
+      ],
+      "slump_flow": [
+        "100 mm"
+      ],
+      "compressive_strength": [
+        "91.8 MPa",
+        "93.3 MPa",
+        "75.8 MPa"
+      ]
+    },
+    "combined_data": {
+      "polymer_data": {},
+      "experimental_data": {
+        "polymer_dosage": [
+          "0.4% bwoc",
+          "1.0% bwoc",
+          "0.8% bwoc"
+        ]
+      },
+      "performance_data": {},
+      "confidence_scores": {
+        "polymer_dosage": 0.6
+      }
+    },
+    "original_filename": "21-1-s2.0-S0950061817314885-main.pdf"
+  },
+  {
+    "paper_name": "paper_003",
+    "table_extraction": [],
+    "pattern_extraction": {
+      "pdi": [
+        "1.76"
+      ]
+    },
+    "combined_data": {
+      "polymer_data": {},
+      "experimental_data": {},
+      "performance_data": {},
+      "confidence_scores": {}
+    },
+    "original_filename": "25-1-s2.0-S0008884620316239-main.pdf"
+  },
+  {
+    "paper_name": "paper_004",
+    "table_extraction": [],
+    "pattern_extraction": {
+      "polymer_dosage": [
+        "0.5% bwoc",
+        "0.3% bwoc",
+        "0.7% bwoc"
+      ],
+      "slump_flow": [
+        "320 mm"
+      ],
+      "compressive_strength": [
+        "13.7 MPa"
+      ],
+      "pdi": [
+        "2.0"
+      ]
+    },
+    "combined_data": {
+      "polymer_data": {},
+      "experimental_data": {
+        "polymer_dosage": [
+          "0.5% bwoc",
+          "0.3% bwoc",
+          "0.7% bwoc"
+        ]
+      },
+      "performance_data": {},
+      "confidence_scores": {
+        "polymer_dosage": 0.6
+      }
+    },
+    "original_filename": "24-J of Applied Polymer Sci - 2025 - Hu - Preparation  Characterization  and Performance Evaluation of a New Type of.pdf"
+  },
+  {
+    "paper_name": "paper_005",
+    "table_extraction": [],
+    "pattern_extraction": {
+      "side_chain_length": [
+        "P=71"
+      ],
+      "molecular_weight": [
+        "7000 g/mol",
+        "58500 g/mol",
+        "94500 g/mol"
+      ],
+      "polymer_dosage": [
+        "0.5% bwoc",
+        "0.4% bwoc",
+        "0.2% bwoc"
+      ],
+      "water_cement_ratio": [
+        "0.35"
+      ]
+    },
+    "combined_data": {
+      "polymer_data": {
+        "side_chain_length": [
+          "P=71"
+        ],
+        "molecular_weight": [
+          "7000 g/mol",
+          "58500 g/mol",
+          "94500 g/mol"
+        ]
+      },
+      "experimental_data": {
+        "polymer_dosage": [
+          "0.5% bwoc",
+          "0.4% bwoc",
+          "0.2% bwoc"
+        ]
+      },
+      "performance_data": {},
+      "confidence_scores": {
+        "side_chain_length": 0.7,
+        "molecular_weight": 0.6,
+        "polymer_dosage": 0.6
+      }
+    },
+    "original_filename": "22-tian2019.pdf"
+  }
+]

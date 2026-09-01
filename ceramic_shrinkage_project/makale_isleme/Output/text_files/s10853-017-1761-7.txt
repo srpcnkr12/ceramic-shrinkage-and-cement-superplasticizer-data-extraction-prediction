@@ -1,0 +1,999 @@
+REVIEW
+Grain growth during spark plasma and ﬂash sintering
+of ceramic nanoparticles: a review
+Rachman Chaim1,*, Geoffroy Chevallier2, Alicia Weibel2, and Claude Estourne `s2
+1Department of Materials Science and Engineering, Technion - Israel Institute of Technology, 32000 Haifa, Israel
+2Université de Toulouse, CIRIMAT, CNRS INPT UPS, Université Paul-Sabatier, 118 Route de Narbonne, 31062 Toulouse Cedex 9,
+France
+Received: 15 June 2017
+Accepted: 25 October 2017
+Published online:
+31 October 2017
+/C211Springer Science+Business
+Media, LLC 2017ABSTRACT
+Spark plasma and ﬂash sintering process characteristics together with their
+corresponding sintering and densiﬁcation mechanisms and ﬁeld effects were
+brieﬂy reviewed. The enhanced and inhibited grain growth obtained using these
+ﬁeld-assisted densiﬁcation techniques were reported for different ceramic
+nanoparticle systems and related to their respective densiﬁcation mechanisms.
+When the densiﬁcation is aided by plastic deformation, the kinetics of grain
+growth depends on the particles’ rotation/sliding rate and is controlled by
+lattice and pipe diffusion. When the densiﬁcation is aided by spark, plasma, and
+the particles’ surface softening, grain growth kinetics is controlled by viscous
+diffusion and interface reactions. Grain growth in both cases is hierarchical by
+grain rotation, grain cluster formation and sliding, as long as the plastic
+deformation proceeds or as long as plasma exists. Densiﬁcation by diffusion in a
+solid state via defects leads to normal grain growth, which takes over at the ﬁnal
+stage of sintering. Various ﬁeld effects, as well as the effect of external pressure
+on the grain growth behaviour were also addressed.
+Introduction
+Field-assisted sintering techniques have become
+important for the rapid fabrication of fully dense
+ceramic powders. Among these, the novel techniques
+of spark plasma sintering (SPS) and ﬂash sintering
+(FS), or a combination of both were used for the
+superfast densiﬁcation of ceramic nanoparticles
+within a few minutes. Although these two techniques
+differ in the voltage and current levels applied to the
+ceramic powder compact, hence in the processduration, they may exhibit similar electrical and
+thermal processes. Therefore, these techniques are
+appropriate for the fabrication of fully dense nano-
+crystalline ceramics using nanoparticle precursors. In
+this respect, the prime target is to fabricate a fully
+dense ceramic whose nano-crystalline character is
+preserved and affects its properties [ 1–5]. However,
+the preservation of the nano-crystalline character of
+the green powder compact to its dense counterpart is
+not straightforward and depends upon several
+material and process parameters. Different grain
+Address correspondence to E-mail: rchaim@technion.ac.il
+https://doi.org/10.1007/s10853-017-1761-7
+J Mater Sci (2018) 53:3087–3105
+Review
+growth behaviour is reported in various ceramic
+systems subject to an electric ﬁeld-assisted sintering;these include both grain growth inhibition, i.e. in 3Y-TZP [ 6–9], Al
+2O3[9], Y 2O3[10], and ZnO [ 11], as well
+as grain growth acceleration, i.e. in Al 2O3[12], NiO
+[13], SrTiO 3[14,15], and SiC [ 16]. In addition,
+increase in the applied external pressure during theSPS led to both enhanced [ 17] and retarded grain
+growth [ 1]. The present paper reviews the grain
+growth aspect in the SPS and FS processes. In thelight of these opposite trends of grain growth beha-viour subject to SPS and FS techniques, we willbrieﬂy describe these two processes and set thebackground for understanding the grain growthassociated with each one of these respective pro-cesses. Nevertheless, recent review papers by Guillonet al. [ 3] and Yu et al. [ 18] present detailed descrip-
+tions of the SPS and FS processes, respectively. Thisreview presents the grain growth of several nano-crystalline ceramic systems from the literature anddiscusses the dominating factors that control graingrowth during the SPS and FS processes.
+Spark plasma sintering is a modiﬁed hot-pressing
+process where the ceramic powder compact is placedwithin a conducting die (mainly graphite), which isin turn heated via high DC or AC electric current
+density [ 3]. Minimum pressure (i.e. *2M P a ) i s
+needed to hold the whole set-up, but one mayincrease it depending on the die material strength(*150 MPa for graphite die). The SPS process is
+performed in partial and low vacuum ( *3 Pa) in
+order to avoid oxidation of the graphite die at hightemperatures. Generally, the applied electric ﬁeld inSPS is below 10 V cm
+-1, whereas current densities
+are quite high (i.e. above 100 A cm-2). Densiﬁcation
+can take place both by isothermal treatment andduring the heating process. Therefore, the initialheating of the non-conducting ceramic specimenoccurs via heat transfer from the die. An increase inthe electric conductivity of the ceramics at highertemperatures may lead to further heating throughelectric energy, i.e. Joule heating [ 19–21] and plasma
+formation [ 22,23]. Compared to SPS, higher applied
+ﬁelds and lower current densities characterize the
+ﬂash sintering process [ 18]. In ﬂash sintering, the
+compacted green powder is also located between twoelectrodes for passing an electric current through thecompact. However, the specimen is heated within afurnace prior to or during the application of theelectric ﬁeld. Subsequently, a constant temperaturesetting and a speciﬁc electric energy (power multi-
+plied by incubation time) are needed to initiate theﬂash event. Consequently, the application of higherelectric ﬁelds enables the ﬂash event to occur at lowertemperatures, although the ﬁeld intensity and tem-perature may depend on the particle size [ 24,25].
+Despite several different views on the ﬂash source,i.e. photoemission due to formation of point defects
+avalanche [ 26,27], thermal radiation [ 28], or plasma
+[22], yet the exact source of the photoemission needs
+to be determined.
+On the other hand, the ﬂow of an electric current
+through the isolating granular system has a percola-tive nature. Therefore, the formation of a few perco-lating paths at the ﬂash event may cause damage bylocal melting along the path, due to the highlyaccumulated and locally consumed electric energy[29,30]. Consequently, immediately after the ﬂash
+event, the constant voltage mode is switched to theconstant current mode, when limiting and controllingthe current density. Further duration at this currentlimit mode provides the conditions for the formationof parallel percolation paths and more homogeneousJoule heating of the specimen, which yields homo-geneous densiﬁcation throughout the specimen. Theabove characteristics lead to apparent processing
+conditions at which the densiﬁcation duration by SPS
+lasts tens of minutes compared to tens of seconds forFS. One important implication of the above that mayaffect the choice of the process application may be theconcept that different atomistic mechanisms areinvolved in the densiﬁcation process. In this respect,during the last few years many direct microstructuralobservations proved the existence of spark, plasma,and local melting during the SPS of ceramic andmetallic powders [ 21,31–33]. However, similar
+microstructural evidence is rare in FS, and it henceleads to different atomistic mechanisms suggested forultrafast densiﬁcation, i.e. avalanche of point defects[34,35], preferred grain boundary heating [ 36], par-
+ticle surface softening/melting [ 37,38], and others
+[18]. The lack of clear microstructural features as a
+remnant of the atomistic mechanisms of the ﬂashprocess may be due to their transient nature, which is
+in turn dictated by the extremely short time intervals
+of the process. Nevertheless, recent detailedmicrostructure observations reveal features typical ofthe presence of liquid at some stage during the FSprocess [ 39,40]. In addition, one can use the same
+atomistic mechanisms of spark, plasma, surface
+3088 J Mater Sci (2018) 53:3087–3105
+softening, and local melting that control SPS to suc-
+cessfully describe densiﬁcation during FS. Combina-tions of the two processes as ﬂash spark plasmasintering (FSPS) were also developed [ 16,41–45].
+Recent investigations show that the thermal effect,
+i.e. the high heating rates are important and signiﬁ-cantly contribute to densiﬁcation during FS [ 28,46]
+and SPS [ 46,47], alongside the electrical effect.
+Although this thermal effect was considered for
+densiﬁcation of the green compact only, its effect onlimiting particle coarsening during the densiﬁcationshould not be underestimated. In this respect, highheating rates during SPS led to ﬁner grain size in thefully dense ceramics [ 48,49].
+Sintering and Nanostructure stability
+The chemical potential associated with particle sur-
+face curvature and expressed by the capillary forcesis the main driving force for sintering and densiﬁca-tion of the powder compacts. Mass transport fromconvex surfaces to concave surfaces may take placevia solid, liquid, and vapour media. Nevertheless, inconventional pressureless sintering, densiﬁcation
+necessitates atomic diffusion from the particles’ bulkinto the particles’ surfaces. As long as the atomsmove from one surface to another surface, no densi-ﬁcation will occur. Such atomic diffusions via surfaceor through gas (evaporation/condensation) can leadto particle coarsening, or sintering, i.e. increasedbonds and strength between the adjacent particles.These processes may change pore morphology, butthey will not lead to a reduction in the pore volumefraction. These diffusion mechanisms, together withdiffusion through the liquid (viscous sintering), con-
+stitute the fastest diffusion mechanisms, albeit the
+ﬁrst two are not considered as densifying mecha-nisms. Our review mentions these mechanisms sincethey may contribute to densiﬁcation under applica-tion of external pressure (i.e. SPS), when the parti-cles/grains are not stationary. Ceramists oftenclassify the sintering/densiﬁcation into three stagesaccording to the microstructural evolution and therelative densities. At stage I, particle necks form andthe relative density is around 62–74% for closed-packed systems; stage II is where the continuousporosity converts into isolated pores and correspondsto 92% relative density. The third- or ﬁnal-stage sin-tering represents the stage where the specimenconverts into a fully dense ceramic. While particle
+coarsening may take place within the two ﬁrst stages,the main grain growth takes place at the ﬁnal-stagesintering, depending on the active diffusion anddensiﬁcation mechanisms. Therefore, one has toattribute grain growth behaviour within the frame-work of SPS and FS to the densiﬁcation mechanismsthat appear within these sintering methods, as shown
+below.
+Recent investigations on grain growth and grain
+boundary (GB) mobility have further expanded ourunderstanding of the complexity of grain boundarymotion mechanisms, either via their intrinsic ther-mal/non-thermal/anti-thermal nature [i.e. [ 50–52]]
+or via a microstructural feature perspective [i.e.[53–56] ]. However, in the present review we will
+restrict our discussion to the thermally activated GBmotions, in order to highlight the effects of ﬁeld-as-sisted sintering on microstructural evolution accom-panied by grain growth. In this respect, local plasticdeformation, the formation of local plasma and localparticle surface melting/softening may signiﬁcantlyalter the conventional and normal grain growthkinetics expected during densiﬁcation in the solidstate.
+The application of conventional pressure (i.e. up to
+100 MPa) [ 57–60] or high pressure [ 61,62] during the
+SPS produced several transparent nano-crystallineoxides. Optical transparency in sintered ceramics isnot necessarily associated with zero porosity; nano-metric pores may be present, the size (diameters) ofwhich is below the optical wavelength. Indeed,careful examination of the high-magniﬁcation TEM(transmission electron microscope) images, whenprovided, reveal nano-size pores within the visuallytransparent and dense nanostructure [ 59]. Such nano-
+pores may signiﬁcantly retard grain growth kinetics.
+The nano-grains in single-phase pure materials
+may be stable during the ﬁnal stage of sinter-ing/densiﬁcation, by two means. First, the grainjunctions impose drag on the grain boundary, hencedecreasing GB mobility. Atomistic simulations haveshown a direct relation between excess energy at thetriple junctions (TJ’s), the resolved line tension at the
+TJ, vacancy binding, and migration energetics at the
+vicinity of these grain junctions [ 63]. However, the-
+oretical calculations indicated that isolated nano-pores at the grain junctions are more effective andlead to grain growth stagnation [ 64–66]. The larger
+the grain size, the larger the nano-pore size. The latter
+J Mater Sci (2018) 53:3087–3105 3089
+can stabilize the nano-grain against grain growth
+[66]. This stabilization, apparently associated with the
+relative free volume at the grain junctions, increaseswith the grain size decrease. The second is the grainboundary roughening transition at a certain temper-ature, during which defaceting of the grain boundarycan lead to grain growth stagnation [ 67–70]. The
+presence of a liquid layer at the grain boundary
+decreases the growth rate of the grain boundary
+facets and hence grain growth rate is accelerated andis directly proportional to the volume of the liquidlayer [ 68]. Faceting at the grain boundaries often
+leads to abnormal grain growth [ 68]. We will further
+discuss these aspects of the grain growth below.
+Densiﬁcation mechanisms in SPS and FS
+Different types of grain growth behaviour wereobserved, and they occasionally displayed opposingtrends in the same oxide system subjected to SPS orFS. Therefore, the analysis of the grain growthbehaviour during rapid densiﬁcation should considerthe respective densiﬁcation mechanisms. Sparkplasma sintering is often performed when the pow-der compact is subjected to applied pressure,although pressureless SPS was also investigated[71,72]. Conversely, ﬂash sintering studies are often
+pressureless. Recently, a combined method of ﬂashspark plasma sintering (FSPS) was also introduced[41–45]. Following previous SPS studies, the domi-
+nating densiﬁcation mechanism may be determinedusing plastic deformation—plasma formation tem-perature-window diagrams [ 23,73,74]. In these dia-
+grams, yield stress and electric conductivity wereplotted versus temperature, for constant particle size;
+at a constant applied pressure, the respective tem-
+perature windows for plastic deformation andplasma formation are estimated and the process withlower onset temperature is the one to dominate thedensiﬁcation mechanism. Densiﬁcation mechanismsduring ﬂash sintering are expected to be similar tothose of pressureless spark plasma sintering, albeitunder different temperature/pressure conditions,due to different applied voltage/temperatureregimes [ 24,25,75]. Most of the FS investigations
+assume solid-state sintering and relate the rapiddensiﬁcation to the formation of a high density ofpoint defects that can lead to amorphysation, at theparticle surfaces/contact points during the ﬂash
+event [ 39,76–81].
+Based on recent ﬁndings on local melting during FS
+[29,32,43,82,83] and following the thermal runaway
+[39,84,85], an alternative model for particle surface
+softening and possible air plasma during the ﬂashsintering was introduced [ 37]. This particle surface
+softening model is consistent with the energy balance
+during the ﬂash event and with heat transfer in the
+free molecular regime for nanoparticles [ 38]. It is also
+in agreement with the dielectric pre-breakdowneffects observed in a-alumina during the ﬂash pro-
+cess [ 86]. It is worth noting that regardless of whether
+a high density of point defects or liquid form at theparticle surfaces during the ﬂash process, full densi-ﬁcation requires the preservation of constant current(i.e. the last stage in ﬂash sintering) for tens of sec-onds. This last step may have signiﬁcant effect onenhanced grain growth or coarsening of the originalnanoparticles [ 87,88].
+It is interesting to note that the underlining nano-
+to microstructure of the compacts sintered by SPSand FS and other rapid heating methods reveal theoriginal nanoparticles occluded within large grain-shaped clusters (polyhedral), which exhibit wavygrain boundaries [ 89], an example of which is shown
+in Fig. 1a. This ﬁnding may indicate that most of the
+inter-particle interfaces are not stationary, i.e. thenanoparticles slide with respect to each other duringthe ﬁrst and part of the second-stage sintering. Thedynamics of the nanoparticles subjected to appliedstress or liquid-induced capillary forces seems toinhibit conventional curvature-driven grain growth(i.e. as in pressureless sintering), hence preservingthe nanoparticle assembly almost up to the ﬁnal stageof sintering. This behaviour is supported also by SPSexperiments, where densiﬁcation up to the ﬁnal-stagesintering was associated with negligible grain growth[65,90]. Below we will discuss some ﬁeld effects on
+the grain growth processes; thus, these effects can beinterrelated with the densiﬁcation mechanisms, asdescribed above.
+Field effects on grain growth
+The basic effect of the applied electric ﬁeld on graingrowth was shown through the interaction of thisﬁeld with the electrostatic ﬁeld of the grain boundary[91,92]. The external ﬁeld can change both the local
+3090 J Mater Sci (2018) 53:3087–3105
+driving force (capillary force) and the grain boundary
+mobility and thus affect the grain growth kinetics[93]. Therefore, the characteristics of the grain
+boundary, expressed by its chemical composition andstructure, as well as the stress state, are important. Inmany ceramics, impurity atoms or alloying elementssegregate to nanoparticle surfaces and the grainboundaries and change the nature of the previouslycharged surfaces/interfaces. Polarization across thecharged grain boundary, together with polarizationof existing point defects, or those formed due to the
+ﬁeld [ 94] often add an additional driving force for
+diffusion. Therefore, assuming solid-state diffusion,the application of an external electric ﬁeld in theabsence of external stress, should enhance/reducegrain boundary mobility, and in turn grain growth
+itself, depending on the formation/depletion of pointdefects at the GB. Nevertheless, the presence ofexternal stress may retard grain growth, due to grainboundary sliding. The increase or decrease in thegrain boundary mobility therefore depends on thetype of the ionic charge present at GB, and the ﬁeldstrength and direction [ 95,96]. In the presence of
+liquid at the grain boundaries, the electric ﬁeld is
+expected to decrease the liquid viscosity [ 97,98],
+hence enhancing diffusivity in the liquid. Neverthe-less, in such a case, grain growth is controlled by theslower process between two interfacial reactions, i.e.ﬁrst dissolution of ions at the solid–liquid interface ofthe dissolving grain and second crystallization of theions at the liquid–solid interface of the growing grain.In this respect, electric ﬁelds were reported toenhance nucleation and crystal growth in SPS [ 99]
+and FS [ 100]; hence, dissolution is expected to be the
+rate-controlling process. Since ions are more mobilein the liquid state, their polarization by the externalﬁeld enhances their diffusion rate and often acceler-ates grain growth [ 101].
+Grain growth studies
+Most of the SPS and FS investigations approach is
+aimed at obtaining fully dense ceramics, but somealso characterized the microstructure and the graingrowth behaviour. These include a large spectrum ofceramics with different electrical properties. Due tothe uncontrolled nature of the ﬂash sintering process,systematic investigation of grain growth is absent.The densiﬁcation of electronic conducting LaB
+6
+nanoparticles (50 nm) by reactive SPS at 80 MPa for
+50 min between 1200 and 1400 /C176C resulted in relative
+densities between 0.975 and 0.997, respectively [ 102].
+The corresponding grain size increased almost lin-early from 120 to 200 nm at 1300 /C176C, but signiﬁcantly
+increased at 1400 /C176C (i.e. 300 nm). This increase in
+grain size was associated with some decrease in thespecimen’s density. Such behaviour should be relatedto the enhanced grain boundary mobility, comparedto the pore mobility, and hence residual pores wereoccluded within the grains due to rapid grain coars-ening, leading to lower ﬁnal density [ 103]. Semicon-
+ducting ceramics such as TiO
+2[103,104] and ZnO
+[39,105,106] were densiﬁed by SPS under different
+conditions. SPS of 20-nm TiO 2nanoparticles at
+Figure 1 SEM images of adense alumina nanoparticles sub-
+jected to SPS for 3 min at 100 MPa and 1200 /C176C. The wavy
+nature of the grain boundaries follows the contour of the originalparticles at the cluster periphery. bDense YAG specimen after
+SPS for 3 min at 100 MPa and 1400 /C176C. The grains interior is free
+of dislocation networks and the grains grow by curvature-drivengrowth.
+J Mater Sci (2018) 53:3087–3105 3091
+62 MPa for 1 h at 700 /C176C yielded fully dense nano-
+crystalline specimens with a 200 nm grain size [ 103].
+Conventional sintering of the same powder to fulldensity at 900 /C176C for 1 h led to an average grain size
+of 1000 nm. The structure was fully converted torutile. For comparison purposes, an almost full den-siﬁcation of 40-nm TiO
+2nanoparticles was obtained
+at 1000 /C176C, both by conventional pressureless sinter-
+ing (2 h) and via SPS at 15 MPa for 1 min. In this
+case, the average grain size in the conventional sin-tering was 26 times higher than that of the SPS pro-cess [ 104].
+Nano-crystalline ZnO ( *20 nm) was sintered by
+SPS at 50 MPa and 550 /C176C for 2 min with a ﬁnal grain
+size ranging between 80 and 120 nm [ 105]. Conven-
+tional sintering of the counterpart specimens between800 and 1000 /C176C led to a grain size between 100 and
+500 nm, respectively. Therefore, SPS led to rapiddensiﬁcation of ZnO, while the nano-crystallinecharacter was preserved. However, the presentedSEM microstructure for the SPS specimen revealsclusters of nano-grains, which resemble densiﬁcationvia the evaporation–condensation mechanism. SinceZn sublimes at *900/C176C, the actual specimen tem-
+perature must be higher. On the other hand, if highelectric ﬁelds are locally formed [ 107,108], they may
+enhance the sublimation at lower SPS temperatures.
+In comparison, extremely rapid grain growth fromsubmicronic to tens of micrometres was observed,when ZnO nanoparticles were subjected to DC FS(ﬁeld up to 300 V cm
+-1) at similar temperatures
+(600/C176C), but at higher electric ﬁelds [ 39]. The authors
+attributed this abnormal grain growth at the anodeside to the enhanced interfacial oxidation reaction.However, crystallization from the melt was evident atthe crack surfaces, leading to the possibility of liquid-assisted sintering in ZnO. On the other hand, ACﬂash sintering of ZnO nanoparticles ( *18 nm) at
+electric ﬁelds of up to 160 V cm
+-1led to exaggerated
+grain growth immediately following the ﬂash event[34]. The authors related this exaggerated grain
+growth to the high current densities passed throughthe specimen, since they had observed normal graingrowth at low current densities. Moreover, SPS of
+ZnO nanoparticles (20–50 nm) was performed at
+50 MPa at 400 and 800 /C176C in dry and in aqueous
+conditions, respectively [ 106]. Both conditions resul-
+ted in fully dense nano-crystalline ZnO. The authorsconcluded that the water molecules having bound tothe particle surface signiﬁcantly enhanceddensiﬁcation at lower temperatures, which were
+otherwise stagnant. Apparently, the formation ofhydroxide in the presence of humidity, as well asliquid at the particle surfaces, leads to grain growthcontrolled by interface reactions.
+Comparative grain growth studies were performed
+for ferroelectric BaTiO
+3[109] and ferromagnetic NiZn
+ferrite [ 110] ceramics in order to reveal the electric
+ﬁeld effects. SPS at 39 MPa at 1000 /C176C for 3 min
+resulted in fully dense sub-micrometre-size BaTiO 3
+specimens [ 109]. Conventional sintering of the same
+powder to full density necessitated 2 h at 1400 /C176C
+and resulted in a 10 lm average grain size. The per-
+mittivity measurements of the specimens from thetwo sintering techniques revealed preferred oxida-tion at the grain boundaries in the SPS specimens.The authors related the reduction in the grain cores toa possible interaction with the organic residue.However, deviation from stoichiometry may occuralso by preferred sublimation, in the presence of highlocal ﬁelds, if plasma or liquid form [ 29]. This may
+lead to signiﬁcant changes in the composition andpoint defect concentration at the particle surfaces andgrain interfaces. In this respect, a decrease in thepartial oxygen pressure led to a decrease in thenumber of abnormally grown grains in convention-
+ally sintered BaTiO
+3[111]. Oxygen vacancies affect
+the driving force for grain boundary migration andfaceting (i.e. abnormal grain growth). The applicationof external electric ﬁelds during the grain growth ofdonor-doped Nb-BaTiO
+3and acceptor-doped Mg-
+BaTiO 3was investigated [ 91]. Enhanced grain growth
+was observed at the positive-biased region in theundoped and acceptor-doped specimens and at thenegative-biased region for the donor-doped speci-mens. These results conﬁrm the signiﬁcant polariza-tion of defects and the potential change affectinggrain boundaries.
+The densiﬁcation of commercial (Ni Zn) Fe
+2O4by
+SPS for 5 min at 20 MPa and 900 /C176C resulted in 98%
+dense specimens [ 110]. The SPS time had a strong
+effect on grain growth, and grain size at the specimensurface was signiﬁcantly larger than that in thespecimen interior. However, the infrared spectra
+showed no signiﬁcant changes in the crystal condi-
+tions around ionic sites of Fe
+3?with oxygen.
+The main body of comparative grain growth
+studies relates to the ionic conducting systems ofstabilized zirconia [ 112–118]. Densiﬁcation and grain
+growth behaviour of porous and dense specimens
+3092 J Mater Sci (2018) 53:3087–3105
+were investigated under the applied AC and DC
+ﬁelds. Hot pressing and SPS of 3Y-TZP (3 mol%Y
+2O3) for 5 min at 100 MPa and different tempera-
+tures between 950 and 1200 /C176C yielded densities and
+grain sizes which did not reveal an effect of theelectric ﬁeld on grain growth kinetics [ 112]. However,
+the application of 18 V cm
+-1DC electric ﬁeld on
+similar dense specimens at 1400 /C176C resulted in faster
+grain growth, i.e. linear grain growth, compared to
+the normal grain growth (parabolic) in the absence ofthe ﬁeld [ 113]. The authors referred the change in
+grain growth behaviour to the ﬁeld effect on thesolute drag mechanism in 3Y-TZP. However, for theopposite trend, where grain growth was retarded bythe electric ﬁeld [ 114], the ﬁeld apparently interacts
+with the grain boundary space charge, thus reducingboundary mobility. The authors related the origin ofthe low mobility to the reduction in grain boundaryenergy, which in turn reduces the driving force forgrain growth [ 114]. This approach is supported by
+the similar comparative studies on 8YSZ (with8 mol% Y
+2O3)[115–117], where lower solute gradi-
+ents exist between the grain boundary and graininterior, compared to 3Y-TZP [ 119]. Simultaneously,
+the increase in the Y
+2O3content is associated with an
+increase in the concentration of the charged oxygen
+vacancies. Consequently, the interaction of the elec-
+tric ﬁeld with less space charge but higher oxygenvacancies enhances the grain boundary diffusion andmobility. These effects can explain the enhancedgrain growth observed in SPS of 8YSZ compared toconventional sintering [ 115–117]. Enhanced grain
+growth also results in the occlusion of pores withinthe growing grains [ 115,116,118], which in turn
+leads to a lower ﬁnal relative density. However, acomparative sintering study of 8YSZ powders withdifferent nanoparticle sizes revealed no difference indensiﬁcation and grain growth at identical sinteringconditions used for conventional and SPS sintering[118]. It is worth noting that exaggerated grain
+growth seems to be an inherent process to SPS priorto full densiﬁcation, when the SPS heating rate andtemperature are high enough, as is the case of manydifferent ceramics [ 91,106,116,117,120–122].
+A comparative sintering study on Al
+2O3using hot
+pressing and SPS [ 123] showed enhanced densiﬁca-
+tion in the SPS specimens. However, sintering anal-ysis revealed that grain boundary diffusion was themain mechanism of densiﬁcation in both techniques.Grain growth behaviour depended on the relativedensity rather than on the sintering technique. These
+results emphasize the enhanced diffusional pro-cesses, which are active at particle surfaces and graininterfaces during the SPS. The SPS of nano-crystallineAl
+2O3(170 nm) at low heating rates (8 /C176C min-1) and
+high heating rates (600 /C176C min-1), between 1130 and
+1300 /C176C, showed enhanced densiﬁcation and grain
+growth at the higher heating rate [ 124]. The authors
+related these changes to the higher temperature gra-
+dients formed at the grain boundaries. However, theyevaluated the level of these temperature gradients asa few /C176Cm
+-1, the effectiveness of which at the above
+sintering temperatures is questionable. According tothe grain size–density trajectory, they suggested thatlow heating rates and low SPS temperatures arepropitious for achieving ﬁne grain size close to fulldensity. This is not surprising, since moderate SPSconditions lead to the activation of similar densiﬁ-cation mechanisms and normal grain growth expec-ted in conventional sintering [ 125,126].
+We have thoroughly investigated the densiﬁcation
+and grain growth of Al
+2O3nanoparticles (170 nm) at
+different SPS process parameters [ 127]. Our analysis
+of the densiﬁcation and grain growth kinetic pointedto volume diffusion or diffusion through a liquidlayer at the grain boundaries. Such liquid layers may
+have a transient nature and may not survive past the
+thermal process. It is clear that appropriate applica-tion of the electric ﬁeld in ceramics while conductingmay lead to fully dense nano-crystalline specimens, ifsolid-state diffusion is preserved. Under SPS and FSconditions, when liquid forms, accelerated graingrowth may occur.
+Grain growth under external pressure
+Ceramic nanoparticles are often subjected to externalpressure during the SPS (as low as the holdingpressure). Therefore, the densiﬁcation of thenanoparticle compact may occur by local plastic
+deformation at their contact points, if the yield
+strength at the respective temperature is attained byexternal pressure [ 74,128,129]. Thus, densiﬁcation
+occurs with the formation of dense nano-grain clus-ters and their hierarchical growth by rotation andsliding [ 130], until the closed pores form, i.e. the start
+of ﬁnal-stage sintering. In hard ceramic nanoparti-cles, without plastic deformation, particle rearrange-ment and sliding are mostly assisted by particlesurface softening, plasma, or local melting at the
+J Mater Sci (2018) 53:3087–3105 3093
+particle surfaces (i.e. Fig. 2). Such a viscous sliding
+may explain the rapid densiﬁcation kinetics. In bothcases, grain growth rate is controlled by the grainrotation rate, which in the 2D system is expressed by[130]:
+dh
+dt¼C/C1DgbdgbX
+kTL4X
+idci
+dh !
+1
+L4
+0nþ1ðÞ21/C0n
+Z/C16/C17
+;ð1Þ
+where Dgbis the diffusion coefﬁcient along the grain
+boundary, dgbis the grain boundary thickness, Xis
+the volume of the rate-controlling ion, kis Boltz-
+mann’s constant, Tis the absolute temperature, Lis
+the grain radius, L0is the initial grain radius, nis the
+rotation step number, Zis the grain coordination
+number,dci
+dhis the GB energy gradient at the given
+interface, and Cis a numerical constant between 95
+and 128 [ 130].
+Therefore, at low and elevated temperatures, the
+densiﬁcation of the powder compact may occur bythe rotation of the nanoparticles. However, the rota-tion probability signiﬁcantly decreases with theincrease in the particle/cluster size and the rotationstep, both of which depend on temperature [ 130].
+Consequently, the rotation of nanoparticles is limitedto a few rotation steps only, after which they form‘rigid’ nano-clusters, mostly with low-angle sub-grain boundaries. Further densiﬁcation necessitateshierarchical sliding of these nano-clusters, if sub-jected to applied pressure. The overall process resultsin the formation of nanometre- to sub-micrometre-size clusters of nano-grains, with wavy cluster/grainboundaries that follow the nanoparticle contours(Fig. 1a). Pure plastic deformation may lead to
+occluded pores within clusters composed of nano-grains [ 13]. The transformation of such clusters into a
+single large grain necessitates annealing out of thenano-grain interfaces, which are composed of dislo-cation networks. This can occur by pipe diffusion ofvacancies from these residual interfaces and pores tothe high-angle cluster grain boundaries. The series of
+TEM images at different tilts from the same area of
+nano-crystalline NiO, subjected to SPS (Fig. 3), con-
+ﬁrm this type of grain growth and microstructureevolution [ 13]. The kinetics of this grain growth
+mechanism is very fast, since the sub-grain rotationrate is inversely proportional to the fourth power ofits radius (Eq. 1). Therefore, decrease in the original
+nanoparticle size may drastically increase the ten-dency for nanoparticles coalescence, with much fasterkinetics than expected for normal grain growth.However, once larger clusters form, the rotation rateshould become negligible. Molecular dynamicscomputer simulations of nanometric sub-grains withtilt and mixed boundaries that shrink under capillaryforces revealed the existence of grain size stagnation,prior to grain disappearance [ 131]. Following this
+trend, dislocation arrays at the nanometric sub-grainsmay stabilize them within the cluster. Nevertheless,
+dislocation density at the sub-grain boundaries may
+decrease with time by pipe diffusion of vacancies/interstitials between the dislocation cores and thecluster grain boundaries. Therefore, at certain dislo-cation density, the sub-grains will become unsta-ble compared to a single grain ‘cluster’. A series ofTEM images at different tilts, from the same area ofnano-crystalline Y
+2O3subjected to SPS (Fig. 4)a t
+1100 /C176C, conﬁrm the stability of the nano-grains as
+sub-grains within larger clusters, by interfacial dis-location networks and residual nano-pores at thegrain junctions. This is in contrast to the normal graingrowth of grains with almost faceted grain bound-aries at the ﬁnal-stage sintering (Fig. 1b) [132,133],
+where growth is curvature driven, and its rate, d L/dt
+is proportional to the inverse of the grain radius,according to:
+L
+2/C0L2
+0¼C1/C1kt!dL
+dt¼C1/C1k
+L; ð2Þ
+where C1and kare geometrical and temperature-
+dependent constants, respectively, and tis the grain
+growth time.
+Figure 2 SEM image of the melting layer formed between the
+micrometre-size LiF crystals subjected to SPS at 2 MPa and100/C176C/min heating rate up to 500 /C176C (totally 5 min).
+3094 J Mater Sci (2018) 53:3087–3105
+Similar densiﬁcation and microstructural evolution
+are expected when spark and plasma form anddensiﬁcation proceed via viscous sintering. This typeof hierarchical growth of the nanoparticle clusters
+was recently explained in terms of the various driv-
+ing forces for densiﬁcation [ 42]. In both processes, as
+long as the SPS homologous temperature and dura-tion are low for efﬁcient lattice diffusion (i.e. thecharacteristic diffusion distance is smaller than thegrain radius), the ﬁnal grains may contain intra-granular residual pores, as a remnant of the originalinter-particle pores within the clusters (Fig. 4)
+[11,13,134,135].
+The application of high pressures during SPS often
+led to a decrease in the ﬁnal grain size of differentnano-ceramics [ 48,136,137]. However, such a
+decrease in grain size is more effective at lower sin-tering temperatures, in both cubic zirconia [ 48] and inYAG [ 136,137]. It turns out that the pressure increase
+affects pore closure [ 48] or assists plastic deformation
+[136,137] during the densiﬁcation process. However,
+at higher SPS temperatures, the effect of pressure on
+the grain boundary mobility is limited, which may
+arise from prior densiﬁcation during the heatingstage. This was also conﬁrmed by the comparativestudy of grain growth on 3Y-TZP, where two-steppressure-assisted and pressureless SPS were investi-gated [ 72].
+Grain growth by multiple ordered coalescence of
+nanoparticles (Fig. 5) was also observed in systems
+with high surface energy anisotropy, i.e. in SrTiO
+3
+cuboidal nano-crystals subjected to SPS [ 14,138]. This
+is similar to the imperfect oriented attachment ofnano-crystals [ 139]. In such systems, the rotation
+velocity of the nanoparticle, V
+rmsis related to its
+Brownian motion by [ 138]:
+Figure 3 a–d TEM images at different tilting angles from the same area in nano-crystalline NiO after SPS for 5 min at 100 MPa and
+900/C176C. The larger grains/clusters are composed of nanometric sub-grains separated by dislocation networks.
+J Mater Sci (2018) 53:3087–3105 3095
+Vrms¼ﬃﬃﬃﬃﬃﬃﬃﬃ
+3kT
+mr
+; ð3Þwhere mis the particle mass, kis Boltzmann’s con-
+stant, and Tis temperature.
+Such a thermal activation, if accompanied by soft-
+ening/melting at the nanoparticle surfaces, may lead
+to a signiﬁcant increase in the grain growth regime
+[14,88]. A tenfold increase in the grain size of SrTiO 3
+subjected to SPS was observed at 950 /C176C, due to the
+bimodal grain size development [ 14].
+The application of very high pressure during the
+SPS is expected to anneal out the residual pores aswell as the intra-granular dislocations and sub-grainboundaries [ 133]. Nevertheless, the analysis of the
+grain boundary dynamics under applied stressshowed that lower activation enthalpies were neededcompared to their curvature-driven migration [ 140];
+the applied pressure screened the effect of the surfaceenergy anisotropy. This may lead to enhanced grain
+Figure 4 a–dTEM images at different tilting angles from the
+same area in nano-crystalline Y 2O3after SPS for 10 min at
+100 MPa and 1100 /C176C. The larger grains/clusters are composed ofnanometric sub-grains separated by dislocation networks. The
+residual nano-pores at the grain junctions (white triangles) werethe primary cause for the grain growth stagnation.
+Figure 5 Schematic of the multiple ordered coalescence of
+nanoparticles with anisotropic surface energy during the SPS.The darker area represents the porosity.
+3096 J Mater Sci (2018) 53:3087–3105
+growth during SPS, when external pressure in
+applied.
+Grain growth without external pressure
+In the absence of external pressure, as is often thecase during the ﬂash sintering process, the maindriving forces for nanoparticle rearrangement, clus-tering, and densiﬁcation are the capillary forcescharacteristic of the particle size and/or induced bysurface softening, plasma, and partial melting at theparticle surfaces. These capillary forces at thenanoscale size range are comparable to attractiveforces as high as 50 MPa (i.e. for an 80-nm-diameterparticle) according to:
+DP¼
+2c
+L; ð4Þ
+where DPis the capillary force (with respect to the
+reference planar surface), cis the particle surface
+energy, and Lis the particle radius.
+Therefore, particle surface softening by plasma or
+local surface melting induces wetting and attractiveforces between the adjacent particles, and henceimmediate particle rearrangement into clusters, in theabsence of an external pressure. Consequently, theﬁnal microstructure may contain a higher density ofnano-size residual pores within these clusters; thenano-grain clusters rearrange into the shape ofpolyhedra, to minimize their interfacial energy with
+the adjacent clusters. If the SPS or FS processes per-
+formed for short durations (a few seconds) at hightemperature, the nano-crystalline sub-grains withinthe polyhedral clusters may be preserved. Thesenano-grains are metastable and retained as long as
+the characteristic diffusion distance, i.e. x¼ﬃﬃﬃﬃﬃﬃ
+Dtp
+(where Dis the grain boundary or lattice diffusion
+coefﬁcient and tis diffusion time) is smaller than the
+average cluster radius formed in the densiﬁed pow-der compact. Sub-grain size structures observed inﬂash-sintered nano-crystalline ceramics are themanifestation of such densiﬁcation and clustergrowth [ 141]. However, for processes with long
+durations, annealing of the sub-grain boundaries byvacancy diffusion to the cluster boundaries trans-forms the nano-grain clusters into single grains.Consequently, the expected grain growth kinetics is
+exponential with an exponent n=5 much faster than
+normal grain growth with n=2o r n=3, which is
+expected for liquid-assisted grain growth [ 90].Grain growth stagnation
+As we have shown above, grain growth is a diffu-
+sional process, where atoms move across the grain
+boundary mainly by step growth or by interface-controlled reactions, such as dissolution–reprecipita-tion. It can be accompanied by a rotation of parti-cle/sub-grain/nano-grain, when nanometric in size.In these latter cases, nano-grain coalescence takesplace by lattice or pipe diffusion, depending onmisorientation angle of the sub-grain boundary.Grain boundary energy considerations have shownthat grain boundary motion perpendicular to theboundary (i.e. normal grain growth) does not have tocouple with the tangential motion of the two grainsrelative to each other [ 142]. Therefore, the nano-
+grains at the cluster edges formed during the SPS cangrow into their adjacent cluster, regardless of theinternal sub-grain structure of the clusters or a pos-sible mutual sliding.
+The stability of the nano-grain structure within the
+cluster depends on the nano-grain’s ability to rotate
+and the sub-grain boundary characteristics. Molecu-lar dynamic simulations have shown that pure tiltsub-grain boundaries enable sub-grain rotation intohigher misorientation angles, hence stabilizing thenano-grain assembly [ 131]. However, mixed tilt–twist
+boundaries were found to avoid sub-grain rotation,albeit with much higher mobility than the tiltboundary. These dynamic characteristics of theinternal GB’s within the cluster may also lead tonano-grain growth stagnation.
+Nano-crystalline grain size may be stable due to
+thermodynamic or kinetic causes [ 143]. In this regard,
+the carbonados atmosphere within the SPS unit (dueto the graphite dies) assists the dissolution of carbonat high temperatures within the otherwise pure oxidespecimens. The dissolved carbon may segregate tothe GB region and assist grain growth inhibition by
+solute drag. An addition of elements segregating to
+the surfaces and grain boundaries was found tocontrol the grain boundary energy [ 144,145] and
+mobility [ 146], similar to those expected for conven-
+tional sintering. However, addition of alloying ele-ments may change also the onset temperature forﬂash sintering, as was noted by NiO additives toY
+2O3[80].
+Finally, the ceramic specimens subjected to the
+electric ﬁeld at high temperatures gain certain ionicand electronic conductivities, hence acting as an
+J Mater Sci (2018) 53:3087–3105 3097
+electrochemical cell, with an asymmetric response at
+the two electrodes [ 147]. In this respect, one should
+expect a different grain growth behaviour near theelectrodes, due to the different electrical processes atthese loci. Different grain growth rates were found atthe cathode and the anode by several investigators,although the electrode deﬁnition may not be similar[39,148,149]. The application of different electrode
+materials with different activity also resulted in dif-ferent grain growth behaviour, most possibly bymodifying the concentration of the point defects atthe GB [ 148].
+AC and DC currents
+Signiﬁcant changes in the microstructure were
+observed at the two opposite electrodes during ﬂashsintering, when using AC or DC currents [ 18,148].DC ﬂash sintering experiments consistently show
+asymmetric and enhanced grain growth or poregrowth at one of the two electrodes [ 39,148,149]. The
+effects of ﬁeld polarity were summarized in therecent review paper on ﬂash sintering [ 18]. As was
+mentioned above, the applied electric ﬁeld interactswith the grain boundary potential through thecharged ions at the space charge layer and the pointdefects at GB. Consequently, DC ﬁeld, due to itsdirectionality, was considered more effective inchanging the grain growth kinetics during FS.Accordingly, the majority of the FS experiments werecarried out using DC current [ 18]. Enhanced grain
+growth was observed at the cathode side of yttria-stabilized zirconia, where grain size was larger by 10
+[150] to 20 times [ 147] compared to the grain size at
+the gage section of the dog-bone specimens subjectedto DC ﬁelds. The DC ﬁeld may also inducePressureless Applied PressureDensiﬁca/g415on & Grain Growth by SPS/FS
+Par/g415cle rearrangement / sliding
+Par/g415cle jamming
+Local plas/g415c deforma/g415on 
+Homogeneous deforma/g415on
+Grain growth by par/g415cle rota/g415on
+No Spark / No PlasmaSo/g332 Par/g415cles Hard Par/g415cles
+Inter-par/g415cle gaps exist 
+Field eﬀects at Tcri/g415cal  
+Spark / Plasma / Defects
+Homogeneous deforma/g415on
+Liquid assisted grain growth
+Mul/g415ple ordered coalescence
+Normal grain growth Inter-par/g415cle gaps disappear
+Possible recrystalliza/g415on
+Dynamic / normal grain growthPar/g415cle rearrangement 
+by capillary forces in solid 
+state or liquid-assisted
+1
+2Figure 6 Flow chart showing
+the densiﬁcation processes and
+the resultant grain growthbehaviour during SPS/FS ofceramic nanoparticles. Thethree types of arrows highlightthe correspondingdensiﬁcation and grain growthmechanisms versus the
+ceramic hardness and the
+applied pressure. All the routesare equally valid forconductive and non-conductive ceramicnanoparticles. The speciﬁcgrain growth behaviours listedin 1 and 2 were determined by
+the corresponding
+densiﬁcation mechanism listedin their preceding steps,respectively.
+3098 J Mater Sci (2018) 53:3087–3105
+anisotropic grain growth due to its still direction. The
+application of AC ﬁeld in ZnO did not cause asym-metric densiﬁcation or grain growth [ 34]. Further and
+signiﬁcant chemical reactions may also take placeespecially at the electrode/specimen interfaces, dueto oxidation/reduction reactions and due to genera-tion and migration of high density of point and poredefects, which may drastically affect the grain growth
+adjacent to these interfaces. Nevertheless, such
+exaggerated grain growth or pore formation is lim-ited to the vicinity of the electrode, where graingrowth in the bulk is homogeneous, regardless of DCor AC currents [ 148,151]. As long as comparison can
+be made by observation of the reported microstruc-tures resulting from DC and AC ﬂash experiments atclose conditions, i.e. on stabilized zirconia [ 31–33]
+and ZnO [ 34,39], one may conclude that the AC
+mode yields ﬁner grain size and more homogeneousmicrostructures.
+Summary and conclusions
+Spark plasma sintering (SPS) and ﬂash sintering (FS)techniques assisted by external electric ﬁeld are usedfor the rapid densiﬁcation of ceramic nanoparticlecompacts to full density. The rapid sintering anddensiﬁcation are associated with thermal effects, dueto rapid heating rates as well as electrical effects, dueto the interaction of the electric ﬁeld with point andplanar defects. Despite the low voltage/high currentdensities used during SPS, compared to high volt-age/low current densities in FS, both techniques areassociated with enhanced diffusion mechanismsmainly at the nanoparticle surfaces subjected to sin-tering. Electric ﬁeld effects, such as generation of
+point defects, dielectric breakdown, sparking, plasma
+formation, and local surface softening/melting, maybe active during both the SPS and FS process. Theseelectric ﬁeld-induced processes dictate the activesintering and densiﬁcation mechanisms, and in turnthe simultaneous particle coarsening and graingrowth behaviour. The densiﬁcation during SPS andFS span a wide range of mechanisms, from time-in-dependent plastic deformation under applied pres-sure to diffusional processes via the solid, liquid, andvapour media within the nanoparticle compact.These densiﬁcation mechanisms dictate the dynamicsof the nanoparticle/nano-grain motions to formclusters with hierarchical grain growth.Consequently, the grain size evolution during these
+processes strongly depends upon their atomisticdensiﬁcation mechanisms, which in turn, are affectedby the ceramic thermal and electric properties andthe electric ﬁeld-assisted process parameters. Theexpected microstructural evolution during SPS andFS was summarized in the ﬂow chart in Fig. 6. The
+chart is equally valid for conductive and non-con-
+ductive ceramics. The three types of arrows highlight
+the corresponding densiﬁcation and grain growthmechanisms versus the ceramic hardness and theapplied pressure. The speciﬁc grain growth beha-viours in 1 and 2 were dictated by the correspondingdensiﬁcation mechanism listed in their precedingsteps, respectively. Densiﬁcation during SPS and FSin the solid state should yield fully dense nano-crystalline ceramics with enhanced yet normal graingrowth, if the process parameters are optimally con-trolled. However, the presence of vapour and liquidduring densiﬁcation may lead to exaggerated graingrowth.
+Acknowledgements
+R. Chaim acknowledges the warm and kind hospi-tality of his colleagues from the CIRIMAT Laboratoryduring his sabbatical stay in Toulouse where thisreview was prepared.
+References
+[1] Anselmi-Tamburini U, Garay JE, Munir ZA (2006) Fast
+low-temperature consolidation of bulk nanometric ceramic
+materials. Scr Mater 54:823–828
+[2] Jiang D, Hulbert DM, Kuntz JD, Anselmi-Tamburini U,
+Mukherjee AK (2007) Spark plasma sintering: a high strain
+rate low-temperature forming tool for ceramics. Mater Sci
+Eng A 463:89–93
+[3] Guillon O, Gonzalez-Julian J, Dargatz B, Kessel T,
+Schierning G, Rathel J, Hermann M (2014) Field-assisted
+sintering technology/Spark plasma sintering: mechanisms,
+materials, and technology developments. Adv Eng Mater
+16:830–849
+[4] Muche DNF, Drazin JW, Mardinly J, Dey S, Castro HR
+(2016) Colossal grain boundary strengthening in ultraﬁne
+nanocrystalline oxides. Mater Lett 186:298–300
+[5] Philippot G, Albino M, Epherre R, Chevallier G, Weibel A,
+Peigney A, Deluca M, Elissalde C, Maglione M, Aymonier
+J Mater Sci (2018) 53:3087–3105 3099
+C, Estourne `s C (2015) Local Distortions in nanostructured
+ferroelectric ceramics through strain tuning. Adv ElecMater 1:1500190–1500198
+[6] Yang D, Raj R, Conrad H (2010) Enhanced sintering rate of
+zirconia (3Y-TZP) through the effect of a weak dc electric
+ﬁeld on grain growth. J Am Ceram Soc 93:2935–2937
+[7] Conrad H, Wang J (2014) Equivalence of AC and DC
+electric ﬁeld on retarding grain growth in yttria-stabilized
+zirconia. Scr Mater 72–73:33–34
+[8] Liu C, Xiang M, Fu Z, Shen Z, Xiong Y (2016)
+Microstructural reﬁnement in spark plasma sintering 3Y-TZP nanoceramics. J Eur Ceram Soc 36:2565–2571
+[9] Madhav Reddy K, Kumar N, Basu B (2010) Inhibition of
+grain growth during ﬁnal stage of multi-stage spark plasma
+sintering of oxide ceramics. Scr Mater 63:585–588
+[10] Liu J, Fu Z, Wang W, Zhang J, Wang H, Wang Y, Lee SW,
+Niihara K (2014) Grain growth stagnation in the dense
+nanocrystalline yttria prepared by combustion reaction and
+quick pressing with an ultra-high heating rate. J Eur Ceram
+Soc 34:2475–2582
+[11] Yang S, Chen F, Shen Q, Zhang L (2016) Microstructure
+and electrical property of aluminum doped zinc oxideceramics by isolating current under spark plasma sintering.
+J Eur Ceram Soc 36:1953–1959
+[12] Shen Z, Johnsson M, Nygren M (2002) Spark plasma
+sintering of Alumina. J Am Ceram Soc 85:1921–1927
+[13] Chaim R, Reinharz Bar-Hama O (2010) Densiﬁcation of
+nanocrystalline NiO ceramics by spark plasma sintering.
+Mater Sci Eng A 527:462–468
+[14] Hu J, Shen Z (2012) Grain growth by multiple ordered
+coalescence of nanocrystals during spark plasma sinteringof SrTiO
+3nanopowders. Acta Mater 60:6405–6412
+[15] Rheinheimer W, Fu ¨lling M, Hoffman MJ (2016) Grain
+growth in weak electric ﬁelds in strontium titanate: grain
+growth acceleration by defect redistribution. J Eur Ceram
+Soc 36:2773–2780
+[16] Grasso S, Kim EY, Saunders T, Yu M, Choi SH, Tudball A,
+Reece MJ (2016) Ultra-rapid crystal growth of textured SiC
+using ﬂash spark plasma sintering (FSPS) route. Cryst
+Growth Des 16:2317–2321
+[17] Kim BN, Hiraga K, Morita K, Yoshida H, Park YJ, Sakka
+Y (2014) Dynamic grain growth during low-temperaturespark plasma sintering of alumina. Scr Mater 80:29–32
+[18] Yu M, Grasso S, McKinnon R, Saunders T, Reece MJ
+(2017) Review of ﬂash sintering: materials, mechanisms,
+and modelling. Adv Appl Ceram 116:24–60
+[19] Raj R (2012) Joule heating during ﬂash-sintering. J Eur
+Ceram Soc 32:2293–2301[20] Dong P, Wang Z, Wang W, Chen S, Zhou J (2016)
+Understanding the spark plasma sintering from a view ofmaterials joining. Scr Mater 123:118–121
+[21] Ji G, Grosdidier T, Bozzolo N, Launois S (2007) The
+mechanisms of microstructure formation in a nanostruc-
+tured oxide dispersion strengthened FeAl alloy obtained by
+spark plasma sintering. Intermetallics 15:108–118
+[22] Saunders T, Grasso S, Reece MJ (2015) Plasma formation
+during electric discharge (50 V) through conductive pow-
+der compacts. J Eur Ceram Soc 35:871–877
+[23] Marder R, Estourne `s C, Chevallier G, Chaim R (2014)
+Plasma in spark plasma sintering of ceramic particle com-
+pacts. Scr Mater 82:57–60
+[24] Downs JA, Sglavo VM (2013) Electric ﬁeld assisted sin-
+tering of cubic zirconia at 390 /C176C. J Am Ceram Soc
+96:1342–1344
+[25] Yadav D, Raj R (2017) The onset of the ﬂash transition in
+single crystals of cubic zirconia as a function of electric
+ﬁeld and temperature. Scr Mater 134:123–127
+[26] Lebrun JM, Raj R (2014) A ﬁrst report of photoemission in
+experiments related to ﬂash sintering. J Am Ceram Soc
+97:2427–2430
+[27] Naik K, Jha SK, Raj R (2016) Correlation between con-
+ductivity electroluminescence and ﬂash sintering. Scr Mater
+118:1–4
+[28] Biesuz M, Luchi P, Quaranta A, Martucci A, Sglavo VM
+(2017) Photoemission during ﬂash sintering: an interpre-
+tation based on thermal radiation. J Eur Ceram Soc
+37:3125–3130
+[29] Yoshida H, Uehashi A, Tokunaga T, Sasaki K, Yamamoto T
+(2016) Formation of grain boundary second phase inBaTiO
+3polycrystal under a high DC electric ﬁeld at ele-
+vated temperatures. J Ceram Soc Jap 124:388–392
+[30] Demirskyi D, Vasylkiv O (2017) Hot-spots generation,
+exaggerated grain growth and mechanical performance of
+silicon carbide bulks consolidated by ﬂash spark plasma
+sintering. J Alloys Comp 691:466–473
+[31] Muccillo R, Kleitz M, Muccillo ENS (2012) Flash grain
+welding in yttria stabilized zirconia. J Eur Ceram Soc
+31:1517–1521
+[32] Steil MC, Marinha D, Aman Y, Gomes JRC, Kleitz M
+(2013) From conventional AC ﬂash-sintering of YSZ tohyper-ﬂash and double ﬂash. J Eur Ceram Soc
+33:2093–2101
+[33] Francis JS, Cologna M, Montinaro D, Raj R (2013) Flash
+sintering of anode-electrolyte multilayers for SOFC appli-
+cations. J Am Ceram Soc 96:1352–1354
+[34] Schmerbauch C, Gonzalez-Julian J, Ro ¨der R, Ronning C,
+Guillon O (2014) Flash sintering of nanocrystalline zinc
+3100 J Mater Sci (2018) 53:3087–3105
+oxide and its inﬂuence on microstructure and defect for-
+mation. J Am Ceram Soc 97:1728–1735
+[35] Cologna M, Francis JSC, Raj R (2011) Field assisted and
+ﬂash sintering of alumina and its relationship to conduc-
+tivity and MgO-doping. J Eur Ceram Soc 31:2827–2837
+[36] Cologna M, Rashkova B, Raj R (2010) Flash sintering of
+nanograin zirconia in \5 s at 850 /C176C. J Am Ceram Soc
+93:3556–3559
+[37] Chaim R (2016) Liquid ﬁlm capillary mechanism for
+densiﬁcation of ceramic powders during ﬂash sintering.
+Materials 9:280
+[38] Chaim R (2017) Particle surface softening as universal
+behaviour during ﬂash sintering of oxide nano-powders.
+Materials 10:179
+[39] Zhang Y, Jung JI, Luo J (2015) Thermal runaway, ﬂash
+sintering and asymmetrical microstructural development of
+ZnO and ZnO-Bi 2O3under direct currents. Acta Mater
+94:87–100
+[40] Jha SK, Lebrun JM, Raj R (2016) Phase transformation in
+the alumina-titania system during ﬂash sintering experi-
+ments. J Eur Ceram Soc 36:733–739
+[41] Grasso S, Saunders T, Porwal H, Cedillos-Barraza O,
+Jayaseelan DD, Lee WE, Reece MJ (2014) Flash spark
+plasma sintering (FSPS) of pure ZrB 2. J Am Ceram Soc
+97:2405–2408
+[42] Vasylkiv O, Borodianska H, Sakka Y, Demirskyi D (2016)
+Flash spark plasma sintering of ultraﬁne yttria-stabilized
+zirconia ceramics. Scr Mater 121:32–36
+[43] Grasso S, Saunders T, Porwal H, Milsom B, Tudball A,
+Reece MJ (2016) Flash spark plasma sintering (FSPS) of a
+andbSiC. J Am Ceram Soc 99:1534–1543
+[44] Niu B, Zhang F, Zhang J, Ji W, Wang W, Fu Z (2016) Ultra-
+fast densiﬁcation of boron carbide by ﬂash spark plasma
+sintering. Scr Mater 116:127–130
+[45] McKinnon R, Grasso S, Tudball A, Reece MJ (2017) Flash
+spark plasma sintering of cold-pressed TiB 2-hBN. J Eur
+Ceram Soc 37:2787–2794
+[46] Ji W, Parker B, Falco S, Zhang JY, Fu ZY, Todd RI (2017)
+Ultra-fast ﬁring: effect of heating rate on sintering of 3YSZ,
+with and without an electric ﬁeld. J Eur Ceram Soc
+37:2547–2551
+[47] Olevsky EA, Kandukuri S, Froyen L (2007) Consolidation
+enhancement in spark-plasma sintering: impact of high
+heating rates. J Appl Phys 102:114913
+[48] Quach DV, Avila-Paredes H, Kim S, Martin M, Munir ZA
+(2010) Pressure effects and grain growth kinetics in the
+consolidation of nanostructured fully stabilized zirconia by
+pulsed electric current sintering. Acta Mater 58:5022–5030[49] Gephart S, Singh J, Kulkarni A (2011) Field assisted sin-
+tering of SiC using extreme heating rates. J Mater Sci46:3659–3663. https://doi.org/10.1007/s10853-011-5283-4
+[50] Homer ER, Holm EA, Foiles SM, Olmsted DL (2014)
+Trends in grain boundary mobility: survey of motion
+mechanisms. J Metals 66:114–120
+[51] O’Brian CJ, Foiles SM (2016) Exploration of the mecha-
+nisms of temperature-dependent grain boundary mobility:
+search for the common origin of ultrafast grain boundary
+motion. J Mater Sci 51:6607–6623. https://doi.org/10.1007/
+s10853-016-9944-1
+[52] Cantwell PR, Ma S, Bojarski SA, Rohrer GS, Harmer MP
+(2016) Expanding time-temperature-transformation (TTT)
+diagrams to interfaces: a new approach for grain boundary
+engineering. Acta Mater 106:78–86
+[53] Haslam AJ, Phillpot SR, Wolf D, Moldovan D, Gleiter H
+(2001) Mechanisms of grain growth in nanocrystalline fcc
+metals by molecular-dynamics simulation. Mater Sci Eng A
+318:293–312
+[54] Cahn JW, Taylor JE (2004) A uniﬁed approach to motion of
+grain boundaries, relative tangential translation along grain
+boundaries, and grain rotation. Acta Mater 52:4887–4898
+[55] Yang F, Yang W (2009) Kinetics and size effect of grain
+rotations in nanocrystals with rounded triple junctions. Scr
+Mater 61:919–922
+[56] Yoon BK, Choi SY, Yamamoto T, Ikuhara Y, Kang SJL
+(2009) Grain boundary mobility and grain growth beha-
+viour in polycrystals with faceted wet and dry boundaries.
+Acta Mater 57:2128–2135
+[57] Chaim R, Shen Z, Nygren M (2004) Transparent
+nanocrystalline MgO by rapid and low-temperature sparkplasma sintering. J Mater Res 19:2527–2531
+[58] Casolco SR, Xu J, Garay JE (2008) Transparent/translucent
+polycrystalline nanostructured yttria stabilized zirconia
+with varying colors. Scr Mater 58:516–519
+[59] Zhang H, Kim BN, Morita K, Yoshida H, Lim JH, Hiraga
+K (2011) Optical properties and microstructure of
+nanocrystalline cubic zirconia prepared by high-pressure
+spark plasma sintering. J Am Ceram Soc 94:2981–2986
+[60] Tran T, Hayun S, Navrotsky A, Castro R (2012) Fully
+dense nanocrystalline MgO and Ca-doped MgO from
+anhydrous nano-particles. J Am Ceram Soc 95:1185–1188
+[61] Zhang H, Kim BN, Morita K, Yoshida H, Hiraga K, Sakka
+Y (2011) Fabrication of transparent Yttria by high-pressure
+spark plasma sintering. J Am Ceram Soc 94:3206–3210
+[62] Nishiyama N, Taniguchi T, Ohfuji H, Yoshida K, Wakai F,
+Kim BN, Yoshida H, Higo Y, Holzhied A, Beermann O,
+Irifune T, Sakka Y, Funakoshi KI (2013) Transparent nano-
+crystalline bulk alumina obtained at 7.7 GPa and 800 /C176C.
+Scr Mater 69:362–365
+J Mater Sci (2018) 53:3087–3105 3101
+[63] Adlakha I, Solanki KN (2015) Structural stability and
+energetics of grain boundary triple junctions in face cen-tered cubic materials. Sci Rep 5:8692
+[64] Brook RJ (1969) Pore-grain boundary interactions and
+grain growth. J Am Ceram Soc 52:56–57
+[65] Marder R, Chaim R, Estourne `s C (2010) Grain growth
+stagnation in fully dense nanocrystalline Y
+2O3by spark
+plasma sintering. Mater Sci Eng A 527:1577–1585
+[66] Chaim R, Marder R, Estourne `s C (2010) Optically trans-
+parent ceramics by spark plasma sintering of oxide nano-
+particles. Scr Mater 63:211–214
+[67] Yoon DY, Cho YK (2005) Roughening transition of grain
+boundaries in metals and oxides. J Mater Sci 40:861–870.
+https://doi.org/10.1007/s10853-005-6502-7
+[68] Kang SJL (2005) Sintering densiﬁcation, grain growth &
+microstructure. Elsevier Butterworth-Heinemann, Amster-
+dam, pp 219–226
+[69] Holm EA, Foiles SM (2010) How grain growth stops: a
+mechanism for grain-growth stagnation in pure materials.
+Science 328:1138–1141
+[70] Straumal BB, Kogtenkova OA, Gornakova AS, Sursaeva
+VG, Baretzky B (2016) Review: grain boundary faceting-roughening phenomena. J Mater Sci 51:382–404. https://
+doi.org/10.1007/s10853-015-9341-1
+[71] Salamon D, Maca K, Shen Z (2012) Rapid sintering of
+crack-free zirconia by pressure-less spark plasma sintering.
+Scr Mater 66:899–902
+[72] Salamon D, Kalousek R, Maca K, Shen Z (2015) Rapid
+grain growth in 3Y-TZP nanoceramics by pressure-assisted
+and pressure-less SPS. J Am Ceram Soc 98:3706–3712
+[73] Chaim R (2013) Electric ﬁeld effects during spark plasma
+sintering of ceramic nano-particles. J Mater Sci
+48:502–510. https://doi.org/10.1007/s10853-012-6764-9
+[74] Marder R, Estourne `s C, Chevallier G, Chaim R (2015)
+Spark and plasma in spark plasma sintering of rigid ceramic
+nano-particles: a model system of YAG. J Eur Ceram Soc
+35:211–218
+[75] Pereira da Silva JG, Al-Qureshi HA, Keil F, Janssen R
+(2016) A dynamic bifurcation criterion for thermal runaway
+during the ﬂash sintering of ceramics. J Eur Ceram Soc
+36:1261–1267
+[76] Akdogan EK, Savkliyildiz I, Bicer H, Paxton W, Toksoy F,
+Zhong Z, Tsakalakos T (2013) Anomalous lattices expan-
+sion in yttria stabilized zirconia under simultaneous applied
+electric and thermal ﬁelds: a time-resolved in situ energy
+dispersive x-ray diffractometry study with an ultrahigh
+energy synchrotron probe. J Appl Phys 113:233503
+[77] Dong Y, Chen IW (2015) Predicting the onset of ﬂash
+sintering. J Am Ceram Soc 98:2333–2335[78] Yoshida H, Sakka Y , Yamamoto T, Lebrun JM, Raj R
+(2014) Densiﬁcation behaviour and microstructural devel-opment in undoped yttria prepared by ﬂash-sintering. J Eur
+Ceram Soc 34:991–1000
+[79] Gaur A, Sglavo VM (2015) Flash sintering of (La, Sr)(Co,
+Fe)O
+3-Gd-doped CeO 2composite. J Am Ceram Soc
+98:1747–1752
+[80] Yoshida H, Morita K, Kim BN, Sakka Y (2016) Reduction
+in sintering temperature for ﬂash-sintering of yttria by
+nickel cation-doping. Acta Mater 106:344–352
+[81] Majidi H, van Benthem K (2015) Consolidation of partially
+stabilized ZrO 2in the presence of a noncontacting electric
+ﬁeld. Phys Rev Lett 114:195503
+[82] Bykov YV, Egorov SV, Eremeev AG, Kholoptsev VV,
+Plotnikov IV, Rybakov KI, Sorokin AA (2016) On the
+mechanism of microwave ﬂash sintering of ceramics.
+Materials 9:684
+[83] Park J, Chen IW (2013) In situ thermometry measuring
+temperature ﬂashes exceeding 1700 /C176C in 8 mol% Y 2O3-
+stabilized zirconia under constant-voltage heating. J Am
+Ceram Soc 96:697–700
+[84] Todd RI, Zapata-Solvas E, Bonilla RS, Sneddon T, Wil-
+shaw PR (2015) Electrical characteristics of ﬂash sintering:
+thermal runaway of Joule heating. J Eur Ceram Soc
+35:1865–1877
+[85] Dong Y, Chen IW (2016) Thermal runaway in mold-as-
+sisted ﬂash sintering. J Am Ceram Soc 99:2889–2894
+[86] Biesuz M, Luchi P, Quaranta A, Sglavo VM (2016) The-
+oretical and phenomenological analogies between ﬂash
+sintering and dielectric breakdown in a-alumina. J Appl
+Phys 120:145107
+[87] Zhang Y, Nie J, Chan JM, Luo J (2017) Probing the den-
+siﬁcation mechanisms during ﬂash sintering of ZnO. Acta
+Mater 125:465–475
+[88] Corapcioglu G, Gulgun MA, Kisslinger K, Sturm S, Jha
+SK, Raj R (2016) Microstructure and microchemistry of
+ﬂash sintered K 0.5Na0.5NbO 3. J Ceram Soc Jpn
+124:321–328
+[89] Antou G, Gendre M, Laborde E, Maı ˆtre A, Trolliard G
+(2014) High temperature compressive creep of spark
+plasma sintered zirconium (oxy-) carbide. Mater Sci Eng A
+612:326–334
+[90] Chaim R, Marder-Jaeckel R, Shen JZ (2006) Transparent
+YAG ceramics by surface softening of nano-particles in
+spark plasma sintering. Mater Sci Eng A 429:74–78
+[91] Jin HR, Yoon SH, Lee JH, Lee JH, Hwang NM, Kim DY,
+Han JH (2004) Effect of external electric ﬁeld on the grain-
+growth behaviour of barium titanate. J Am Ceram Soc
+87:1747–1752
+3102 J Mater Sci (2018) 53:3087–3105
+[92] Kim SW, Kang SJL, Chen IW (2013) Electro-sintering of
+yttria-stabilized cubic zirconia. J Am Ceram Soc96:1398–1406
+[93] Ghosh S, Chokshi AH, Lee P, Raj R (2009) A huge effect
+of weak dc electrical ﬁelds on grain growth in zirconia.
+J Am Ceram Soc 92:1856–1859
+[94] Gao H, Asel TJ, Cox JW, Zhang Y, Luo J, Brillson LJ
+(2016) Native point defect formation in ﬂash sintered ZnO
+studied by depth-resolved cathodoluminescence spec-
+troscopy. J Appl Phys 120:105302
+[95] Jeong JW, Han JH, Kim DY (2000) Effect of electric ﬁeld
+on the migration of grain boundaries in alumina. J Am
+Ceram Soc 83:915–918
+[96] Choi JI, Han JH, Kim DY (2003) Effect of titania and lithia
+doping on the boundary migration of alumina under an
+electric ﬁeld. J Am Ceram Soc 86:347–350
+[97] McLaren C, Heffner W, Tessarollo R, Raj R, Jain H (2015)
+Electric ﬁeld-induced softening of alkali silicate glasses.
+Appl Phys Lett 107:184101
+[98] Johari GP (2013) Effects of electric ﬁeld on the entropy,
+viscosity, relaxation time, and glass-formation. J Chem
+Phys 138:154503
+[99] Omori M (2000) Sintering, consolidation, reaction and
+crystal growth by the spark plasma system (SPS). Mater Sci
+Eng A 287:183–188
+[100] Liu Y, Li Y, Wu Y (2017) Low-temperature crystal growth
+of Yb:sr
+5F(PO 4)3without evident thermal runaway. J Am
+Ceram Soc 100:2402–2406
+[101] Chen K, Jiao Y, Zhao Y, Gao Y, Zhang X, An L (2017)
+Non-contact electric ﬁeld-enhanced abnormal grain growth
+in (K 0.5Na0.5)NbO 3ceramics. Ceram Int 43:12343–12347
+[102] Zhou S, Zhang J, Liu D, Lin Z, Huang Q, Bao L, Ma R,
+Wei Y (2010) Synthesis and properties of nanostructured
+dense LaB 6cathodes by arc plasma and reactive spark
+plasma sintering. Acta Mater 58:4978–4985
+[103] Lee TI, Lee JH, Hong SH, Kim DY (2003) Preparation of
+nanostructured TiO 2ceramics by spark plasma sintering.
+Mater Res Bull 38:925–930
+[104] Angerer P, Yu LG, Khor KA, Krumpel G (2004) Spark-
+plasma sintering (SPS) of nanostructured and submicron
+titanium oxide powders. Mater Sci Eng A 381:16–19
+[105] Wang J, Gao L (2005) Photoluminescence properties of
+nanocrystalline ZnO ceramics prepared by pressureless
+sintering and spark plasma sintering. J Am Ceram Soc
+88:1637–1639
+[106] Dargatz B, Gonzalez-Julien J, Bram M, Shinoda Y, Wakai
+F, Guillon O (2016) FAST/SPS sintering of nanocrystalline
+zinc oxide – part II: abnormal grain growth, texture and
+grain anisotropy. J Eur Ceram Soc 36:1221–1232[107] Chaim R (2006) Densiﬁcation mechanisms in spark plasma
+sintering of nanocrystalline ceramics. Mater Sci Eng A443:25–32
+[108] Holland TB, Anselmi-Tamburini U, Quach DV, Tran TB,
+Mukherjee AK (2012) Local ﬁeld strengths during early
+stage ﬁeld assisted sintering (FAST) of dielectric materials.
+J Eur Ceram Soc 32:3659–3666
+[109] Takeuchi T, Suyama Y, Sinclair DC, Kageyama H (2001)
+Spark-plasma-sintering of ﬁne BaTiO
+3powder prepared by
+a sol-crystal method. J Mater Sci 36:2329–2334. https://doi.
+org/10.1023/A:1017585209648
+[110] Sun J, Li J, Sun G, Qu W (2002) Synthesis of dense NiZn
+ferrites by spark plasma sintering. Ceram Int 28:855–858
+[111] Jung YI, Choi SY, Kang SJL (2006) Effect of oxygen
+pressure on grain boundary structure and grain growth
+behaviour in BaTiO 3. Acta Mater 54:2849–2855
+[112] Bernard-Granger G, Monchalin N, Guizard C (2008)
+Comparison of grain size-density trajectory during spark
+plasma sintering and hot-pressing of zirconia. Mater Lett
+62:4555–4558
+[113] Wang J, Yang D, Conrad H (2013) Transient-regime grain
+growth in nanocrystalline yttria-stabilized zirconia annealedwithout and with a DC electric ﬁeld. Scr Mater 69:351–353
+[114] Conrad H, Yang D (2011) Dependence of the sintering rate
+and related grain size of yttria-stabilized polycrystalline
+zirconia (3Y-TZP) on the strength of an applied DC electric
+ﬁeld. Mater Sci Eng A 528:8523–8529
+[115] Chen XJ, Khor KA, Chan SH, Yu LG (2003) Preparation
+yttria-stabilized zirconia electrolyte by spark-plasma sin-
+tering. Mater Sci Eng A 341:43–48
+[116] Du Y, Stevenson AJ, Vernat D, Diaz M, Marinha D (2016)
+Estimating Joule heating and ionic conductivity during
+ﬂash sintering of 8YSZ. J Eur Ceram Soc 36:749–759
+[117] Garay JE, Glade SC, Asoka-Kumar P, Anselmi-Tamburini
+U, Munir ZA (2006) Characterization of densiﬁed fully
+stabilized nanometric zirconia by positron annihilation
+spectroscopy. J Appl Phys 99:024313
+[118] Langer J, Hoffmann MJ, Guillon O (2011) Electric ﬁeld-
+assisted sintering in comparison with the hot-pressing of
+yttria-stabilized zirconia. J Am Ceram Soc 94:2–31
+[119] Chaim R (2008) Activation energy and grain growth in
+nanocrystalline Y-TZP ceramics. Mater Sci Eng A486:439–446
+[120] Palermo P, Bonelli B, Fantozzi G, Spina G, Bonnefont G,
+Montanaro L, Chevalier J (2013) Surface and mechanical
+properties of transparent polycrystalline YAG fabricated by
+SPS. Mater Res Bull 48:2589–2597
+[121] An L, Ito A, Goto T (2011) Fabrication of transparent
+Lutetium oxide by spark plasma sintering. J Am Ceram Soc
+94:695–698
+J Mater Sci (2018) 53:3087–3105 3103
+[122] Eriksson M, Liu Y, Hu J, Gao L, Nygren M, Shen Z (2011)
+Transparent hydroxyapatite ceramics with nanograinstructure prepared by high pressure spark plasma sintering
+at the minimized sintering temperature. J Eur Ceram Soc
+31:1533–1540
+[123] Langer J, Hoffmann MJ, Guillon O (2009) Direct com-
+parison between hot pressing and electric ﬁeld-assisted
+sintering of submicron alumina. Acta Mater 57:5454–5465
+[124] Aman Y, Garnier V, Djurado E (2011) Spark plasma sin-
+tering kinetics of pure a-alumina. J Am Ceram Soc
+94:2825–2833
+[125] Ge L, Subhash G, Baney RH, Tulenko JS (2014) Inﬂuence
+of processing parameters on the thermal conductivity of
+uranium dioxide pellets prepared by spark plasma sintering.
+J Eur Ceram Soc 34:1791–1801
+[126] Yao T, Mo K, Yun D, Nanda S, Yacout AM, Lian J (2017)
+Grain growth and pore coarsening in dense nano-crystalline
+UO
+2?xfuel pellets. J Am Ceram Soc 100:2651–2658
+[127] Gurt Santanach J, Weibel A, Estourne `s C, Yang Q, Laurent
+Ch, Peigney A (2011) Spark plasma sintering of alumina:
+study of parameters, formal sintering and hypotheses on the
+mechanism(s) involved in densiﬁcation and grain growth.Acta Mater 59:1400–1408
+[128] Ji W, Rehman SS, Wang W, Wang H, Wang Y, Zhang J,
+Zhang F, Fu Z (2015) Sintering boron carbide ceramics
+without grain growth by plastic deformation as the domi-
+nating densiﬁcation mechanism. Sci Rep 5:15827
+[129] Marder R, Estourne `s C, Chevallier G, Kalabukhov S,
+Chaim R (2014) Spark plasma sintering of ductile ceramic
+particles: study of LiF. J Mater Sci 49:5237–5245. https://
+doi.org/10.1007/s10853-013-7786-7
+[130] Chaim R (2012) Grain coalescence by grain rotation in
+nano-ceramics. Scr Mater 66:269–271
+[131] Barrales-Mora LA, Molodov DA (2016) Capillary-driven
+shrinkage of grains with tilt and mixed boundaries studied
+by molecular dynamics. Acta Mater 120:179–188
+[132] An L, Ito A, Goto T (2011) Highly transparent lutetium
+titanium oxide produced by spark plasma sintering. J Eur
+Ceram Soc 31:237–240
+[133] Sokol M, Kalabukhov S, Kasiyan V, Dariel MP, Frage N
+(2015) Functional properties of Nd:YAG polycrystalline
+ceramics processed by high-pressure spark plasma sintering(HPSPS). J Am Ceram Soc 99:802–807
+[134] Gao L, Hong JS, Miyamoto H, Torre SDDL (2000)
+Bending strength and microstructure of Al
+2O3ceramics
+densiﬁed by spark plasma sintering. J Eur Ceram Soc
+20:2149–2152
+[135] Chaim R, Marder R, Estourne `s C, Shen Z (2012) Densiﬁ-
+cation and preservation of ceramic nanocrystallinecharacter by spark plasma sintering. Adv Appl Ceram
+111:280–285
+[136] Sokol M, Halabi M, Kalabukhov S, Frage N (2017) Nano-
+structured MgAl 2O4spinel consolidated by high pressure
+spark plasma sintering (HPSPS). J Eur Ceram Soc
+37:755–762
+[137] Sokol M, Halabi M, Mordekovitz Y, Kalabukhov S, Hayun
+S, Frage N (2017) An inverse Hall-Petch relation in
+nanocrystalline MgAl 2O4spinel consolidated by high
+pressure spark plasma sintering (HPSPS). Scr Mater
+139:159–161
+[138] Theissmann R, Fendrich M, Zinetullin R, Guenther G,
+Schierning G, Wolf DE (2008) Crystallographic reorienta-
+tion and nano-particle coalescence. Phys Rev B Condens
+Matter 78:205413
+[139] Lee Penn R, Banﬁeld JF (1998) Imperfect oriented
+attachment: dislocation generation in defect-free
+nanocrystals. Science 281:969–971
+[140] Molodov DA, Gorkaya T, Gottestein G (2011) Dynamics of
+grain boundaries under applied mechanical stress. J Mater
+Sci 46:4318–4326. https://doi.org/10.1007/s10853-010-
+5233-6
+[141] Biesuz M, Dell’Agli G, Spiridigliozzi L, Ferone C, Sglavo
+VM (2016) Conventional and ﬁeld-assisted sintering of
+nanosized Gd-doped ceria by co-precipitation. Ceram Int
+42:11766–11771
+[142] Rath BB, Winning M, Li JCM (2007) Coupling between
+grain growth and grain rotation. Appl Phys Lett 90:161915
+[143] Koch CC, Scattergood RO, Saber M, Kotan H (2013) High
+temperature stabilization of nanocrystalline grain size:
+thermodynamic versus kinetic strategies. J Mater Res28:1785–1791
+[144] Gouve ˆa D, Castro RHR (2003) Sintering: the role of
+interface energies. Appl Surf Sci 217:194–201
+[145] Hasan MdM, Dholabhai PP, Dey S, Uberuaga BP, Castro
+RHR (2017) Reduced grain boundary energies in rare-earth
+doped MgAl
+2O4Spinel and consequent grain growth
+inhibition. J Eur Ceram Soc 37:4043–4050
+[146] Stuer M, Zhao Z, Aschauer U, Bowen P (2010) Transparent
+polycrystalline alumina using spark plasma sintering: effect
+of Mg, Y and La doping. J Eur Ceram Soc 30:1335–1343
+[147] Caliman LB, Bouchet R, Gouvea D, Soudant P, Steil MC
+(2016) Flash sintering of ionic conductors: the need of a
+reversible electrochemical reaction. J Eur Ceram Soc
+36:1253–1260
+[148] Qin W, Majidi H, Yun J, van Benthem K (2016) Electrode
+effects on microstructure formation during ﬂash sintering of
+yttria-stabilized zirconia. J Am Ceram Soc 99:2253–2259
+3104 J Mater Sci (2018) 53:3087–3105
+[149] Yoshida H, Biswas P, Johnson R, Mohan MK (2016) Flash-
+sintering of magnesium aluminate spinel (MgAl 2O4)
+ceramics. J Am Ceram Soc 100:554–562
+[150] Kim SW, Kim SG, Jung JI, Kang SJL, Chen IW (2011)
+Enhanced grain boundary mobility in yttria-stabilized cubiczirconia under an electric current. J Am Ceram Soc
+94:4231–4238
+[151] Baraki R, Schwarz S, Guillon O (2012) Effect of electrical
+ﬁeld/current on sintering of fully stabilized zirconia. J Am
+Ceram Soc 95:75–78
+J Mater Sci (2018) 53:3087–3105 3105

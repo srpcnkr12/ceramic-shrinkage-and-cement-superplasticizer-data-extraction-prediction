@@ -1,0 +1,95 @@
+{
+  "current_status": {
+    "layer_1_text": {
+      "status": "active",
+      "coverage": 60
+    },
+    "layer_2_tables": {
+      "status": "active",
+      "coverage": 30
+    },
+    "layer_3_images": {
+      "status": "missing",
+      "coverage": 0
+    },
+    "layer_4_context": {
+      "status": "missing",
+      "coverage": 0
+    }
+  },
+  "missing_data_analysis": {
+    "high_priority_missing": [
+      {
+        "type": "Graph data extraction",
+        "description": "Dosage vs performance curves, rheology plots",
+        "estimated_data_loss": "30-40%",
+        "solution": "Plot digitization + OCR"
+      },
+      {
+        "type": "Complex table structures",
+        "description": "Multi-level headers, merged cells",
+        "estimated_data_loss": "15-20%",
+        "solution": "Advanced layout analysis"
+      },
+      {
+        "type": "Molecular structure diagrams",
+        "description": "Side chain details, backbone structure",
+        "estimated_data_loss": "10-15%",
+        "solution": "Computer vision + chemical structure recognition"
+      }
+    ],
+    "medium_priority_missing": [
+      {
+        "type": "Experimental conditions in captions",
+        "description": "Test conditions mentioned only in figure captions",
+        "estimated_data_loss": "10-15%",
+        "solution": "Caption-focused text extraction"
+      },
+      {
+        "type": "Cross-referenced data",
+        "description": "Values referenced across multiple sections",
+        "estimated_data_loss": "5-10%",
+        "solution": "Document-wide context analysis"
+      }
+    ],
+    "current_gaps": {
+      "yield_stress": "0% coverage - mostly in figures",
+      "time_dependent_properties": "Not captured - in graphs",
+      "synthesis_details": "Partially captured - in text",
+      "characterization_methods": "Missing - in methodology sections"
+    }
+  },
+  "implementation_plan": [
+    {
+      "priority": "IMMEDIATE (Week 1)",
+      "task": "Fix Vision API for image extraction",
+      "impact": "High - captures 30-40% missing data",
+      "implementation": "Debug Gemini 2.5 response format"
+    },
+    {
+      "priority": "HIGH (Week 2)",
+      "task": "Implement plot digitization",
+      "impact": "High - extracts graph/chart data",
+      "implementation": "Integrate plot digitizer tools"
+    },
+    {
+      "priority": "HIGH (Week 2)",
+      "task": "Advanced table extraction",
+      "impact": "Medium - handles complex tables",
+      "implementation": "Camelot + custom parsers"
+    },
+    {
+      "priority": "MEDIUM (Week 3)",
+      "task": "Enhanced text patterns",
+      "impact": "Medium - improves text coverage",
+      "implementation": "NLP + context analysis"
+    },
+    {
+      "priority": "MEDIUM (Week 3)",
+      "task": "Cross-validation system",
+      "impact": "High - ensures data quality",
+      "implementation": "Multi-source validation"
+    }
+  ],
+  "estimated_final_coverage": "95-98%"
+}

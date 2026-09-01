@@ -1,0 +1,971 @@
+A Perspective on Emerging and Future Sintering
+Technologies of Ceramic Materials
+Olivier Guillon,* Wolfgang Rheinheimer, and Martin Bram
+1. Introduction
+Sintering is an extremely old process —the oldest artifacts made
+out of clay and ﬁred in a kiln are more than 25 000 years old —but
+has experienced renewed interest in the recent years.Mastering advanced ﬁring technologies
+has been determinant for the development
+of speci ﬁc, high-quality products like porce-
+lain. Nowadays, the control of the sintering
+process and the development of sintering
+methods at both lab and industrial scales
+are crucial for the manufacturing of
+high-performance ceramics. Examples of
+technological progress made possible by
+sintering are numerous: ceramic capaci-
+tors, magnets, cutting tools, extrusion dies,
+crucibles, furnace refractories, ﬁlters and
+membranes, prostheses of any shape, solid
+oxide fuel cells, lasers, etc.
+Sintering occurs roughly above half the
+melting temperature of the compound. As
+ceramics have the highest melting point of
+all engineering materials, sintering tem-
+peratures usually lie between 1000 and 2000 °C. To control the
+resulting microstructures and properties, key sintering parame-
+ters are the heating rate, maximum temperature, holding time,
+and atmosphere. Additional possibilities are the use of mechani-
+cal pressure, electric ﬁelds/currents or electromagnetic waves,
+sintering additives, etc. In industrial batch or continuous furna-
+ces, slow heating rates, long holding times, and followed by again
+slow cooling rates are standard. Due to the current energy crisis
+and global climate change, energy-intensive processes like the
+sintering of metallic and ceramic parts not only increase produc-
+tion costs but also negatively in ﬂuence their carbon footprint and
+their life cycle assessments.
+The ability to accelerate sintering kinetics, shorten cycle time,
+and reduce furnace temperature and total energy demand are
+therefore extremely attractive from a practical point of view.
+The use of renewable power instead of fossil fuels for ﬁring is
+another decisive aspect for “green, ”sustainable manufacturing.
+A common principle for energy-ef ﬁcient sintering approaches is
+to apply the heat only where it is necessary (at best within the
+specimen only), instead of heating large furnaces which require
+in addition excellent thermal insulation to reduce heat losses. In
+addition, the localized and rapid heating and cooling may freeze
+out-of-equilibrium states and enable new combinations of mate-
+rials which otherwise are likely to react with each other. To ﬁnish
+with, speci ﬁc effects induced by external mechanical/electrical
+loadings can be used on purpose.
+The present article gives a perspective on the development of
+emerging novel sintering technologies, which make speci ﬁc
+effects induced by electric ﬁelds and currents, high heating rates,
+pressure, and hydrothermal conditions available for the process-
+ing of high-performing ceramic materials. To better understand
+how these effects lead to improved sintering behavior and at theO. Guillon, W. Rheinheimer, M. Bram
+Institute of Energy and Climate Research
+IEK-1: Materials Synthesis and Processing
+Forschungszentrum Jülich
+Wilhelm-Johnen-Strasse, 52425 Jülich, Germany
+E-mail: o.guillon@fz-juelich.de
+O. Guillon, W. Rheinheimer
+Institute of Mineral Engineering
+RWTH Aachen University
+52064 Aachen, Germany
+O. Guillon
+JARA-Energy
+Jülich Aachen Research Alliance
+52425 Jülich, Germany
+M. Bram
+Institut für Werkstoffe
+Lehrstuhl Werkstofftechnik
+Ruhr Universität Bochum
+Universitätsstraße 150, 44801 Bochum, Germany
+The ORCID identi ﬁcation number(s) for the author(s) of this article
+can be found under https://doi.org/10.1002/adem.202201870.
+© 2023 The Authors. Advanced Engineering Materials published by Wiley-
+VCH GmbH. This is an open access article under the terms of the Creative
+Commons Attribution-NonCommercial-NoDerivs License, which permits
+use and distribution in any medium, provided the original work is properly
+cited, the use is non-commercial and no modi ﬁcations or adaptations are
+made.
+DOI: 10.1002/adem.202201870Novel sintering methods have emerged in the recent past years, which have
+raised great interest in the scienti ﬁc community. Relying on electric ﬁeld effects,
+high heating rates, the use of mechanical pressure, or hydrothermal conditions,
+they offer fundamental advantages compared to conventional sintering routes
+like minimizing the energy consumption and enhancing the process ef ﬁciency.
+This perspective aims at explaining these effects in a general way and presenting
+the status quo of using them for the processing of high-performing ceramic
+materials. In detail, this work focuses on ﬂash sintering, ultrafast high-
+temperature sintering, spark plasma sintering, cold sintering, and photonic
+sintering methods based on different light sources. The speci ﬁcities, potentials,
+and limitations of each method are compared, especially in the light of a possible
+industrialization.PERSPECTIVE
+www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (1 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+
+same time minimize energy consumption and enhance process
+efﬁciency, the involved physicochemical mechanisms are ﬁrst
+brieﬂy reviewed. Second, the emerging (i.e., already introduced
+in the industry) and possible future (i.e., still in the lab, no com-
+mercial equipment available yet) sintering technologies are pre-
+sented. Finally, we aim at comparing these methods mentioning
+advantages, limitations, and remaining research and develop-
+ment efforts, as none of them can be seen yet as the holy grail
+for all cases.
+2. Effects Leading to Enhanced Sintering
+In the last decade, energy transition and climate change led to a
+serious re-evaluation of established material processing. In this
+context, conventional sintering technologies are rated critical
+because combinations of low heating rates, high sintering temper-
+atures, and long dwell times lead to a limited ef ﬁciency and high
+energy costs. Activation of additional sintering mechanisms not
+present in conventional sintering is the key to go a step beyond.
+Most of these mechanisms are already described in patents or sci-
+entiﬁc literature, but their implementation in modern sinteringequipment is —with only few exceptions —still in a premature
+stage. To better understand how novel sintering equipment must
+be designed for taking full advantage of such kind of mechanisms,
+the physics behind is introduced in compact form below.
+2.1. Effects Related to Electric Current and Field
+The possible phenomena induced by electric ﬁelds of different
+magnitudes and possible current ﬂowing through a sintering
+body are complex and depend on composition, temperature, ﬁeld
+characteristics, time, and environment. Figure 1 shows the prin-
+ciple experimental setup to apply an electric ﬁeld to a ceramic
+powder compact. From a macroscopic point of view, low electric
+ﬁelds (i.e., inducing negligible Joule heating within the sample)
+increase shrinkage in both axial and radial directions, as shown
+for ceria.[1]The sintering stress (i.e., the thermodynamic driving
+force for densi ﬁcation) increases indeed almost linearly with the
+applied electric ﬁeld whereas uniaxial, bulk, and shear viscosities
+decrease. The viscous Poisson ’s ratio as coupling factor between
+orthogonal space directions increases with the ﬁeld strength.[1]
+When the possibility of current ﬂow is given, internally generated
+Joule heating can become signi ﬁcant (Figure 1b), leading to
+Figure 1. Enhanced sintering by electric current and ﬁeld effects: a) principle setup to generate such kind of effects; b) Joule heating ( P=power,
+I=current, R=resistance); c) formation of Frenkel defects; d) activation of phonon modes; and e) electrochemical blackening.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (2 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+temperature increase of several hundreds of degrees compared
+to the furnace temperature.[2,3]If the balance between electrical
+power and heat dissipated in the sample is not possible anymore,
+thermal runaway is observed as in ﬂash sintering (FS).[4]Before
+onset of the ﬂash event, change of material properties such as
+drop of electrical resistivity can be observed locally.[5]Not only
+light emission within the expected frequency range (according
+to the black body radiation) but also electroluminescence was
+observed.[6]Sample geometry and boundary conditions have a
+strong in ﬂuence on the heat balance and hence conditions for
+FS. In addition, bulk and grain boundary chemistry, as well as
+environment such as a reducing atmosphere can drastically mod-
+ify the sintering behavior and enable a surge of high current
+through the sample.
+At temperatures signi ﬁcantly lower than the conventional sin-
+tering temperatures, polarization occurs if an electric ﬁeld is
+applied to a dielectric material.[7]If the applied ﬁeld reaches a
+threshold value named dielectric strength, outer valence elec-
+trons become mobile causing an electric breakdown, which
+means a localized high current, extreme Joule heating, and in
+many cases permanent damage. Like the mechanical strength
+of brittle materials, the dielectric strength is not a ﬁxed material
+property and lies typically >10 MV m/C01. In oxide ceramics,
+for ion transport to take place, point defects are required to be
+sufﬁciently mobile and to be present at suf ﬁciently high concen-
+trations.[8]Defect formation under electric ﬁelds has been pro-
+posed as possible reason for enhanced sintering kinetics under
+electric loading. In the case of Frenkel-pair generation (Figure 1c),
+a regular ion moves from its lattice site to an interstitial site, leav-
+ing a vacancy behind. However, a thermodynamic approach has
+shown that extremely high ﬁelds—far beyond those used in sin-
+tering experiments —are required to create such defect pairs in the
+crystal lattice (e.g., in CeO 2E=1010Vm/C01). Phonon modes
+(Figure 1d) close to the Brillouin zone edge can generate Frenkel
+defects in oxides.[9]This would provide an alternative mechanism,
+but at present, it is not clear how a ﬁeld produces these phononmodes in an ionic crystal. The case of grain boundaries is much
+more complex and interesting because this is very probably the
+strongest effect taking place. Possibly, a gradual modi ﬁcation of
+the grain boundary structure and associated space charge layer
+or temperature gradients on the mic roscale may develop. Amorphous
+ﬁlms at grain boundaries were observed in pure zirconia after
+ﬂash-sintering process[10]and it has been postulated that local tran-
+sient melting of sintering necks may even take place leading to
+different properties.[11,12]
+In any case, electrochemical blackening (Figure 1e) as a result
+from internal solid-state reactions driven by an electric ﬁeld has
+been rationalized for ceria single and polycrystals for example.[13]
+The observed chromatic alteration of the sample is due to the
+migration of the positively charged oxygen vacancies that accu-
+mulated at the cathode side, while the oxygen ions moved to the
+anode side. The nonlinear rise in conductivity occurs when the
+sample is completely blackened. A clear and direct parallel to
+redox-based switching can be made: ionic motion (leading to con-
+centration polarization, space charge formation) and electronic
+motion (Joule heating, thermodiffusion/thermochemical reac-
+tions) are observed in the reduced ﬁlament of a memristive oxide
+element. The “set time ”is equivalent to the incubation time in FS
+and changes by order of magnitude as function of applied voltage
+(“voltage time dilemma ”) and temperature.[14]Toﬁnish with, the
+switching speed is limited by the phonon frequency in the crystal.
+Concerning grain coarsening, grain boundary migration is
+dragged by the diffusion of cationic segregation.[15]As segrega-
+tion often depends on the oxygen partial pressure, the drag effect
+of segregation depends on the reduction state. For example, in
+reduced SrTiO 3, little cationic segregation to the grain bound-
+aries is observed. By modifying the concentration of oxygen
+vacancies, the electric ﬁeld indirectly in ﬂuences grain growth
+behavior too and grain size gradients are thus observed in speci-
+mens submitted to a DC ﬁeld.[16]Figure 2 exemplarily explains
+the change of the cationic diffusion depending on the oxygen
+vacancy concentration gradient triggered by an electric ﬁeld.
+Figure 2. Inﬂuence of electric ﬁelds on grain boundary motion.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (3 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+2.2. Heating Rate Effects
+The importance of heating rate effects is known since the
+1980s[17,18]and relies on the existence of different mass transport
+mechanisms at different temperatures. The most relevant trans-
+port mechanisms for sintering are surface, grain boundary, and vol-
+ume diffusion ( Figure 3 ). Typically, the activ ation energy is lowest
+for surface diffusion and highest for the volume diffusion; accord-
+ingly, surface diffusion dominate s transport during sintering at low
+temperatures, grain boundary diffusion at intermediate tempera-
+tures, and volume diffusion at hi gh temperatures (Figure 3c).
+The driving force during early-stage sintering is provided by the
+curvature radii and resulting Laplac e pressures. Accordingly, any neck
+growth decreases the driving force for sintering, without resulting in
+any densi ﬁcation. Densi ﬁcation during sintering requires grain
+boundary or volume diffusion as mass transport mechanism.[19]
+This loss of driving force is minimized by high heating rates
+because the time spend at lower temperatures (where surface dif-
+fusion and neck growth dominate) is minimized. This simple
+mechanism is the basis of fast ﬁring.[17,18,20,21]
+Beyond fast ﬁring, the conservation of high driving forces for
+sintering plays a signi ﬁcant role for FS. Ji et al.[22]used a model
+experiment where they achieved very high heating rates by chem-
+ical heating. In parallel, they did FS with a similar heating rate
+and observed similar densi ﬁcation and microstructures. Other
+high heating rate sintering processes such as microwave sinter-
+ing, ultrafast high-temperature sintering (UHS), and photonic
+sintering likely bene ﬁt from the same mechanism.[23,24]2.3. Mechanical Pressure and Hydrothermal Effects
+A mechanical stress modi ﬁes the densi ﬁcation behavior in the
+following ways[25,26]:ﬁrst, at low temperature, it may already
+break powder agglomerates and induce particle rearrangement.
+This increases particle packing and reduces pore size, allowing
+homogeneous densi ﬁcation and grain growth subsequently.
+Second, at higher temperatures, it enhances the existing densi ﬁ-
+cation mechanisms already present in free sintering (such as dif-
+fusion through grain boundaries or lattice, viscous ﬂow) while
+not affecting the nondensifying mechanisms (such as surface
+diffusion or evaporation/condensation). It can also activate new
+mechanisms, such as plastic deformation or grain boundary slid-
+ing. A compressive stress assists densi ﬁcation (while a tensile
+stress acts again the intrinsic sintering potential) and can also
+help removing strength-limiting defects depending on their size
+and morphology.[27]In addition, the macroscopic applied stress
+is magni ﬁed at the microscopic scale in a porous body. For a low-
+density body, the contact area between particles where forces are
+transmitted is small and stresses are locally higher than the mac-
+roscopic applied stress. Already in 1972, useful “deformation
+mechanism maps ”have been established by Ashby, showing
+the controlling densi ﬁcation mechanism as function of
+temperature, pressure conditions, and grain size.[28]Figure 4
+summarizes sintering mechanisms which are enhanced by
+applying a mechanical pressure, and sintering mechanisms
+which are activated by mechanical pressure, i.e., plastic deforma-
+tion and creep.
+Figure 3. Inﬂuence of heating rate on sintering: a) low heating rates trigger surface diffusion leading to neck formation at early stage of sintering and
+retarded densi ﬁcation afterward; b) high heating rates directly activate grain boundary and lattice diffusion leading to rapid densi ﬁcation; and c) diffusion
+coefﬁcients as function of inverse temperature.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (4 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+On the other hand, the role of water on the formation and evo-
+lution of rocks like carbonates, silicates, chloride salts, etc. has
+been long studied by geochemists.[29,30]
+Due to their dynamic character, mechanisms of densi ﬁcation
+are complex and can be modi ﬁed by dissolved species like
+CO 2.[31]Beyond particle rearrangement, partial dissolution of
+the material followed by Ostwald ripening and recrystallization,
+precipitation from a supersaturated solution or formation of pro-
+tonated disorder at the grain boundaries, and plastic ﬂow are con-
+sidered as main mechanisms of hydrothermal densi ﬁcation.[32–34]
+Hydrolytic weakening has been observed in quartz and olivine and,
+i.e., the presence of small quantities of water was found to facilitate
+plastic deformation.[35]Water itself could also accelerate the self-dif-
+fusion of ions and facilitate the nucleation and diffusion of kinks
+and dislocation climb. To conclude, the role of sintering additives is
+only known empirically and their mechanisms not completely
+understood. In principle, water would be a perfect sintering aid
+due to its abundance, low price, safety, easy handling, and environ-
+ment-friendly nature. Figure 5 shows the main steps of low-tem-
+perature densi ﬁcation induced by hydrothermal effects.
+3. Novel Sintering Technologies
+In recent years, a lot of efforts have been devoted to develop novel
+sintering technologies, which make nonconventional sinteringeffects accessible for highly ef ﬁcient processing of ceramic mate-
+rials. Most of these technologies are only demonstrated on lab
+scale so far, but their obvious potential toward reduced energy
+consumption and increased ef ﬁciency has already attracted inter-
+est from industry. An exception is ﬁeld-assisted sintering tech-
+nology/spark plasma sintering (FAST/SPS), which is an
+established method in industry since more than 50 years, but
+use of this technology is still limited to niche applications. We
+believe that FAST/SPS will be one of the key technologies for
+implementing some of the new sintering concepts. Modern
+hybrid FAST/SPS devices enable to conduct FS, UHS, and cold
+sintering by suitable modi ﬁcation of the basic FAST/SPS princi-
+ple. Also heating via Xe lamps or lasers is already implemented
+in industrial production of microelectronics. By using industri-
+ally established technologies as a basis, accelerated implementa-
+tion and scaling-up of the new technologies are expected. Below,
+the most promising emerging and novel sintering technologies
+are introduced.
+3.1. FS
+In 2010, FS was discovered by Cologna et al. in the quest of
+unveiling the mechanisms of FAST/SPS.[36]In FS experiments,
+simultaneous application of electric ﬁeld and external heat to a
+ceramic green body leads a sudden drop of electrical resistivity
+followed by internal heat generation mainly due to the Joule
+effect. With optimized FS parameters, densi ﬁcation within a
+few seconds appears accompanied by a bright glow caused by
+black body radiation superimposed by electroluminescence.[6]
+Compared to conventional sintering, FS can be done at signi ﬁ-
+cantly decreased furnace temperature and orders of magnitude
+reduced dwell time. Therefore, the method is highly attractive
+with respect to ef ﬁciency and cost reduction. It has been demon-
+strated that FS can be applied to almost all oxides including ionic
+conductors, electronic conductors, insulators, and multicompo-
+nent oxides[5]and even synthesis of complex oxides in seconds by
+reactive FS is another promising kind of application.[37–39]FS of
+other material classes like nonoxide ceramics like nitrides,[40]
+carbides,[41–45]and even metals is currently under investigation.
+Usually, FS cycles can be divided into three stages.[46]Stage I
+represents an incubation time during which the current gradu-
+ally increases. When exceeding a critical value, current ﬂow
+raises like an avalanche suddenly coupled with rapid heating
+to sintering temperature within seconds (stage II). To avoid uncon-
+trolled overheating, in stage III the power supply is switched
+from voltage to current control entering a constant state of ﬂash.
+Figure 4. Superposition of pressure during sintering induces additional
+densi ﬁcation mechanisms supporting densi ﬁcation and enables lowering
+of the sintering temperature.
+Figure 5. Densi ﬁcation of ceramic materials at moderate temperatures ( <500 °C) by hydrothermal treatment: a) compaction of the powder with liquid
+sintering aid; the liquid phase eases particle rearrangement; b) solution and optional decomposition of the powder starting from the surface; c) rem oval
+of the liquid by evaporation and squeezing out of the die. Afterward precipitation of new phases from the supersaturated liquid; d) formation of a dens e
+microstructure at the ﬁnal stage of treatment. There often remain residuals from hydrothermal treatment at grain boundaries (e.g., amorphous phases or
+secondary phases).
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (5 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+The three stages are gone through either by applying an electric
+ﬁeld and a de ﬁned heating rate or by applying an electric ﬁeld at a
+given furnace temperature. There is a complex interplay between
+material properties, sample geometry and homogenity, and FS
+setup de ﬁning at which electric ﬁeld and temperature the ﬂash
+event occurs.[47]Recently, systematic parameter studies enabled
+the de ﬁnition of FS maps for safe application of FS.[48]
+Due to its highly dynamic nature, control of FS is challenging,
+especially with respect to avoid large thermal gradients. Several
+types of thermal gradients can be distinguished which range
+from the macroscopic scale down to microstructural features like
+grain boundaries and other interfaces.[49]It is not surprising that
+thermal gradients lead to undesired microstructural inhomoge-
+neity, which can even occur in small samples with a size of only a
+few millimeters. The main reasons of thermal gradients are:
+1) the disparity between Joule heating in the sample and heat
+loss from the sample surface by radiation, convection, and/or
+thermal conduction via the electrodes; 2) the geometry of the
+sample and the attached electrodes; 3) the accumulation of
+charge carriers at the electrodes, especially if they are fully or
+partly blocking the ion exchange; 4) density gradients in the sam-
+ple; and 5) other reasons like secondary phases and impurities.
+In worst case, ampli ﬁcation of temperature gradients might lead
+to unstable heating regions, also called hot spots. Formation of
+such hot spots is often associated with abnormal grain growth or
+local melting of the sample. In addition to obvious measures like
+thermal insulation, optimized electrode con ﬁguration, or
+improved powder processing, a promising way to avoid local
+overheating is current rate or power rate controlled FS. In this
+case, the FS setup is operated using a low current or power limit
+reliably avoiding critical current or power peaks.[50]Recently, a
+computer control system has been developed by Lucideon
+Ltd., which permanently adjusts current, voltage, or power out-
+puts on a millisecond basis based on a nonlinear algorithm.[49]
+Even if there are ﬁrst attempts to scale up FS to industrial
+scale,[51]the technique primarily remains at the laboratory scale
+today.[49]Figure 6 shows the basic experimental setup for con-
+ducting FS of powder compacts. A recent attempt to overcome
+the drawback of FS being suitable only for simple sample geom-
+etries like dog bones or small cylinders is the introduction of con-
+tactless FS. In this case, expensive Pt electrodes are replaced
+either by an electrically conductive gaseous medium generated
+by electric arc, cold plasma, or conductive ﬂame[49,52,53]or by
+superimposition of a magnetic ﬁeld.[54]Contactless FS opensup new opportunities for sintering components with more com-
+plex shape and nonuniform thickness, as well as for sintering of
+functional layers like battery and fuel cell components or envi-
+ronmental barrier coatings.
+3.2. UHS
+UHS was discovered in 2020.[55]This method originally uses
+graphite felt heaters in direct contact to ceramic green bodies
+(Figure 7 ). Due to the lack of a large furnace chamber and the
+low thermal mass of the setup, very high heating rates of several
+thousands of degrees per second c an be achieved. Total cycle times
+can be below 1 min. Generally, an oxygen-free atmosphere is
+needed for this method to protect gr aphite heater from degradation.
+UHS was applied to many different ceramics including alu-
+mina, zirconia, strontium titanate, glass, various battery materi-
+als, and silicon nitride,[23,24,55 –58]and has proven to be useful for
+more complex shapes as well.[55]
+Generally, UHS sintering can result in microstructures and
+properties with similar features as conventional sintering (cer-
+tainly in much shorter time). For strontium titanate, uniform
+andﬁne-grained microstructures were obtained.[24]A TEM inves-
+tigation documented clean, crystalline grain boundaries with
+expected chemical composition pro ﬁles. The conductivity com-
+pared well with conventional sintering. However, for more com-
+plex compositions as, e.g., battery materials, homogeneity issues
+can occur.[59]
+The UHS sintering process offers immense potential due to
+its simplicity and adaptability. For example, other materials such
+as Tungsten can be used as heater,[60]and thermal insulations
+can be used to improve the temperature distribution.[23]Upscaling
+to larger lateral dimensions is also possible.[61]
+As with any high heating rate sintering process, UHS sinter-
+ing comes with uncertain temperature distributions in the sin-
+tered material which is experimentally very dif ﬁcult to access.
+Modeling techniques were used to estimate temperature
+distributions.[23,24]
+3.3. Cold Sintering
+Based on works involving both the presence of water and
+mechanical pressure (e.g., hydrothermal hot-pressing developed
+Figure 6. Principle sketch of FS setup for cylinder shaped samples.
+Optionally, load can be applied to improve the electrical contact.
+Often, the electrical contact is improved by using a contact paste.
+ Figure 7. Principle sketch of a UHS setup.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (6 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+in Japan in the 1970 –1980s,[62,63]room temperature densi ﬁcation
+of water-soluble lithium molybdate,[63]and FAST/SPS of humid
+zinc oxide,[64,65]the “cold sintering process ”was proposed in
+2016.[35]This method enables low-temperature ( <300 °C) proc-
+essing of ceramics and composites, and relies on high pressure
+(up to 600 MPa, much larger than in standard hot pressing) and
+the addition of a liquid or adsorbed phase (pure water, aqueous
+solution with dissolved precursors of the solid phase or pH modi-
+ﬁers) acting as a sintering aid. The low temperature is particu-
+larly interesting for integration of ceramics with other materials,
+like temperature-sensitive polymers.[66,67]Cold sintering effect
+was already observed for over 50 inorganic compositions includ-
+ing binary, ternary, and quaternary oxides, bromides, chlorides,
+ﬂuorides, phosphates, and carbonates at temperatures where
+normally no densi ﬁcation is expected. Particle size, morphology,
+agglomeration grade, and surface chemistry are key factors for
+the success of the cold sintering process. In some cases, almost
+theoretical density was reached. Particularly impressive are the
+results achieved with nanocrystalline ZnO.[68]In other cases, cold
+sintering is more a compaction process enabling densi ﬁcation
+(up to/C2580%) but requiring an additional high-temperature treat-
+ment for ﬁnal densi ﬁcation (postannealing) and achievement of
+desired properties. Most of the time in the as-cold sintered state,
+dielectric or mechanical properties, as well as electrical conduc-
+tivity lie signi ﬁcantly below what would be expected for a sintered
+material of that density.[69]If properties related to grain bound-
+aries are targeted (like the ionic conductivity), then the quality of
+these interfaces is crucial and most of the time only modi ﬁed by a
+high-temperature treatment.[70]Successful processing and tun-
+ing of properties of high-performance ceramics by cold sintering
+require the fundamental understanding of underlying mecha-
+nisms down to the atomistic scale. Cold sintering has the poten-
+tial to enable the processing of new material combinations that
+are not sinterable by other methods due to temperature degrada-
+tion. Due to the low temperatures involved, a rather simple setup
+(i.e., instrumented warm press) can be used ( Figure 8 ).
+3.4. FAST/SPS
+FAST/SPS is a low-voltage, current-activated/assisted, and
+pressure-assisted sintering process.[71]FAST/SPS thus belongs
+to the group of “electric current activated/assisted sintering
+(ECAS) ”technologies, enabling enhanced densi ﬁcation by super-
+position of external pressure and direct heating by applying anelectric ﬁeld. This commercially available technique results in
+higher heating rates (up to 1000 °C min/C01) and shorter cycle
+times (between 5 and 20 min typically) when compared to con-
+ventional sintering, hot pressing, or hot isostatic pressing. FAST/
+SPS is preferentially suitable for ceramic powders, metal pow-
+ders, and composite materials, which are dif ﬁcult to sinter
+due to their low sintering activity, high reactivity in “normal ”
+environment, poor deformability, nanoscale, or unfavorable par-
+ticle morphology and size distribution.[72]Figure 9 shows the
+principle setup of a standard FAST/SPS device.
+FAST/SPS devices are usually instrumented so that tempera-
+ture (measured by pyrometer and/or thermocouples), applied
+pressure, and gas pressure in the chamber as well as displace-
+ment are recorded during the whole cycle. Possible atmospheres
+are vacuum, nitrogen, argon (with some addition of hydrogen),
+and technical air (with temperature limitation). Standard tool
+material is graphite, which is used as heating element, shaping
+matrix, and mechanical load transmitting medium. Graphite can
+be used up to 2400 °C, but only in nonoxidizing atmospheres,
+and can withstand stresses of 100 MPa at least. If higher pres-
+sures are required, alternative tool materials should be chosen
+(refractory metals, ceramics). By adding sintering additives as
+deﬁned in 3.3., standard FAST/SPS devices can be used to carry
+out “cold sintering ”experiments with high reproducibility.[64,72]
+Concerning the possible geometry of specimens sintered by
+FAST/SPS, discs of 50 cm diameter have been achieved in indus-
+trial apparatuses. For the realization of complex shapes, either
+net-shaped tools or embedding in a sacri ﬁcial powder is possible.
+The latter is also suitable for parts additively manufactured for
+example.[73]
+Hybrid FAST/SPS devices are also on the market which
+enable the superposition of induction or resistance heating by
+placing an external heating element around the FAST/SPS tool.[74]
+This concept can help to further increase heating rates and ther-
+mal homogeneity or on the opposite allows for the creation of tem-
+perature gradients on purpose. FS can be conducted in a hybrid
+FAST/SPS equipped with external power source and electrodes,
+Figure 8. Principle sketch of cold sintering setup based on an instru-
+mented warm press.
+ Figure 9. Principle sketch of a standard FAST/SPS device.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (7 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+which can be placed between punch and sample. What has been
+often introduced in the literature as “ﬂash SPS ”can be mostly con-
+sidered as pressure-assisted UHS. In this case, a standard FAST/
+SPS device can be used.[75]Very high heating rates in the range of
+104–106Km i n/C01and rapid densi ﬁcation rely on a DC current
+pulse of several 10 kW providing extremely high heating power.
+3.5. Photonic Sintering
+The term photonic sintering refers to a number of different sin-
+tering processes where photons are used to heat powder com-
+pacts as sketched in Figure 10 . The most common process is
+the densi ﬁcation of metallic inks in the ﬁeld of microelectronics
+via Xe ﬂash lamps and is sometimes referred to as ﬂash lamp
+annealing (FLA).[76–79]For the same reasons summarized in
+Section 2.2, very fast sintering with heating rates of up to than
+108°C s/C01[80]and little thermal impact on the substrate can be
+achieved. The process has been applied to ceramic coatings as
+well: Gilshtein et al. obtained dense alumina ﬁlms with a thick-
+ness of a few μm on glass substrate.[80]However, such processes
+are limited to coatings.
+Another common photonic sintering process is the use of
+infrared light (rapid thermal annealing [RTA] or rapid thermal
+processing [RTP]). Again, very heating rates of up to 104°C s/C01
+can be achieved; however, the maximum temperature is limited
+to about 1200 °C. Most applications are found in the ﬁeld of coat-
+ings, particularly for sol –gel-derived coatings, and mostly for fer-
+roelectric materials.[81–83]Other applications include cathode
+materials for solid-state batteries.[84,85]However, this method
+was also applied to bulk ceramics as, e.g., ZnO.[86]
+For metallic materials, the most common photonic sintering
+process is selective laser sintering (SLS) usually applied for the
+additive manufacturing of complex shaped parts.[87]SLS of
+ceramics was attempted as well, again mostly in the context of
+additive manufacturing.[88,89]However, the success of SLS for
+ceramic powders is limited for multiple reasons. For example,
+the particles are sometimes partially melted, causing chemicalinhomogeneity and suboptimal microstructures. More problem-
+atic are the high-temperature gradients during selective heating
+and cooling, which result in a high remaining porosity, the
+formation of cracks, and poor mechanical properties.[90–92]
+Accordingly, in most cases, a thermal posttreatment is required.[88]
+Still, reasonably well-densi ﬁed microstructures can be obtained,
+e.g., for alumina,[93]zirconia,[94]and porcelain.[95]
+Blacklight sintering is the latest invention in the ﬁeld of pho-
+tonic sintering.[96,97]This process uses blue wavelengths to max-
+imize the optical absorption of the light in the ceramic powder
+for optimal heating. As light source, Xe ﬂash lamps or blue lasers
+can be used. Typical irradiation densities are in the range of 100 –
+200 W cm/C02. Maximum temperatures easily exceed 2000 °C
+depending on the used light source and optical absorption.
+This sintering process allows cycle times down to 10 s for full
+densi ﬁcation. Blacklight sintering was used to densify many dif-
+ferent ceramics such as alumina, zirconia, titania, zinc oxide,
+strontium titanate, barium titanate and Li 0.33La0.57TiO 3.T h ee l e c t r i c
+properties are in the range of those for conventional sintering.[97]
+Blacklight sintering turns out to be very versatile: very homo-
+geneous microstructures can be achieved, but depending on the
+parameters and sample support, density gradients and surface
+textures are possible as well. While this process is naturally most
+efﬁcient for planar geometries, it is a very ﬂexible sintering pro-
+cess that allows a free design of heating schedule, atmosphere,
+and sample size.
+4. Conclusions and Outlook
+For replacing established, energy-intensive sintering technolo-
+gies in the future, implementation of novel effects leading to
+enhanced densi ﬁcation is necessarily required. Promising meas-
+ures for overcoming the limitations of conventional sintering are
+the realization of high heating and cooling rates, optionally com-
+bined with mechanical pressure, the localized heating of the
+samples, and/or the addition of sintering aids. When applied
+in a suitable way, these effects minimize the energy require-
+ments by reducing overall cycle time and temperature, therefore
+enhancing the process ef ﬁciency and reducing the risk of inter-
+facial reactions compared to conventional sintering. In recent
+years, there were strong efforts to make the effects accessible
+for real application by implementing them in existing sintering
+devices or by developing novel sintering technologies. Nevertheless,
+most of these technologies are still investigated only on lab-scale so
+far. Therefore, realistic benchmark with respect to energy and
+resources consumption up to industrial level is dif ﬁcult at current
+status of development. In this article, the speci ﬁcc h a r a c t e r i s t i c s
+of the most promising sintering technologies are introduced,
+highlighting their potential use f or emerging and future processing
+of high-performing ceramic materials up to industrial scale. Table 1
+summarizes the main characteristics of these technologies accord-
+ing to materials, sample geometry, sintering parameters like heat-
+ing rate, pressure, and atmosphere in compact form.
+Overall, most emerging sintering technologies aim for higher
+heating rates and faster process times. This applies to FAST/SPS
+in the same way as to FS, UHS, and photonic sintering. Out of
+these methods, FAST/SPS and FS are best investigated. FAST/
+SPS as the oldest method comes with geometric limitations and
+Figure 10. Experimental setup for photonic sintering reproduced from
+Ref. [96]. Different light sources are used by different photonic sintering
+methods: focused lasers in scanning mode, defocused laser, Xe ﬂash
+lamps with single or multiple pulses, or IR lamps with continuous opera-
+tion. This sketch also includes all relevant heat ﬂow mechanisms.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (8 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+high equipment costs. As such, FAST/SPS is only used so far if
+conventional sintering fails. However, increasing energy prices
+and possible incentives for decarbonizing industrial processes
+(using green electricity) may change this situation. Industrial
+applications exist in the ﬁelds of refractories, armor, cutting
+tools, sputter targets, and similar. For FS, equipment costs are
+much lower, but contacting the parts is complicated and might
+involve noble metals that may stick to the ceramic part. Industrial
+applications of FS are very rare (the authors are aware of just one
+tentative). The possibility of having contactless FS would open up
+new possibilities, if hot spots can be prevented. Possibly, the
+highest industrial potential can be found among UHS and pho-
+tonic sintering processes, due to the simplicity of the processes
+and rather low equipment costs (although special atmosphere
+needs to be guaranteed for preserving the heating elements in
+UHS and light source has to be acquired for photonic sintering).
+Certainly, these processes are for the moment limited to planar
+geometries. For photonic sintering, some methods (FLA, RTP,
+and SLS) are already used for a number of applications, mostly
+for layered structures or surface coatings. Heterogeneity of the
+sample properties (surface roughness, variations in density for
+example) coupled to nonlinear absorption of light as function
+of temperature might also lead in some cases to localized thermal
+runaway.
+The only method that does not use high heating rates is cold
+sintering. Here, the equipment costs are relatively low as well,and the geometric limitations are the same as for SPS sintering
+due to the applied pressure, and not all materials can be densi ﬁed
+with this process. However, the bene ﬁt of this method is the
+potential of exceptionally low sintering temperatures that allow
+material combinations that are not possible otherwise (e.g.,
+polymer –ceramic). Still, applications are yet to come.
+In principle, all technologies can be applied to oxide ceramics,
+but transfer to other material classes such as nonoxide ceramics
+and metals is not excluded in most cases. A common possibility
+for oxide ceramics is reactive sintering, where precursors are
+mixed and pressed together. During a short high-temperature
+treatment both the solid-state reaction and densi ﬁcation take
+place, leading to lower energy consumption compared to the
+often lengthy calcination step of the classical mixed oxide route.
+At the current state of development, most of the technologies are
+suitable for small and less complex parts as well as for functional
+layers and layered systems preferentially.
+In order to transfer sintering methods from lab to fab, an
+important criterion to ful ﬁll is the ability to produce not only
+samples of materials (of limited size and simpli ﬁed geometry),
+but real sintered products. Cylindrical pellets of 10 mm diameter
+or dog bone-shaped specimens cannot be seriously considered as
+parts to be used in application. Due to the almost complete dis-
+sipation of the heating power by the sample, FS is discussed to be
+very ef ﬁcient and economic, but scaling-up of this technology is
+still limited by risk of localized current path formation, especiallyTable 1. Speci ﬁc characteristics of the sintering technologies considered in the manuscript including status of development (UHS, ultrafast high-
+temperature sintering; FAST/SPS, ﬁeld-assisted sintering technology/spark plasma sintering; FLA, ﬂash light annealing; SLS, selective laser
+sintering; RTA/RTP, rapid thermal annealing/rapid thermal processing).
+Technology Materials Temperature
+rangeApplied
+pressureHeating rates Sample size
+demonstratedAtmosphere Heating source Sintering device
+(including
+media supply)Industrial
+applications
+Flash
+sinteringOxides
+Carbides
+Nitrides<1768 °Ca)Noneb)/C25103°C s/C01c)∅2 cm Mostly air AC/DC power
+source þ
+external heaterChamber
+furnace, roller
+kilnVery early state[51]
+UHS Oxides
+Nitrides
+MetalsBeyond
+2000 °Cd)None /C25103°C s/C012.5 cm Mostly inert Graphite felt
+heated with AC/
+DC power sourceHeating
+chamberNot yet
+Cold sintering Oxides RT –400 °C 200 –600 MPa Any 2 cm Any Heated dies Warm press,
+FAST/SPSNot yet
+FAST/SPS All <2400 °C <400 MPa Typically a few
+100 °C min/C0150 cm Vacuum,
+Ar/H 2, Ar, aire)Pressing tool and
+dieFAST/SPS with
+water coolingDiamond tools,
+sputter targets,
+brake pads, luxury
+goods, …
+Photonic
+sintering with
+lamps or
+lasers (FLA,
+SLS,
+blacklight)Alumina
+Zirconia
+Porcelain
+Oxides
+MetalsBeyond
+2000 °CNone FLA: up to
+108°C s/C01SLS:
+>104°C s/C01
+Blacklight:
+/C25104°C s/C01FLA: thin layers
+only SLS: layer by
+layer, up to several
+cm Blacklight:
+4 cm wide, 0.5 cm
+thickAny FLA: Xe ﬂash lamp
+SLS: laser
+Blacklight: Xe ﬂash
+lamp, blue laserFurnace
+equipped with
+Xeﬂash lamp
+or laserMicroelectronics,
+metallic electrode
+layers, protective
+coatings
+Photonic
+sintering with
+IR emitters
+(RTA/RTP)Oxides ≤1200 °C None up to 104°C s/C01Mostly thin layers Any IR emitters IR annealing
+furnaceMicroelectronics
+a)Melting temperature of Pt electrodes;b)For cylinder shaped samples optional pressure possible;c)In voltage to current control mode;d)Technology enables melting of
+refractory materials;e)Maximum 600 °C in air.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (9 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+when enlarging the sample volume. Other methods such as UHS
+and cold sintering also need to be demonstrated for real parts and
+large-area layers. For industrial application of these technologies,
+homogeneity of microstructure over the entire part and the rele-
+vant properties must be evaluated carefully. The complexity and
+cost of the equipment required as well as the processing steps
+(e.g., binder burn-out, the use of electrodes for electric ﬂow,
+etc.) which can be automated or not have to be considered care-
+fully as well. Finally, realistic comparison of energy and resour-
+ces consumption has to be done, and not only on a lab scale but
+industrial environment. The total balance might be different
+depending on the materials to be sintered and the geometry
+of the component.
+Acknowledgements
+Part of this work was supported by the German Research Foundation
+(DFG) within the Priority Program on “Manipulation of matter controlled
+by an electric and magnetic ﬁeld”(SPP 1959) under the Grants GU 993/9-2
+and BR 3418/1-2. Furthermore, W.R. thanks for Emmy Noether Funding.
+Open Access funding enabled and organized by Projekt DEAL.
+Conﬂict of Interest
+The authors declare no con ﬂict of interest
+Keywords
+ceramics, cold sintering, electric ﬁelds, ﬂash sintering, photonic sintering,
+sintering, spark plasma sintering
+Received: December 22, 2022
+Revised: February 15, 2023
+Published online: March 17, 2023
+[1] C. Cao, R. Mücke, O. Guillon, Acta Mater. 2020 ,182, 77.
+[2] R. Baraki, S. Schwarz, O. Guillon, J. Am. Ceram. Soc. 2012 ,95, 75.
+[3] R. Raj, J. Eur. Ceram. Soc. 2012 ,32, 2293.
+[4] R. I. Todd, E. Zapata-Solvas, R. S. Bonilla, T. Sneddon, P. R. Wilshaw,
+J. Eur. Ceram. Soc. 2015 ,35, 1865.
+[5] R. Raj, J. Am. Ceram. Soc. 2016 ,99, 3226.
+[6] K. Terauds, J.-M. Lebrun, H.-H. Lee, T.-Y. Jeon, S.-H. Lee, J. H. Je,
+R. Raj, J. Eur. Ceram. Soc. 2015 ,35, 3195.
+[7] A. J. Moulsen, J. M. Herbert, Electroceramics: Materials, Properties,
+Applications , 2nd Edition, Wiley, Hoboken NJ 2003 .
+[8] O. Guillon, R. A. De Souza, T. P. Mishra, W. Rheinheimer, MRS Bull.
+2021 ,46, 52.
+[9] M. Jongmanns, D. E. Wolf, J. Am. Ceram. Soc. 2020 ,103, 589.
+[10] N. Morisaki, H. Yoshida, T. Kobayashi, T. Tokunaga, T. Yamamoto,
+J. Am. Ceram. Soc. 2018 ,101, 3282.
+[11] R. Chaim, Scr. Mater. 2019 ,158, 88.
+[12] R. Muccillo, E. N. S. Muccillo, J. Am. Ceram. Soc. 2013 ,33, 515.
+[13] T. Prasad Mishra, R. R. Ingraci Neto, G. Speranza, A. Quaranta,
+V. M. Sgalvo, R. Raj, O. Guillon, M. Bram, M. Biesuz, Scr. Mater.
+2020 ,179, 55.
+[14] S. Menzel, M. Waters, A. Marchewka, U. Böttger, R. Dittmann,
+R. Waser, Adv. Funct. Mater. 2011 ,21, 4487.
+[15] W. Rheinheimer, M. Bäurer, C. A. Handwerker, J. E. Blendell,
+M. J. Hoffmann, Acta Mater. 2015 ,95, 111.[16] J. Preusker, W. Rheinheimer, M. J. Hoffmann, Adv. Eng. Mater. 2023 ,
+this issue.
+[17] M. P. Harmer, R. J. Brook, J. Br. Ceram. Soc. 1981 ,80, 147.
+[18] H. Mostaghaci, R. J. Brook, Trans. J. Br. Ceram. Soc. ,1983 ,82, 167.
+[19] W. Rheinheimer, X. L. Phuah, L. Porz, H. Wang, J. Eur. Ceram. Soc.
+in press.
+[20] D. E. Garcia, D. Hotza, R. Janssen, Int. J. Appl. Ceram. Technol. 2011 ,
+8, 1486.
+[21] A. N. Klein, D. Hotza, Rev. Adv. Mater. Sci. 2012 ,30, 273.
+[22] W. Ji, B. Parker, S. Falco, J. Y. Zhang, Z. Y. Fu, R. I. Todd, J. Eur. Ceram.
+Soc. 2017 ,37, 2547.
+[23] J. Dong, V. Pouchly, M. Biesuz, V. Tyrpekl, M. Vilémová, M. Kermani,
+M. Reece, C. Hu, S. Grasso, Scr. Mater. 2021 ,203, 114076.
+[24] T. Prasad Mishra, S. Wang, C. Lenser, D. Jennings, M. Kindelmann,
+W. Rheinheimer, C. Broeckmann, M. Bram, O. Guillon, Acta Mater.
+2022 ,231, 117918.
+[25] E. A. Olevsky, Mater. Sci. Eng. R 1998 ,23, 41.
+[26] M. N. Rahaman, Ceramic Processing and Sintering , 2nd ed, Marcel
+Dekker, Inc., New York 2003 .
+[27] F. Wakai, G. Okuma, R. Mücke, O. Guillon, J. Eur. Ceram. Soc. 2021 ,
+41, 202.
+[28] M. F. Ashby, Acta Metall. 1972 ,20, 887.
+[29] S. L. Brantley, J. D. Kubicki, A. F. White, Kinetics of Water-Rock
+Interaction , Springer 2008 .
+[30] O. Schenk, J. L. Urai, Contrib. Mineral. Petrol. 2004 ,146, 671.
+[31] P. De Silva, L. Bucea, V. Sirivivatnanon, D. R. Moorehead, J. Mater.
+Sci.2007 ,42, 6792.
+[32] M. Biesuz, G. Taveri, A. I. Duff, E. Olevsky, D. Zhu, C. Hu, S. Grasso,
+Adv. Appl. Ceram. 2020 ,119, 75.
+[33] J. González-Julian, K. Neuhaus, M. Bernemann, J. Pereira da Silva,
+A. Laptev, M. Bram, O. Guillon, Acta Mater. 2018 ,144, 116.
+[34] J. Guo, H. Guo, A. L. Baker, M. T. Lanagan, E. R. Kupp, G. L. Messing,
+C. A. Randall, Angew. Chem. 2016 ,55, 11457.
+[35] T. E. Mitchell, Ceramics Science and Technology Volume 2: Properties
+(Eds: R. Riedel, I. Wei Chen), Wiley, Hoboken, NJ 2010 .
+[36] M. Cologna, B. Rashkova, R. Raj, J. Am. Ceram. Soc. 2010 ,93, 3556.
+[37] E. Gil-González, A. Perejón, P. E. Sánchez-Jiménez, M. J. Sayagués,
+R. Raj, L. A. Pérez-Maqueda, J. Mater. Chem. A 2018 ,6, 5356.
+[38] B. Yoon, V. Avila, R. Raj, L. M. Jesus, Scr. Mater. 2020 ,181, 48.
+[39] B. Yoon, V. Avila, I. R. Lavagnini, J. V. Campos, L. M. Jesus, Adv. Eng.
+Mater. 2022 , 2200731.
+[40] S. Das, D. Dubois, M. S. Islam Sozal, Y. Emirov, B. Jafarizadeh,
+C. Wang, V. Drozd, A. Durygin, Z. Cheng, J. Am. Ceram. Soc.
+2022 ,105, 3925.
+[41] A. Gibson, Y. Li, R. S. Bonilla, R. I. Todd, Acta Maert. 2022 ,241,
+118362.
+[42] I. Mazo, A. Molinari, V. M. Sglavo, Mater. Des. 2022 ,213, 110330.
+[43] I. Mazo, J. M. Molina-Aldareguia, A. Molinari, V. M. Sglavo, J. Mater.
+Sci.2023 ,58, 1829.
+[44] A. Rosenberger, R. E. Brennan, A. L. Fry, J. Am. Ceram. Soc. 2021 ,
+104, 3823.
+[45] E. Zapata-Solvas, S. Bonilla, P. R. Wilshaw, R. I. Todd, J. Eur. Ceram.
+Soc. 2013 ,33, 2811.
+[46] J. S. C. Francis, R. Raj, J. Am. Ceram. Soc. 2013 ,96, 2754.
+[47] Y. Dong, On the Hotspot Problem in Flash Sintering, University of
+Pennsylvania, Philadelphia, USA, 2017 . https://arxiv.org/abs/1702.
+05565
+[48] T. Prasad Mishra, C. Lenser, R. Raj, O. Guillon, M. Bram, J. Am.
+Ceram. Soc. 2021 ,104, 4316.
+[49] G. M. Jones, M. Biesuz, W. Ji, S. Fisher John, C. Grimley, C. Manière,
+C. E. J. Dancer, MRS Bull. 2021 ,46, 59.
+[50] T. Prasad Mishra, R. R. Ingraci Neto, R. Raj, O. Guillon, M. Bram, Acta
+Mater. 2020 ,189, 145.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (10 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[51] https://www.lucideon.com/materials-technologies/ ﬂash-sintering
+(retrieved: Dec 16, 2022).
+[52] J. Dong, Z. Wang, X. Zhao, M. Biesuz, T. Saunders, Z. Zhang, C. Hu,
+S. Grasso, Scr. Mater. 2020 ,175, 20.
+[53] T. Saunders, S. Grasso, M. J. Reece, Sci. Rep. 2016 ,6, 27222.
+[54] S. I. A. Jalali, R. Raj, J. Am. Ceram Soc. 2022 ,105, 6517.
+[55] C. Wang, W. Ping, Q. Bai, H. Cui, R. Hensleigh, R. Wang,
+A. H. Brozena, Z. Xu, J. Dai, Y. Pei, C. Zheng, G. Pastel, J. Gao,
+X. Wang, H. Wang, J. C. Zhao, B. Yang, X. Zheng, J. Luo, Y. Mo,
+B. Dunn, L. Hu, Science 2020 ,368, 521.
+[56] M. Kermani, J. Dong, M. Biesuz, Y. Linx, H. Deng, V. M. Sglavo,
+M. J. Reece, C. Hu, S. Grasso, J. Eur. Ceram. Soc. 2021 ,41, 6626.
+[57] Z. Lin, X. Zhao, C. Wang, Q. Dong, J. Qian, G. Zhang, A. H. Brozena,
+X. Wang, S. He, W. Ping, G. Chen, Y. Pei, C. Zheng, B. C. Clifford,
+M. Hong, Y. Wu, B. Yang, J. Luo, P. Albertus, L. Hu, Small 2022 ,
+18, 2107951.
+[58] R. X. Luo, M. Kermani, Z. L. Guo, J. Dong, C. F. Hu, F. Zuo, S. Grasso,
+B. B. Jiang, G. L. Nie, Z. Q. Yan, Q. Wang, Y. L. Gan, F. P. He,
+H. T. Lin, J. Eur. Ceram. Soc. 2021 ,41, 6338.
+[59] M. Ihrig, T. Prasad Mishra, W. S. Scheld, G. Häuschen,
+W. Rheinheimer, M. Bram, M. Finsterbusch, O. Guillon, J. Eur.
+Ceram. Soc. 2021 ,41, 6075.
+[60] J. Wu, M. Kermani, D. Zhu, J. Li, Y. Lin, C. Hu, S. Grasso, Scr. Mater.
+2022 ,210, 114476.
+[61] F. Zuo, Q. Wang, Y. Zheng-Qing, M. Kermani, S. Grasso, G. L. Nie,
+B. B. Jiang, F. P. He, H. T. Lin, L. G. Wang, Scr. Mater. 2022 ,221,
+114973.
+[62] S. I. Hirano, S. Somiya, J. Am. Ceram. Soc. 1976 ,59, 534.
+[63] N. Yamasaki, K. Yanagisawa, J. Mater. Sci. Lett. 1986 ,5, 355.
+[64] B. Dargatz, J. Gonzalez-Julian, M. Bram, P. Jakes, A. Besmehn,
+L. Schade, R. Röder, C. Ronning, O. Guillon, J. Eur. Ceram. Soc.
+2016 ,36, 1207.
+[65] S. Schwarz, A. M. Thron, J. Rufner, K. Van Benthem, O. Guillon, J. Am.
+Ceram. Soc. 2012 ,95, 2451.
+[66] J. Guo, S. S. Berbano, H. Guo, A. L. Baker, M. T. Lanagan,
+C. A. Randall, Adv. Funct. Mater 2016 ,26, 7115.
+[67] H. Guo, A. Baker, J. Guo, C. A. Randall, ACS Nano 2016 ,10, 10606.
+[68] K. Nur, M. Zubair, J. S. K.-L. Gibson, S. Sandlöbes-Haut, J. Mayer,
+M. Bram, O. Guillon, J. Eur. Ceram. Soc. 2022 ,42, 512.
+[69] H. Guo, A. Baker, J. Guo, C. A. Randall, D. Johnson, J. Am. Ceram. Soc.
+2016 ,99, 3489.
+[70] J. Pereira da Silva, M. Bram, A. Laptev, J. Gonzalez-Julian, Q. Ma,
+F. Tietz, O. Guillon, J. Eur. Ceram. Soc. 2019 ,39, 2697.
+[71] O. Guillon, J. Gonzalez-Julian, B. Dargatz, T. Kessel, G. Schierning,
+J. Räthel, M. Hermann, Adv. Eng. Mater. 2014 ,16, 830.
+[72] M. Bram, A. Laptev, T. Mishra, K. Nur, M. Kindelmann, M. Ihrig,
+J. Pereira da Silva, R. Steinert, H. P. Buchkremer, A. Litnovsky,
+F. Klein, J. Gonzalez-Julian, O. Guillon, Adv. Eng. Mater. 2020 ,22,
+2000051.[73] C. Manière, E. Nigito, L. Durand, A. Weibel, Y. Beynet, C. Estournès,
+Powder Technol. 2017 ,320, 340.
+[74] J. Räthel, J. Hennicke, M. Herrmann, Potential applications of hybrid-
+heated FAST/SPS technology, c ﬁ/Ber. DKG 92, No. 9 E1 - E3, 2015 .
+[75] S. Grasso, T. Saunders, H. Porwal, O. Cedillos-Barraza, D. D. Jayaseelan,
+W. E. Lee, M. J. Reece, J .A m .C e r a m .S o c . 2014 ,97, 2405.
+[76] A. Albrecht, A. Rivadeneyra, A. Abdellah, P. Lugli, J. F. Salmeron, J.
+Mater. Chem. C 2016 ,4, 3546.
+[77] P. H. Chiu, W. H. Cheng, M. T. Lee, K. Yasuda, J. M. Song,
+Nanomaterials 2021 ,11, 1864.
+[78] H. J. Hwang, K. H. Oh, H. S. Kim, Sci. Rep. 2016 ,6, 19696.
+[79] X. Wu, S. Shao, Z. Chen, Z. Cui, Nanotechnology 2017 ,28, 035203.
+[80] E. Gilshtein, S. Pfeiffer, M. D. Rossell, J. Sastre, L. Gorjan, R. Erni,
+A. N. Tiwari, T. Graule, Y. E. Romanyuk, Sci. Rep. 2021 ,11, 3536.
+[81] T. Dechakupt, G. Yang, C. A. Randall, S. Trolier-McKinstry,
+I. M. Reaney, J. Am. Ceram. Soc. 2008 ,91, 1845.
+[82] Z. Surowiak, M. F. Kupriyanov, D. Czekaj, J. Eur. Ceram. Soc. 2001 ,
+21, 1377.
+[83] T. Yu, K. W. Kwok, H. L. W. Chan, Mater. Lett. 2007 ,61, 2117.
+[84] W. S. Scheld, S. Lobe, S. Uhlenbruck, C. Dellen, Y. J. Sohn, L. C. Hoff,
+F. Vondahlen, O. Guillon, D. Fattakhova-Rohl ﬁng,Thin Solid Films
+2022 ,749, 139177.
+[85] W. S. Scheld, S. Lobe, C. Dellen, M. Ihrig, G. Häuschen, L. C. Hoff,
+M. Finsterbusch, S. Uhlenbruck, O. Guillon, D. Fattakhova-Rohl ﬁng,
+J. Power Sources 2022 ,545, 231872.
+[86] Y. Y. Zhang, J. Y. Nie, J. M. Chan, J. Luo, Acta Mater. 2017 ,125, 465.
+[87] D. D. Gu, W. Meiners, K. Wissenbach, R. Poprawe, Int. Mater. Rev.
+2012 ,57, 133.
+[88] A. N. Chen, J. M. Wu, K. Liu, J. Y. Chen, H. Xiao, P. Chen, C. H. Li,
+Y. S. Shi, Adv. Appl. Ceram. 2018 ,117, 100.
+[89] J. P. Deckers, J. Vleugels, J. P. Kruth, J. Ceram. Sci. Technol. 2014 ,5,2 4 5 .
+[90] R. K. Bordia, S. J. Kang, E. A. Olevsky, J. Am. Ceram. Soc. 2017 ,100,2 3 1 4 .
+[91] J. P. Deckers, K. Shahzad, L. Cardon, M. Rombouts, J. Vleugels,
+J. P. Kruth, Rapid Prototyping J. 2016 ,22, 544.
+[92] S. L. Sing, W. Y. Yeong, F. E. Wiria, B. Y. Tay, Z. Zhao, L. Zhao, Z. Tian,
+S. Yang, Rapid Prototyping J. 2017 ,23, 611.
+[93] X. Geng, Y. Hong, J. Lei, J. Ma, J. Chen, H. Xiao, J. Tong, R. K. Bordia,
+F. Peng, J. Am. Ceram. Soc. 2021 ,104, 1997.
+[94] P. Bertrand, F. Bayle, C. Combe, P. Goeuriot, I. Smurov, Appl. Surface
+Sci.2007 ,254, 989.
+[95] A. Danezan, G. Delaizir, N. Tessier-Doyen, G. Gasgnier, J. M. Gaillard,
+P. Duport, B. Nait-Ali, J. Eur. Ceram. Soc. 2018 ,38, 769.
+[96] L. Porz, M. Scherer, D. Huhn, L. M. Heine, S. Britten, L. Rebohle,
+M. Neubert, M. Brown, P. Lascelles, R. Kitson, D. Rettenwander,
+L. Fulanovic, E. Bruder, P. Breckner, D. Isaia, T. Frömling,
+J. Rödel, W. Rheinheimer, Mater. Horiz. 2022 ,9, 1717.
+[97] L. Porz, M. Scherer, Q. K. Muhammad, K. Higuchi, Y. Li, S. Koga,
+A. Nakamura, W. Rheinheimer, T. Frömling, J. Am. Ceram. Soc.
+2022 ,105, 7030.
+www.advancedsciencenews.com www.aem-journal.com
+Adv. Eng. Mater. 2023 ,25, 2201870 2201870 (11 of 11) © 2023 The Authors. Advanced Engineering Materials published by Wiley-VCH GmbH
+ 15272648, 2023, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202201870 by Sabanci University, Wiley Online Library on [10/04/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+

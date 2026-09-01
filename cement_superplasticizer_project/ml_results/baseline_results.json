@@ -1,0 +1,37 @@
+{
+  "slump_flow": {
+    "model_results": {
+      "Linear Regression": {
+        "r2": -29.47275403627205,
+        "mae": 52.44706155749703,
+        "rmse": 209.78824622998803
+      },
+      "Random Forest": {
+        "r2": -0.06771600289764579,
+        "mae": 9.889423076923094,
+        "rmse": 39.26930140127755
+      },
+      "Mean Baseline": {
+        "r2": -0.06771600289764534,
+        "mae": 9.889423076923066,
+        "rmse": 39.269301401277545
+      }
+    },
+    "data_info": {
+      "train_samples": 39,
+      "test_samples": 16,
+      "features": [
+        "molecular_weight",
+        "side_chain_length",
+        "dosage",
+        "water_cement_ratio",
+        "temperature"
+      ],
+      "target_range": [
+        3.0,
+        260.0
+      ],
+      "target_mean": 157.2
+    }
+  }
+}

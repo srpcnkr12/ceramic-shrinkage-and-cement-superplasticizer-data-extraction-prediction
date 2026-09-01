@@ -1,0 +1,11 @@
+{
+  "average_performances": {
+    "Random Forest": -0.06771600289764579,
+    "Mean Baseline": -0.06771600289764534
+  },
+  "recommendation": "FINETUNING_NEEDED",
+  "best_model": "Mean Baseline",
+  "targets_analyzed": [
+    "slump_flow"
+  ]
+}

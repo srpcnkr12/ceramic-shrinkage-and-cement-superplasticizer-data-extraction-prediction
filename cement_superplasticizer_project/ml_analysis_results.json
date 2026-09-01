@@ -1,0 +1,34 @@
+{
+  "feasibility": "LOW",
+  "clean_samples_count": 5,
+  "numerical_features": [
+    "Cement/Matrix Type",
+    "Side Chain Length (P)",
+    "a:b = acidic monomer : macromonomer (molar ratio)",
+    "Molecular Weight (Mw) (g/mol)",
+    "Number-Average Molecular Weight (Mn) (g/mol)",
+    "Polydispersity Index (PDI) (Mw/Mn)",
+    "Polymer dosage (% bwoc)",
+    "Water/Cement Ratio (w/c)",
+    "Cement Fineness (m\u00b2/kg)",
+    "Temperature (\u00b0C)",
+    "Mixing Protocol",
+    "Adsorption Behavior",
+    "Saved As"
+  ],
+  "categorical_features": [
+    "Paper",
+    "Co-monomer Type",
+    "Backbone Monomer",
+    "Side Chain Type",
+    "Synthesis Route",
+    "Addition Mode",
+    "Machine Learning Parameters Used"
+  ],
+  "target_candidates": [
+    "Charge Density (n or P/N)",
+    "Slump Flow (mm)",
+    "Zeta Potential (mV)"
+  ],
+  "recommendation": "FINETUNING_NEEDED"
+}

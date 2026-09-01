@@ -1,0 +1,323 @@
+Grain reﬁning in spark plasma sintering Al 2O3ceramics
+Jinling Liua, Yiguang Wangb, Fuqian Yangc, Kepi Chend, Linan Ane,⇑
+aSchool of Mechanics and Engineering, Southwest Jiaotong University, Chengdu, Sichuan 610031, China
+bScience and Technology on Thermostructure Composite Materials Laboratory, Northwestern Polytechnical University, Xi’an, Shaanxi 710072, China
+cDepartment of Chemical and Materials Engineering, University of Kentucky, Lexington, KY 40506, USA
+dKey Laboratory of Condition Monitoring and Control for Power Plant Equipment, Ministry of Education, North China Electric Power University, Beijin g 102206, China
+eDepartment of Materials Science and Engineering, Advanced Materials Processing and Analysis Center, University of Central Florida, Orlando, FL 32 816, USA
+article info
+Article history:
+Received 20 August 2014Received in revised form 7 October 2014Accepted 22 October 2014Available online 29 October 2014
+Keywords:Spark plasma sinteringNanostructure
+Al
+2O3
+Microstructure reﬁningabstract
+The paper reports the effect of starting powder size and sintering temperature on the grain reﬁning in
+spark plasma sintering Al 2O3. It was found that the grain reﬁning effect only occurred for the starting par-
+ticles larger than a certain size. The grain size increased with increasing sintering temperature. The grainreﬁning is likely caused by the rearrangement of dislocations through a thermo-mechanical fatigue pro-
+cess. It suggested that nanostructured alumina ceramics could be synthesized from micro-sized powders
+by optimizing the particle size and sintering temperature.
+Published by Elsevier B.V.
+1. Introduction
+Synthesis of nanostructured ceramics (grain size < 100 nm) has
+attracted extensive attentions due to their unique and superior
+properties, such as improved mechanical properties [1], superplas-
+ticity [2], and irradiation damage tolerance [3]. The techniques that
+have been explored to date include high-pressure process [4,5] ,
+two-step processing technique [6], microwave sintering [7], spark
+plasma sintering (SPS) [8–10] , and ﬂash sintering [11]. All these
+techniques follow the same strategy, which is to suppress grain
+growth during densiﬁcation. While certain success has been
+achieved with these techniques, they have a common drawback
+that is the requirement of starting from nano-sized powders,
+which are hard to process and contain unwanted contaminations
+due to high surface-to-volume ratio. In addition, completely sup-
+pressing the grain growth during sintering is impossible, thus the
+grain size of ceramics obtained by these techniques is always lar-
+ger than the size of starting powders.
+Recently, Chen and co-authors [12] reported that the nanostruc-
+tured Pb(Mg 1/3Nb2/3)O3–PbTiO 3(PMN–PT) ceramic with the grain
+size of 20–100 nm was obtained by spark plasma sintering the
+PMN–PT powder of 1–10 lm, suggesting that spark plasma
+sintering process can lead to signiﬁcant grain reﬁning. Similar
+grain reﬁning was also observed for SPS sintered AlN [13] and
+ZrB 2[14] ceramic, as well as Cu [15,16] . These results suggest apossible new processing strategy for synthesizing nanostructured
+ceramics – to make nanostructured ceramics by grain reﬁning in
+SPS. This could eliminate all aforementioned drawbacks associated
+with nanoparticles. However, such reﬁning has not been observed
+in many other previous SPS researches by starting with
+sub-micrometer or nanometer sized alumina particles [17–25] .
+Here, we try to get a better understanding of the process by
+studying the effect of starting particle size and temperature
+on the reﬁning effect. It is found that the grain reﬁning only
+occurred when the size of the starting powder is larger than a
+certain value.
+2. Experiments
+Commercially available Al 2O3powders of 1 and 3 lm (Buehler, Ltd., Lake Bluff,
+IL, USA) were used as starting materials. The as-received powders were sinteredusing an SPS apparatus (DR. SINTER 1030, Sumitomo Coal Mining, Kanagawa, Japan)
+in a vacuum of 6 Pa without any additives. The powders were ﬁrst packed into a
+cylindrical graphite die with an inner diameter of 20 mm. The die ﬁlled with thepowders was then placed in the SPS and heated via a pulsed direct current (d.c.)in a temperature control mode. The pulsed d.c. schedule consists of twelve pulseswith a duration of 3.3 ms each, followed by two periods (6.6 ms) of zero current.The samples were heated to different temperatures and held at that temperaturefor 2 min at a heating rate of 150 /C176C/min, followed by cooling down to room tem-
+perature at a cooling rate of 60 /C176C /min. A uniaxial pressure of 50 MPa was applied
+during the sintering.
+The density of the obtained samples was measured using Archimedes’ principle.
+The morphologies of the starting powders were observed using scanning electronmicroscopy (SEM, model HITACHI S3500, Tokyo, Japan) and transmission electronmicroscopy (TEM, model JEOL 1011, Tokyo, Japan). The microstructures of resultantAl
+2O3ceramics were characterized by TEM. The grain sizes were obtained from the
+linear intercept length of the grains on the TEM images.
+http://dx.doi.org/10.1016/j.jallcom.2014.10.113
+0925-8388/Published by Elsevier B.V.⇑Corresponding author. Tel.: +1 (407)823 1009; fax: +1 (407)882 1462.
+E-mail address: linan.an@ucf.edu (L. An).Journal of Alloys and Compounds 622 (2015) 596–600
+Contents lists available at ScienceDirect
+Journal of Alloys and Compounds
+journal homepag e: www.elsevier.c om/locate/jalcom
+
+3. Results
+Fig. 1 a is a typical SEM image of the 3 lm powder, which exhib-
+its a relatively wide particle size distribution with the average size
+/C243lm. A low-magniﬁcation TEM image ( Fig. 1 b) of the single par-
+ticle reveals that each of these particles is a single crystal, which is
+conﬁrmed by selected area electron diffraction (SAED) pattern (the
+inset in Fig. 1 b) by showing that the patterns obtained from differ-
+ent areas of the same particle are identical. Fig. 1 c is a SEM image
+of the 1 lm powder, which has a large amount of particle size
+smaller than 1 lm. TEM observation ( Fig. 1 d) indicates that an
+individual particle of the powder is not single crystal, rather an
+aggregation of multiple small particles with an average size
+/C24300 nm. SAED analysis (the inset in Fig. 1 d) obtained from these
+small particles suggests that they are single crystals. Consequently,
+the size of the starting powders can be considered to be 3 lm and
+300 nm (although we still referred this as 1 lm powder in the rest
+of this paper), respectively.
+The powders were sintered at two temperatures: 1200 and
+1300 /C176C. The density of the resultant ceramics were measured
+and listed in Table 1 . It is clear that the 1 lm powder has much bet-
+ter sinterability than the 3 lm one, evidenced by that the density
+of the ceramics made of the 1 lm particle is always higher than
+that of the ceramics made of the 3 lm particle at the same sinter-
+ing temperature. The relative density of the samples sintered at
+1200 /C176C is 90% and 88% for 1 lm and 3 lm particles, respectively,
+indicating they are not well sintered and there are still a large
+amount of pores within the ceramics. On the other hand, the sam-
+ple made of the 1 lm at 1300 /C176C exhibits almost fully dense; while
+the sample made of the 3 lm at the temperature has only 89% of its
+theoretical density.
+The microstructure of the sintered ceramics was then examined
+using TEM. Fig. 2 a and b are typical TEM images obtained from the
+samples made of the 3 lm powder at 1200 and 1300 /C176C, respec-
+tively. The images obtained from the different area are similar to
+each other, indicating the uniformity of the microstructures in bothceramics. The grain sizes measured from these TEM images, which
+at least covered 50 grains, are summarized in Fig. 2 c and d for 1200
+and 1300 /C176C samples, respectively. The grains for the sample
+obtained at 1200 /C176C are distributed between 80 and 200 nm with
+an average about 120 nm; while for the sample obtained at
+1300 /C176C, the grains range between 400 and 1200 nm with an
+average grain size about 700 nm. The cells or subgrains bounded
+by dislocation structures were apparent in Fig. 2 a and b. It is clearly
+indicated that regardless sintering temperatures, the ﬁnal grain
+sizes in these ceramics are much smaller than that of the starting
+powder, revealing a signiﬁcant grain reﬁning effect. The reﬁning
+effect decreases with increasing sintering temperature, suggestingthe grain size is controlled by two competitive processes: grain
+reﬁning and grain growth.
+The microstructure of the ceramics obtained from the 1 lm
+starting powder was also analyzed using TEM ( Fig. 3 ). The grain
+size measurements ( Fig. 3 c and d) reveal that the grains in
+1200 /C176C sample varied from 100 to 500 nm with an average grain
+size about 300 nm; while the grains in 1300 /C176C sample ranged
+between 1.2 and 4 lm with an average grain size about 2.2 lm.
+It is very interesting to notice that in both cases, we do not
+see the clear grain reﬁning effect as we saw in 3 lm samples,
+suggesting the effect of starting particle size on the grain reﬁning
+process. This likely the reason why the grain reﬁning has not been
+noticed in previous studies [17–25] .
+Fig. 1. (a) The morphology and (b) low-magniﬁcation TEM image with SAED pattern of single particle from starting Al 2O3powders of 3 lm; (c) the morphology and (d) low-
+magniﬁcation TEM image with SAED pattern of single particle from starting Al 2O3powders of 1 lm.Table 1
+Relative density and grain size of SPS Al 2O3.
+Starting particlesizeSintering
+temperature ( /C176C)Relative
+density (%)Grain
+size
+3
+lm 1200 88 110 nm
+1300 89 700 nm
+1lm 1200 90 300 nm
+1300 /C24100 2.2 lmJ. Liu et al. / Journal of Alloys and Compounds 622 (2015) 596–600 597
+4. Discussion
+Our experimental results indicate that the ﬁnal grain size in the
+SPS sintered Al 2O3ceramics strongly depends on both starting par-
+ticle size and sintering temperatures. The larger starting particle
+can lead to a signiﬁcant grain reﬁning, while the smaller particles
+cannot. Such a grain reﬁning could lead to a new strategy for
+making nanostructured ceramics, which is fundamentally different
+from the previous ones.
+In our previous studies of sintering PMN–PT ceramic by SPS
+[12], the grain reﬁning effect was also observed. Such an effectwas proposed to be due to the thermo-mechanical fatigue process,
+which can be brieﬂy stated as follows: During SPS process, the
+dielectric breakdown between two neighboring particles, which
+is associated with the sparking, can momentarily release a large
+amount of electrons that have accumulated on the surface of the
+particles before the breakdown. This forms a very high local cur-
+rent within the particles. Such a high current generates the Lorentz
+force and thermal stresses due to Joule heating [26,27] . These force
+and stresses can cause a strain and deform the material when they
+reach the yield and/or fracture strength of the material ( Fig. 4 ).
+When subjected to a pulsed electric ﬁeld, both the Lorentz force
+Fig. 2. A TEM image of the ceramic obtained from the 3 lm powder at (a) 1200 /C176C, (b) 1300 /C176C; and grain size distribution of the ceramic at (c) 1200 /C176C, (d) 1300 /C176C.
+Fig. 3. A TEM image of the ceramic obtained from the 1 lm powder at (a) 1200 /C176C, (b) 1300 /C176C; and grain size distribution of the ceramic at (c) 1200 /C176C, (d) 1300 /C176C.598 J. Liu et al. / Journal of Alloys and Compounds 622 (2015) 596–600
+and thermal stresses are time-dependent, leading to a fatigue
+deformation within the material. It may also account for the reﬁn-
+ing effect in sintering alumina by SPS.
+Although Tamburini et al. [28] and Hulbert et al. [29] suggested
+that plasma/sparks are unlikely occurred during SPS sintering for
+low conductive ceramics, Marder et al. [30] and Zhang et al. [16]
+showed convincing evidences for the existence of plasma during
+SPS of ceramics recently. Moreover, the dielectric breakdown
+between the surface oxides of Ni nanoparticles had been demon-
+strated via in-situ transmission electron microscopy [31,32] .
+Hence, the thermo-mechanical fatigue process proposed in Ref.
+[12] likely exists in micrometer-sized alumina, which arising from
+the Lorentz force and thermal stresses due to Joule heating.
+The sintered specimens, showed in Fig. 2 a and b, have the
+appearance of cells or subgrains bounded by dislocation structures.Generally, the dislocations can be generated at higher tempera-
+tures through dislocation emission from grain boundaries. As pro-
+posed by Narayan [33,34] , the defects and selective joule heating of
+dislocations enhances their mobility and reduces the ﬂow stress in
+ceramics with the applied ﬁeld during SPS. It is likely the rear-
+rangement of dislocations process with plastic deformation effec-
+tively breaks the large alumina particles during SPS sintering
+through the thermo-mechanical fatigue process [34]. Additionally,
+the existed defects in micro-meter sized alumina may amplify the
+thermo-mechanical fatigue process. It may be the reason that small
+particles showed little grain reﬁning effect because of fewer
+defects in smaller particles. Such an explanation for the grain
+reﬁning is still an arguable assumption, which needs more future
+work to be veriﬁed.
+Here we would like to make a further comment on the effect of
+sintering temperature on the grain reﬁning. In order for the struc-
+tural reﬁning to occur, the thermal stresses needs to be higher than
+the ﬂow stresses of the material. It is known that the mechanical
+strength of ceramic materials decreases signiﬁcantly with increas-
+ing temperature when the temperature is higher than a certain
+value [35], as well as the ﬁeld reduced the ﬂow stress of Al 2O3
+[36–38] . That is to say, in order to obtain reﬁned structure, theSPS must be carried out above a critical temperature for a given
+materials. However, if the temperature is too high, grain growth will
+dominate the process. On the other hand, sintering time is related to
+the number of ‘‘fatigue’’ cycle. Increasing sintering time increases
+‘‘fatigue’’ cycles, leading to smaller grains; while long sintering time
+can also help grain growth. Thereby, in order to obtain ﬁne-struc-
+tured dense ceramics, sintering temperature and time need to be
+optimized.
+5. Summary
+In this study, we investigated the effect of starting particle size
+on the grain reﬁning in spark plasma sintering. We carried out an
+experimental study using Al 2O3powders of 1 and 3 lm as starting
+materials, which were sintered at 1200 and 1300 /C176C. The
+experiments indicated that the grain reﬁning only happened in
+the starting powder of 3 lm. The current results also suggested
+that the ﬁnal grain size may be a strong function of sintering
+temperature, which leads to grain growth. Therefore, in order to
+obtain ﬁne-structured ceramics, both sintering temperature and
+sintering time need to be optimized.
+Acknowledgements
+This work was ﬁnancially supported by the National Scientiﬁc
+Foundation of US (CMMI 0800086 & 0800018), Chinese Nature
+Science Foundation (Grant No. 51402237), China Scholarship
+Council (Grant No. 2008629106), State Key Laboratory of
+Solidiﬁcation Processing (Grant No. 82-TZ-2013) and the ‘‘111’’
+Project (B08040).
+References
+[1]P.K. Liaw, Advanced materials II: ultraﬁne-grained materials, JOM 53 (2001)
+30.
+[2]F. Wakai, A superplastic covalent crystal composite, Nature 344 (1990) 421–
+423.
+[3]S.J. Zinkle, Advanced materials for fusion technology, Fusion Eng. Des. 74
+(2005) 31–40 .
+[4]H. Gleiter, Nanocrystalline materials, Prog. Mater. Sci. 33 (1989) 223–315 .
+[5]C. Liao, Y. Chen, B.H. Kear, W.E. Mayo, High pressure/low temperature sintering
+of nanocrystalline alumina, Nanostruct. Mater. 10 (1998) 1063–1079 .
+[6]I.W. Chen, X. Wang, Sintering dense nanocrystalline ceramics without ﬁnal-
+stage grain growth, Nature 404 (2000) 168–171 .
+[7]M.A. Janney, C.L. Clahoun, H.D. Kimrey, Microwave sintering of solid oxide fuel
+cell materials: 1. Zirconi-8 Mol% Yttria, J. Am. Ceram. Soc. 75 (1992) 341–346 .
+[8]Z.A. Munir, U. Anselmi-Tamburini, M. Ohyanagi, The effect of electric ﬁeld and
+pressure on the synthesis and consolidation of materials: a review of the spark
+plasma sintering method, J. Mater. Sci. 41 (2006) 763–777 .
+[9]Z.A. Munirw, D.V. Quach, M. Ohyanagi, Electric current activation of sintering:
+a review of the pulsed electric current sintering process, J. Am. Ceram. Soc. 94
+(2011) 1–19 .
+[10] O. Guillon, J. Gonzalez-Julian, B. Dargatz, T. Kessel, G. Schierning, Jan Rathel, M.
+Herrmann, Field-assisted sintering technology/spark plasma sintering:mechanisms, materials, and technology developments, Adv. Eng. Mater. 16
+(2014) 830–849
+.
+[11] D. Yang, R. Raj, H. Conrad, Enhanced sintering rate of zirconia (3Y-TZP) through
+the effect of a weak dc electric ﬁeld on grain growth, J. Am. Ceram. Soc. 93
+(2010) 2935–2937 .
+[12] K. Chen, X. Zhang, H. Wang, L. Zhang, J. Zhu, F. Yang, L. An, Making
+nanostructured ceramics from micrometer-sized powders via grain reﬁningduring SPS sintering, J. Am. Ceram. Soc. 91 (2008) 2475–2480
+.
+[13] L. Qiao, H. Zhou, C. Li, Microstructure and thermal conductivity of spark
+plasma sintering AlN ceramics, Mater. Sci. Eng. B 99 (2003) 102–105 .
+[14] H.L. Wang, C.A. Wang, X.F. Yao, D.N. Fang, Processing and mechanical
+properties of zirconium diboride-based ceramics prepared by spark plasmasintering, J. Am. Ceram. Soc. 90 (2007) 1992–1997
+.
+[15] Z. Zhang, F. Wang, L. Wang, S. Li, S. Osamu, Sintering mechanism of large-scale
+ultraﬁne-grained copper prepared by SPS method, Mater. Lett. 62 (2008)
+3987–3990 .
+[16] Z. Zhang, Z. Liu, J. Lu, X. Shen, F. Wang, Y. Wang, The sintering mechanism in
+spark plasma sintering – proof of the occurrence of spark discharge, Scripta
+Mater. 81 (2014) 56–59 .
+[17] Z. Shen, M. Johnsson, Z. Zhao, M. Nygren, Spark plasma sintering of alumina, J.
+Am. Ceram. Soc. 85 (2002) 1921–1927 .
+Fig. 4. A SEM image of the typical fractured particle after SPS 3 lm powder at
+1200 /C176C.J. Liu et al. / Journal of Alloys and Compounds 622 (2015) 596–600 599
+[18] G. Bernard-Granger, C. Guizard, Densiﬁcation mechanism involved during
+spark plasma sintering of a codoped a-alumina material: Part I. Formal
+sintering analysis, J. Mater. Res. 24 (2009) 179–186 .
+[19] K.M. Reddy, N. Kumar, B. Basu, Inhibition of grain growth during the ﬁnal stage
+of multi-stage spark plasma sintering of oxide ceramics, Scripta Mater. 63
+(2010) 585–588 .
+[20] C. Wang, X. Wang, Z. Zhao, Microstructure homogeneity control in spark
+plasma sintering of Al 2O3ceramics, J. Eur. Ceram. Soc. 31 (2011) 231–235 .
+[21] J.G. Santanach, A. Weibel, C. Estournes, Q. Yang, Ch. Laurent, A. Peigney, Spark
+plasma sintering of alumina: study of parameters, formal sintering analysis
+and hypotheses on the mechanism(s), involved in densiﬁcation and graingrowth, Acta Mater. 59 (2011) 1400–1408
+.
+[22] Y. Aman, V. Garnier, E. Djurado, Spark plasma sintering kinetics of pure a-
+alumina, J. Am. Ceram. Soc. 94 (2011) 2825–2833 .
+[23] E.A. Olevsky, W.L. Bradbury, C.D. Haines, D.G. Martin, D. Kapoor, Fundamental
+aspects of spark plasma sintering: I. Experimental analysis of scalability, J. Am.
+Ceram. Soc. 95 (2012) 2406–2413 .
+[24] L. Liu, Z. Hou, B. Zhang, F. Ye, Z. Zhang, Y. Zhou, A new heating route of spark
+plasma sintering and its effect on alumina ceramic densiﬁcation, Mater. Sci.
+Eng. A 559 (2013) 462–466 .
+[25] D. Chakravarty, A.H. Chokshi, Direct characterizing of densiﬁcation
+mechanisms during spark plasma sintering, J. Am. Ceram. Soc. 97 (2014)
+765–771 .
+[26] F. Yang, L. An, Stress analysis of the ﬁeld-assisted sintering: electrothermal
+mechanical interaction, Int. J. Appl. Electromag. Mech. 32 (2010) 125–132 .
+[27] F. Yang, W. Song, Morphological instability of a stressed elastic conducting
+cylinder – effect of magnetomechanical interaction, Int. J. Appl. Electromag.
+Mech. 27 (2008) 9–24 .[28] U. Anselmi-Tamburini, S. Gennari, J.E. Garay, Z.A. Munir, Fundamental
+investigations on the spark plasma sintering/synthesis process: II. Modeling
+of current and temperature distributions, Mater. Sci. Eng. A 394 (2005) 139–
+148.
+[29] D.M. Hulbert, A. Anders, J. Andersson, E.J. Lavernia, A.K. Mukherjee, A
+discussion on the absence of plasma in spark plasma sintering, ScriptaMater. 60 (2009) 835–838
+.
+[30] R. Marder, C. Estournès, G. Chevallier, R. Chaim, Plasma in spark plasma
+sintering of ceramic particle compacts, Scripta Mater. 82 (2014) 57–60 .
+[31] C.S. Bonifacio, T.B. Holland, K. van Benthem, Evidence of surface cleaning
+during electric ﬁeld assisted sintering, Scripta Mater. 69 (2013) 769–772 .
+[32] C.S. Bonifacio, T.B. Holland, K. van Benthem, Time-dependent dielectric
+breakdown of surface oxides during electric-ﬁeld-assisted sintering, Acta
+Mater. 63 (2014) 140–149 .
+[33] J. Narayan, Field-assisted selective-melt sintering: a novel approach to high-
+density ceramics, MRS Commun. 3 (2013) 139–143 .
+[34] J. Narayan, A new mechanism for ﬁeld-assisted processing and ﬂash sintering
+of materials, Scripta Mater. 69 (2013) 107–111 .
+[35] D.W. Richerson, Modern Ceramic Engineering: Properties, Processing, and Use
+in Design, second ed., Marcel Dekker Inc., New York, 1992. pp. 185–187 .
+[36] D. Yang, H. Conrad, Plastic deformation of ﬁne-grained Al 2O3in the presence of
+an electric ﬁeld, Scripta Mater. 41 (1999) 397–401 .
+[37] H. Conrad, Space charge and the dependence of the ﬂow stress of ceramics on
+an applied electric ﬁeld, Scripta Mater. 44 (2001) 311–316 .
+[38] H. Conrad, D. Yang, Inﬂuence of an applied dc electric ﬁeld on the plastic
+deformation kinetics of oxide ceramics, Philos. Mag. 90 (2010) 1141–1157 .600 J. Liu et al. / Journal of Alloys and Compounds 622 (2015) 596–600

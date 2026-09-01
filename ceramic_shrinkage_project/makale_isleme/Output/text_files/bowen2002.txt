@@ -1,0 +1,349 @@
+From powders to sintered pieces: forming, transformations and sintering of
+nanostructured ceramic oxides
+Paul Bowena,*, Claude Carryb
+aLaboratoire de Technologie des Poudres (LTP), De ´partement des Mate ´riaux, Ecole Polytechnique Fe ´de´rale de Lausanne (EPFL),
+CH 1015 Lausanne, Switzerland
+bLaboratoire de Thermodynamique et de Physico-Chimie Me ´tallurgiques (LTPCM), UMR 5614 CNRS-INPG/UJF, ENSEEG B.P . 75 Domaine Universitaire,
+38402 Saint Martin d’He `res Cedex, France
+Abstract
+The quest to produce fully dense nanostructured ceramics has received much attention over the past 10 years. This short review highlights
+some of the progress made and indicates some of the avenues where further research should prove fruitful. The review concentrates mainly
+on the attempts to produce nanograined dense ceramics from transition aluminas, where the phase transformation into the thermodynamically
+stable crystallographic alpha alumina just above 1000 jC plays an important role. The review also restricts itself to traditional low pressure
+room temperature forming methods and sintering cycles without any applied stress. Highlights for other systems such as yttria and zirconia
+where dense nanograined ceramics have been successfully produced will also be described and discussed.
+D2002 Elsevier Science B.V. All rights reserved.
+Keywords: Nanostructure; Transition aluminas; Sintering; Forming; Ceramics; Dopants
+1. Introduction
+Over the past 15 years, nanocrystalline oxide powders of
+high purity have become available from a variety of syn-thesis routes, (e.g. precipitation, via the gas phase, sol–gel,and hydrothermal methods). Nanostructured materials andcomposites have ultrafine characteristic length scales below100 nm [1,2]; during the last 10 years, a great deal of
+research has been made on such materials because of thepromise of new and interesting properties (mechanical,
+optical, magnetic and electronic). These new properties are
+linked to the high density of grain boundaries and interfacesthat result from their nanoscaled structure. The processingof nanostructured powders to produce dense pieces retainingthe nanometric microstructure ( < 100 nm) by traditionalforming techniques followed by pressureless sintering hasnot proven easy. The task has to take into account phenom-ena and mechanisms specific to their nanosized character
+which are not always favourable for the production of the
+desired final characteristics. There have been three mainapproaches to try and counter the grain growth associatedwith densification to provide final microstructures in thenanometre regime. The first is the application of hot-press-
+ing or sintering forging techniques. The second is the
+addition of dopants to modify diffusion processes, grain
+boundary migration and hence grain growth. The third,particularly for powders in a metastable crystallographicphase (e.g. alpha alumina in transition aluminas) is to useseeds of the final phase. The first approach, albeit interestingto explore nanostructure properties is not very favourablefor most industrial applications. The second, understandingthe effects of dopants along with the processing of such fine
+powders is the approach which has been the main focus of
+authors over recent years. The third approach presents adisadvantage: being able to find or produce the number, sizeand quality of seeds necessary to control the final micro-structure. More recently researchers have also been lookingat the use of very fine ( < 20 nm) very pure powders, linkedwith modifications of sintering cycles and sintering atmos-pheres to try and limit final stage grain growth. The aims of
+this short review are to summarise these different aspects
+and give an outlook for the production of nanostructuredceramic oxides using powder technology without the appli-cation of high stresses during the forming or sintering steps.The majority of the examples cited will concentrate oninvestigations related to alumina nanopowders with a briefdescription of other oxide systems.
+0032-5910/02/$ - see front matter D2002 Elsevier Science B.V. All rights reserved.
+PII: S 0032-5910(02)00183-3*Corresponding author.www.elsevier.com/locate/powtecPowder Technology 128 (2002) 248–255
+
+2. Forming
+Nanometre sized ceramic oxide powders are often heav-
+ily agglomerated and forming by dry pressing (uniaxially or
+isostatically) leads to green body microstructures with twotypes of pores; inter-agglomerate pores (microns) whichcoexist with smaller intercrystallite pores (nanometric)within the agglomerate itself (Fig. 1) . During the sintering
+step, the elimination of the inter-agglomerate pores needhigh temperatures that also encourages grain growth, whichis incompatible with the aim of keeping the sintered grain
+size in the nanometre regime [3]. Consequently, much effort
+has been made to synthesise powders without aggregates oragglomerates or to use synthesis-forming methods whichavoid aggregate formation such as sol–gel routes.
+Sol–gel synthesis often leads to low density compacts
+with nanosized primary particles. Sintering of sol–gelproducts can be carried out at very low temperatures (e.g.1200jC for alumina). However, rapid densification rates
+and high shrinkage make it difficult to produce large
+monolithic pieces of near full density without cracking[4,5] . These difficulties often limit the use of sol–gel
+methods to the production of small dense fragments ofmillimetre dimensions or for thin film applications.
+Forming methods for very fine powders have been
+oriented for some years towards colloidal processing toreduce or eliminate agglomerates [6–9] . The dispersion
+and de-agglomeration of nanosized powders for such pro-
+cesses as slip casting has been shown to be a viable route[10,11] . The colloidal processing approach can provide
+green bodies with homogeneous microstructures at thenanometre scale with respect to both particle size and poresize. The results shown in Fig. 2 are for a commercial
+gamma alumina (100 m
+2/g), which after a mild attrition
+milling step, shows a particle size distribution with 46% of
+the particles < 100 nm. The resulting slip cast green body
+shows an average pore size of 16 nm [10].
+Colloidal processing methods can produce pieces with
+green densities as good as or superior to those produced bydry pressing method for micron-sized powders. For nano-
+Fig. 1. Schematic illustration of primary particles (nanocrystallites), an agglomerate and packing of agglomerates.
+Fig. 2. (a) Particle size distribution of gamma alumina after 1 h attrition
+milling (b) resulting pore size distribution for slip cast green body of milled
+gamma alumina [10].P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 249
+sized powders, lower green densities (between 30% and
+45%) are often produced as a certain degree of powderagglomeration remains even after attrition milling [11].
+Nevertheless, direct forming from powder dispersions
+avoiding the drying step eliminate many of the agglomer-ation problems inevitably encountered when drying pow-ders. For a commercial undoped gamma alumina, it hasbeen demonstrated that after de-agglomeration by wetattrition milling followed by slip casting and sintering, highdensity samples (99%) of centimetre dimensions can beproduced [10,11] . The attrition milling step does not induce
+any transformation to the alpha phase, i.e. does not produce
+an observable seeding effect. Fig. 3 shows micrographs of
+two such sintered samples from two different gammaaluminas (a) high purity (>99.99%) and (b) medium purity(99.6%). The samples were sintered in air with a heating rateof 10 jC/min to 1600 jC with no isothermal hold at the
+maximum temperature and cooling at 30 jC/min. Although
+high densities have been achieved with this light attrition
+milling step, the final grain sizes are much greater than 1 Am
+for the high purity powder and around 400 nm for the
+medium purity powder. To reduce the final sintered grain
+size further, the addition of doping elements are probablyneeded as discussed below. Dry forming of powders pro-duced by gas phase methods can also give very good results[8]. The availability of such powders is still limited and they
+are expensive when compared to the above aluminas.
+3. Thermal treatment and sintering
+3.1. Powders in a metastable crystallographic phase
+Many nanosized oxide powders are found in a metastable
+crystallographic form as synthesised. Examples are anatasefor TiO
+2[12] and the various transition aluminas for Al 2O3
+[13,14] . This seems to be particularly true when the stable
+phases are close-packed structures as found for the rutile for
+TiO 2or corundum for Al 2O3. On thermal treatment, the
+metastable phases transform into the stable phase which is
+Fig. 3. SEM micrographs of fracture surfaces of dense alumina ceramics
+produced by slip casting attrition milled gamma aluminas (a) high purity
+(>99.99%), density (98.7%) (b) medium purity (99.6%) density (99.1%).
+Fig. 4. SEM micrographs of a gamma alumina (a) before transformationand (b) just after transformation into the alpha phase (10 jC/min in air,
+interrupted at 1180 jC, cooling 30 jC/min).P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 250
+often accompanied with a rapid increase in the grain size
+[13,15,16,24] ; for Al 2O3the crystallite or grain size in-
+creases from around 20 nm in gamma phase to between 70
+and 150 nm once transformed into the alpha phase. This is
+illustrated in Fig. 4 where micrographs of a low purity
+gamma alumina slip cast sample are shown after binderburnout (600 jC)(Fig. 4(a)) and after transformation into
+the alpha phase (Fig. 4(b)) , sintering cycle (10 jC/min in air,
+interrupted at 1180 jC, cooling 30 jC/min).
+This type of phase transition seems to be controlled by
+nucleation–growth mechanisms. The observed transforma-
+tion temperature of such a phase transition is strongly
+influenced by several experimental parameters: heating rate,green density and level of seeding with the stable phase[3,17–19] . This is illustrated for gamma alumina compacts
+for different heating rates (Fig. 5(a)) and different seeding
+levels (Fig. 5(b)) . The densification curves in Fig. 5 are
+dynamic experiments and the change in the observedtemperature of transformation is a kinetic effect as opposed
+to a change in the thermodynamic state. The thermodynamic
+transition temperature is fixed when surface effects can be
+neglected and will not change for the different heating ratesexample. A possible change of the thermodynamic temper-
+ature for nanosized powders could be brought about by a
+reduction in the primary particle radius but there is nosignificant change in the primary particle size for thesamples that were presented in Fig. 5 . The influence of
+the number of seeds per unit volume acting as a nucleationsite for the phase transformation again influences thekinetics of the phase transformation (Fig. 5(b)) . In order
+to produce fully dense nanograined ceramics, these phase
+transitions and microstructural evolutions need to be under-
+Fig. 5. Apparent transformation temperatures and densification rates for
+gamma alumina compacts. Influence of (a) heating rate for a sample
+containing 0.5% alpha alumina (b) level of seeding with alpha alumina
+(constant heating rate of 1 jC/min) [3].
+Fig. 6. Relative density changes for gamma alumina to alpha alumina phase
+transition measured from dilatometry experiments as a function of (a) greendensity for three powders and two different heating rates (open symbols 1jC/min, filled symbols 10 jC/min) and (b) as a function of heating rate for
+a gamma alumina with 0.5% alpha phase [3].P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 251
+stood and controlled. For these metastable nanopowders,
+there have been three approaches to try and overcome thedifficulties of controlling the grain size during and after the
+phase transition.
+Firstly, there are the hot forming methods such as hot-
+pressing [20–22] or sinter-forging [23] which lead to
+densification at low temperatures and at the same time limitthe grain growth substantially. Such methods which applyforces during the sintering step, although very successful,have a limited application at an industrial level.
+A second approach has been developed using seeds of
+the stable phase (i.e. alpha grains) for the transition aluminas
+or precursor gels [4,5] . This controls the transformation and
+number of nuclei per unit volume, producing dense materi-als with grain sizes of a few hundred nanometres at temper-atures as low as 1200 jC for alumina. Fig. 5(b) illustrates
+how the rate of densification is significantly enhanced in thealpha phase when up to 6% of the alpha phase is present ingamma alumina compacts. Despite this success, the problem
+of producing small well-dispersed seeds at a reasonable
+cost, as well as the inherent problems linked to the drying ofgel precursors often limits the use of the approach.
+The third method, also of key importance for micron-
+sized microstructures, is the use of dopants to influence boththe phase transformation and to limit grain growth [25–32] .
+The relatively open crystallographic structures of the meta-stable phases are more likely to be able to incorporate higher
+levels of dopants without the formation of unwanted sec-
+ondary phases than the stable closed packed structures.Once transformed into the stable phase, the dopants aretherefore forced towards grain boundaries or particle surfacebecause of the low solubility. The segregation phenomenawill greatly influence the microstructural evolution associ-ated with these phase transformations.
+Recent studies on gamma alumina powder compacts
+have shown that the densification observed during the phase
+transition into alpha alumina increases as the green densitydecreases (Fig. 6(a)) , the level of seeding increases and theheating rate increases (Fig. 6(b)) [3] . These levels of
+densification are much higher than what would be expectedfrom the difference in density between the metastable and
+stable crystallographic phases. The relative density change,
+Dq/qexpected for the gamma (3.41 g/cm
+3) to alpha (3.897
+g/cm3) transition is 17%. In all but two cases, this is
+enhanced and may be explained by mechanisms of rear-rangement and coalescence (Fig. 7) [3,33–35] . No discern-
+able densification has been observed for gamma aluminabefore transformation into the alpha phase. This suggeststhat once diffusion processes become active enough for
+densification of gamma alumina, the transformation into
+alpha is already energetically possible and favoured. Controlof these various mechanisms seems to be an essential step ifone wants to obtain dense nanograined materials by thesintering of powder compacts.
+3.2. Powders in a stable crystallographic phase
+Some nanosized powders, such as cerium and yttrium
+oxides, are already synthesised in the stable crystallographicphase. The crystallographic structures of the stable phasesare more open than those of corundum and rutile and onefinds that the sintering behaviour is somewhat differentwithout the complications of a phase transition. Chen andWang [40] have recently demonstrated that fully dense
+nanograined yttria ceramics can be formed using a two-step
+sintering treatment which limits grain growth in the final
+stages of densification . The first stage is a densification toaround 75% density and then lowering the temperature by100–150 jC in the second step whereby densification is
+completed without further grain growth. The authorsexplain the final densification without grain growth by thereduction of the grain boundary migration kinetics withrespect to grain boundary diffusion. Most of the grain
+growth takes place in the first stage and gives grains
+between five and ten times the original powder primaryparticle size.
+Fig. 7. Schematic representation of rearrangement and coalescence mechanisms responsible for high relative density changes during gamma to alpha t ransition
+seen in Fig. 6 .P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 252
+Srdic et al. [41,42] have also produced fully dense
+nanograined ceramics with pure zirconia powders. Theyalso found that modifying the sintering parameters—sinter-
+ing using a vacuum atmosphere rather than air—was neces-
+sary to limit grain growth and keep the final grain sizebelow 100 nm. They explain the vacuum effect as keepingthe high interfacial surface areas ‘‘clean’’ during the syn-thesis and thus inducing a positive sintering pressure due tothe removal of air and other adsorbents from the pores. Alsothey assume an enhanced diffusivity due to increased oxy-gen vacancies created in the reducing environment of a
+vacuum at high temperatures. This approach gave fully
+dense zirconia compacts after sintering at 1000 jC for 1 h
+under vacuum with final grain sizes around 60 nm. Anotherfactor that seems to be playing a decisive role is the use ofvery fine 5–10 nm powders with little agglomeration,produced from vapour phase methods [41]. The finest grain
+size achieved with both of these approaches were, however,achieved with dopants which modify the relative kinetics of
+grain growth and grain boundary migration as discussed
+below.
+4. Doping elements
+The effect of doping elements on the phase transforma-
+tion of metastable phases such as the transition aluminas
+[25] has been investigated for many years, generally in the
+context of their application as catalyst supports. Withrespect to the effect of dopants for dense ceramics similareffects have been monitored during constant heating ratesintering experiments. For alumina, dopants such as Ti [36]
+or Mg [28] (up to levels of 5000 ppm Ti/Al or Mg/Al) do
+not significantly modify the phase transition temperature.Whereas elements such as Y or Zr [27] delay the trans-
+formation by more than 50 K at levels of 2000 ppm or
+higher (Fig. 8) .
+For oxides such as the aluminas and titania, the stable
+phases have low solubility limits for the dopant elements.This leads to segregation phenomena at the grain bounda-ries. For a given total level of dopant the degree ofsegregation at grain boundaries will increase as the grainsize increases until a level where the onset of precipitation
+of secondary phases rich in the dopant element is triggered
+at the grain boundaries [27,37,38] . For nanosized materials
+the level of dopants which do not induce the precipitation ofsecondary phases will be higher and higher as the micro-structure targeted becomes finer and finer. This transitionbetween microstructural segregation and precipitation canbe accompanied by a temporary densification rate increaseas observed for aluminas doped with yttrium [39]. Similar
+behaviour linked to this segregation–precipitation phenom-
+enon has also been observed for alumina doped with titania[36]. Analogous effects with other dopants such as Mg and
+Zr have not been clearly demonstrated. Such effects mayhave been masked by problems of heavily agglomeratedpowders, the level of dopants or the manner in which the
+powders were doped [27,28] . Powders can be doped during
+powder synthesis or once transformed to the gamma alu-mina phase.
+For oxides that are produced in a nanocrystalline form in
+more open stable crystallographic structures, such as ceria
+and yttria, the limits of solubility for dopants are much
+higher in these cation-deficient structures. The lack of aphase transition and lower risk of precipitation of secondaryphases should facilitate the interpretation of the effects ofvarious dopants in these systems as evoked and investigatedby Chen and Chen [34,35] . We have already seen in the
+previous sections that fully dense nanograined structurescould be produced for yttria and zirconia systems with the
+correct sintering atmosphere and heating schemes [40,41] .
+The finest grains in both these systems were in fact achievedusing dopants, Mg in the case of yttria [40] and Al in the
+case of zirconia [42].
+The level of dopant needed to influence grain boundary
+migration without the formation of a precipitate has beenrecently documented for several systems [43]. MgO in the
+sintering of alpha alumina reduces grain boundary mobility
+by a factor of 25 for dopant levels of 300 ppm. To achieve
+the same concentration of MgO at the grain boundaries in a50 nm microstructure, a dopant level of 7000 ppm would benecessary. The effect of the dopants to help tune the relativeimportance of grain boundary mobility and grain boundarydiffusion rates warrants further detailed investigation andholds the key for the production of other fully dense nano-grained ceramics.
+Fig. 8. Densification and densification rate curves for yttria-doped gamma
+alumina showing the effect on the gamma to alpha transition and
+densification rate anomalies associated with precipitation of secondary
+phases. (ND—undoped, 6.7 = Y/Al = 670 ppm, 31 = Y/Al = 3100 ppm,heating rate 1 jC/min) [27].P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 253
+5. Sintering mechanisms and modelling
+The sintering models so far proposed for nanocrystalline
+powders are still based on the classical diffusion transport
+mechanisms at grain boundaries or in the bulk, with minormodifications to try and take into account some experimen-tal observations [44]. The main ideas invoked are those of
+rearrangement and coalescence which will be stronglylinked to the state of agglomeration and level of doping[3,34,35] . Since the 1950s, the use of the scaling law
+proposed by Herrings [45] has predicted sintering temper-
+atures for nanosized powders of about 300–400 K lower
+than those of micrometre sized powders. The experimentalresults, although starting to approach these values, are stillhigher than the predicted values which assume that themechanisms involved remain the same. Without going intothe details of the underlying physical chemistry, perhaps theshort diffusion distances and high density of interfacesfound in nanostructured materials bring into play mecha-
+nisms other than diffusion such as interfacial reactions that
+may play a far greater role than expected.
+6. Conclusions
+We have seen in this brief review that there are many
+parameters that influence our quest towards the production
+of dense nanograined ceramics using powder technology.
+The primary particle with its crystallite size and the degreeof agglomeration have a major influence on both thepacking achievable in green bodies, the final sintereddensities and grain sizes. Low agglomeration and fineprimary particle sizes ( < 20 nm) seem to be the key. Theforming methods can also influence the final densities andmicrostructures. Forming of homogeneous green bodies at
+moderate pressures or via colloidal processing avoiding the
+formation of detrimental agglomerates has been demonstra-ted as being another important factor. For nanosized pow-ders which exist in a metastable crystallographic phase, thecontrol of the transformation into the stable phase avoidingan explosive grain growth seems to be the most difficult steptowards fully dense nanograined ceramics. For systemswhere the starting powders exist in a stable crystallographic
+phase, very promising results have been achieved. The two
+factors which seem essential to achieve fully dense nano-grained ceramics are very fine < 20 nm non-agglomeratedpowders and the use of sintering cycles such as a two-stepisothermal method or vacuum sintering atmospheres. Toachieve full densities with final grain sizes < 100 nm with-out grain growth in the final stages of densification, therelative kinetics of grain boundary movement and grain
+growth have to be controlled and tuned. The smallest grain
+sizes achieved used dopants to apparently modify suchfactors. Perhaps even finer microstructures can be producedby adjusting the doping level to the high interfacial areas innanograined materials. This means that sintering cyclesneed to be adapted to the kinetics of the sintering mecha-
+nisms which need to be further researched, understood anddocumented.
+In the near future, the doors will be opened towards a
+much better control of ever finer nanograined ceramics; asmore detailed information on the influence of dopants andtheir role at the interfaces in homogeneous green bodiesproduced with fine powders with low levels of agglomer-ation become available. To achieve this on a more wide-spread scale for other ceramics of great technologicalinterest such as the lead-based perovskites, and barium
+titanates, high-quality, high-purity, ultrafine powders ( < 20
+nm), at reasonable prices, are of primary importance andwill no doubt lead to many new and numerous applicationsfor nanostructured ceramic materials.
+References
+[1] H. Gleiter, Nanostructured materials: basic concepts and microstruc-
+ture, Acta Mater. 48 (2000) 1–29.
+[2] H. Gleiter, Nanocrystalline materials, Prog. Mater. Sci. 33 (1989)
+223–315.
+[3] C. Legros, C. Carry, P. Bowen, H. Hofmann, Sintering of a transition
+alumina: effects of phase transformation, powder characteristics and
+thermal cycle, J. Eur. Ceram. Soc. 19 (1999) 1967–1978.
+[4] M. Kumagai, G. Messing, Enhanced densification of boehmite sol–
+gel by alpha alumina seeding, J. Am. Ceram. Soc. 67 (1985)
+C230–C231.
+[5] G.L. Messing, M. Kumagai, Low-temperature sintering of a-alumina
+seeded boehmite gels, Am. Ceram. Soc. Bull. 73 (10) (1994) 88–91.
+[6] F.F. Lange, Powder processing science and technology for increased
+reliability, J. Am. Ceram. Soc. 72 (1) (1989) 3–15.
+[7] F. Tang, L. Yu, X. Huang, J. Guo, Characterization and distribution of
+polyelectrolyte on stability of nano-zirconia suspensions by Auger
+electron spectroscopy, Nanostruct. Mater. 11 (4) (1999) 441–445.
+[8] H. Ferkel, R.J. Hellmig, Effect of nanopowder deagglomeration on the
+densities of nanocrystalline ceramic green bodies and their sinteringbehavior, Nanostruct. Mater. 11 (5) (1999) 617–622.
+[9] D.-M. Liu, Adsorption, rheology, packing, and sintering of nanosize
+ceramic powders, Ceram. Int. 25 (1999) 107–113.
+[10] P. Bowen, O. Charvin, H. Hofmann, C. Carry, C. Herard, Processing
+of nanosized powders; a bimodal slip casting approach, in: G.L.
+Messing, F.F. Lange, S. Hirano (Eds.), Ceramic Processing Science,Ceram. Trans., vol. 83 (2), The American Ceramic Society, West-erville, OH, USA, 1998, pp. 11–218.
+[11] P. Bowen, M. Staiger, H. Hofmann, C. Carry, Processing effects on the
+sintering behaviour of transition alumina powders, in: R.M. German,G.L. Messing, R.G. Cornwall (Eds.), Sintering Science and Technol-ogies, The Pennsylvania State University, State College, PA, USA,
+2000, pp. 171–176.
+[12] J.L. He ´brard, P. Nortier, M. Pijolat, M. Soustelle, Initial sintering of
+submicrometer titania anatase powder, J. Am. Ceram. Soc. 73 (1990)
+79–84.
+[13] F.W. Dyniys, J.W. Halloran, Alpha alumina formation in alum-derived
+gamma alumina, J. Am. Ceram. Soc. 65 (1982) 442–448.
+[14] I. Levin, D. Brandon, Metastable alumina polymorphs: crystal
+structures and transition sequences, J. Am. Ceram. Soc. 81 (1998)
+1995–2012.
+[15] D.C. Hague, M.J. Mayo, The effect of crytallisation and a phase
+transformation on the grain growth of nanocrystalline titania, Nano-
+struct. Mater. 3 (1993) 61–67.
+[16] X.Z. Ding, X.H. Liu, Correlation between anatase to rutile transfor-P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 254
+mation and grain growth in nanocrystalline titania powders, J. Mater.
+Res. 13 (1998) 2556–2559.
+[17] J.P. Ahn, J.K. Park, H.W. Lee, Effect of compact structures on the
+phase transition, subsequent densification and microstructure evolu-tion during sintering of ultrafine gamma alumina powder, Nanostruct.
+Mater. 11 (1999) 133–140.
+[18] K.N.P. Kumar, K. Keizer, A.J. Burggraaf, T. Okubo, H. Nagamoto, S.
+Morooka, Densification of nanostructured titania assisted by a phasetransformation, Nature 358 (1992) 4851.
+[19] J.P. Ahn, J.K. Park, G. Kim, Effect of compact density on phase
+transition kinetics from anatase to rutile during sintering of ultrafinetitania powder compacts, Nanostruct. Mater. 10 (1998) 1087–1096.
+[20] R.S. Mishra, C.E. Lesher, A.K. Mukherjee, High pressure sintering
+of nanocrystalline gamma-Al
+2O3, J. Am. Ceram. Soc. 79 (1996)
+2989–2992.
+[21] S.C. Liao, Y.J. Chen, B.H. Kear, W.E. Mayo, High pressure/Low
+temperature sintering of nanocrystalline alumina, Nanostruct. Mater.
+10 (1998) 1063–1079.
+[22] S.C. Liao, K.D. Pae, W.E. Mayo, High pressure and low temperature
+sintering of bulk nanocrystalline TiO 2, Mater. Sci. Eng. A204 (1995)
+152–159.
+[23] C.S. Nordahl, G. Messing, Transformation and densification of nano-
+crystalline theta alumina during sinter-forging, J. Am. Ceram. Soc. 79(1996) 3149–3154.
+[24] L.M. Echeverria, Effect of rutile on densification of anatase, Ceramic
+Powder Science III, Ceramic Transactions, vol. 12, The AmericanCeramic Society, Westerville, OH, USA, 1990, pp. 649–658.
+[25] M. Dauzat, M. Pijolat, M. Soustelle, Influence de l’addition de cations
+sur les transformations successives gamma-delta-theta-alpha de l’alu-mine, J. Chim. Phys. 85 (1988) 865–869.
+[26] L.A. Xue, I.W. Chen, Influence of additives on the gamma to alpha
+transformation of alumina, J. Mater. Sci. Lett. 11 (1992) 443–445.
+[27] C. Carry, P. Bowen, F. Herbst, C. Legros, The effect of yttrium and
+zirconium on sintering of a transition alumina, in: R.M. German, G.L.Messing, R.G. Cornwall (Eds.), Sintering Science and Technologies,
+The Pennsylviania State University, State College, PA, USA, 2000,
+pp. 177–182.
+[28] C. Legros, F. Herbst, C. Carry, Influence of magnesia on sintering of
+transition alumina in ‘‘Ceramics—Processing, Reliability, Tribology
+and Wear,’’ in: G. Muller (Ed.), EUROMAT 99, vol. 12, DGM andWiley-VCH, 2000, pp. 23–28.
+[29] Z. Yuan, L. Zhang, Influence of ZnO + Fe
+2O3additives on the anatase-
+to-rutile transformation of the nanometer TiO 2powders, Nanostruct.
+Mater. 10 (1998) 1127–1133.[30] F.C. Gennari, D.M. Pasquevich, Enhancing effect of iron chlorides on
+the anatase–rutile transition in titanium dioxide, J. Am. Ceram. Soc.
+82 (1999) 1915–1921.
+[31] K. Okada, A. Hattori, T. Taniguchi, A. Nukui, R.N. Das, Effect of
+divalent cation additives on the gamma to alpha alumina phase tran-
+sition, J. Am. Ceram. Soc. 83 (2000) 928–932.
+[32] K. Okada, A. Hattori, Y . Kamesshima, A. Yasumori, R.N. Das, Effect
+of monovalent cation additives on the gamma to alpha alumina phasetransition, J. Am. Ceram. Soc. 83 (2000) 1233–1236.
+[33] C. Carry, J.M. Chaix, J.M. Missiaen, D. Bouvard, Rearrangement
+mechanisms during sintering: from classical liquid sintering to thedensification of nanostructured powders, in: R.M. German, G.L.
+Messing, R.G. Cornwall (Eds.), Sintering Science and Technologies,
+The Pennsylvania State University, State College, PA, USA, 2000,pp. 283–288.
+[34] P.L. Chen, I.W. Chen, Sintering of fine oxide powders: I. Microstruc-
+tural evolution, J. Am. Ceram. Soc. 79 (1996) 3129–3141.
+[35] P.L. Chen, I.W. Chen, Sintering of fine oxide powders: II. Sintering
+mechanisms, J. Am. Ceram. Soc. 80 (1997) 637–645.
+[36] P. Bowen, C. Carry, F. Herbst, C. Legros, Effect of Ti-doping on the
+sintering behaviour of transition alumina, Euro Ceramics VII, Key
+Eng. Mater. 206–213 (2002) 357–360.
+[37] P. Gruffel, C. Carry, Effect of grain size on yttrium grain boundary
+segregation in fine grained alumina, J. Eur. Ceram. Soc. 11 (1993)
+189–199.
+[38] C.D. Terwilliger, Y .M. Chiang, Size dependent solute segregation and
+total solubility in ultrafine polycrystals: Ca in TiO
+2,A c t aM e t a l l .
+Mater. 43 (1995) 319–328.
+[39] E. Sato, C. Carry, Yttria doping and sintering of sub-micron grained a
+alumina, J. Am. Ceram. Soc. 79 (1996) 2156–2160.
+[40] I.W. Chen, X.H. Wang, Sintering dense nanocrystalline ceramics with-
+out final-stage grain growth, Nature 404 (2000) 168–171.
+[41] V .V. Srdic, M. Winterer, H. Hahn, Sintering behavior of nanocrystal-
+line zirconia prepared by chemical vapor synthesis, J. Am. Ceram.Soc. 83 (4) (2000) 729–736.
+[42] V .V. Srdic, M. Winterer, H. Hahn, Sintering behavior of nanocrystal-
+line zirconia doped with alumina prepared by chemical vapor syn-thesis, J. Am. Ceram. Soc. 83 (8) (2000) 1853–1860.
+[43] C. Carry, C. Legros, Grain boundary segregation and precipitation
+map: application to doped alumina, Scr. Mater. (submitted for publi-cation).
+[44] J.R Groza, Nanosintering, Nanostruct. Mater. 12 (1999) 987–992.
+[45] C. Herrings, Effect of change scale on sintering phenomena, J. Appl.
+Phys. 21 (1950) 301–303.P . Bowen, C. Carry / Powder Technology 128 (2002) 248–255 255

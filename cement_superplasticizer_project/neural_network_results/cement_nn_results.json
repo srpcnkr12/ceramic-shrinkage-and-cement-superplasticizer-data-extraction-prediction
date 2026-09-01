@@ -1,0 +1,19 @@
+{
+  "target": "slump_flow",
+  "model_performance": {
+    "train_r2": NaN,
+    "val_r2": 0,
+    "train_mae": NaN,
+    "val_mae": NaN,
+    "final_loss": NaN
+  },
+  "recommendation": "ADVANCED_FINETUNING",
+  "feature_names": [
+    "molecular_weight",
+    "side_chain_length",
+    "dosage",
+    "water_cement_ratio",
+    "temperature"
+  ],
+  "data_samples": 53
+}

@@ -109,10 +109,13 @@ npm run ios        # sonra Xcode'da ▶ Run
 
 ## Besin veritabanı
 
-Hazır gelen besinler (değerler 100 g içindir):
-basmati pirinç (çiğ/pişmiş), %7 yağlı kıyma, yulaf, Sek kuark, Proteinocean ve HiQ Nutrition whey, tavuk göğsü (çiğ/pişmiş), Namet kuzu şiş, yumurta ve yumurta beyazı, zeytinyağı, tereyağı, brokoli, havuç, domates, yeşillikler, makarna (çiğ/pişmiş), domates sosu, domates ve biber salçası, turşu, yoğurt (tam / yarım yağlı), donmuş yaban mersini ve çilek.
+Hazır gelen besinler (değerler 100 g içindir; her ürünün değeri nereden aldığım ürün ekranında **Kaynak** olarak yazar):
 
-> Markalı ürünlerin değerleri yaklaşıktır. **Yemek > Besinler** sekmesinde ürüne dokunup ambalaj etiketindeki değerleri gir. Kendi porsiyonlarını da ekleyebilirsin, örneğin “1 ölçek = 32 g”.
+- **Etiketten:** Harras basmati (topluluk veritabanı), Migros yağsız süt, Ezine peyniri, Cumhuriyet fermente sucuk, Dardanel light ton (suda), Tat ketçap, Tat mayonez, Heinz hardal, Heinz sarımsaklı mayonez, Proteinocean / Bahs / Züber protein barlar
+- **Etiketi bulunamadı, tahmini:** Migros yağsız yoğurt, Harras süzme peynir (Pınar değerleri), Namet kuzu şiş, Sek kuark, Proteinocean ve HiQ whey
+- **Genel değerler:** tavuk göğsü, %7 kıyma, yulaf, yumurta, zeytinyağı, tereyağı, sebze-meyveler, makarna, salçalar, turşu, yoğurt
+
+> Tahmini olanları ve paketin farklıysa diğerlerini düzelt. **Yemek > Besinler** sekmesinde ürüne dokunup ambalaj etiketindeki değerleri gir. Kendi porsiyonlarını da ekleyebilirsin, örneğin “1 ölçek = 32 g”.
 
 Varsayılan besinler ve esneme rutini `www/js/foods.js` dosyasında, varsayılan ilaç listesi `www/js/app.js` içindeki `DEFAULTS` bölümünde.
 

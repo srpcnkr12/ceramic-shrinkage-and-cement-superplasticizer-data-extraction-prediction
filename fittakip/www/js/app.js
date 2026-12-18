@@ -77,7 +77,7 @@ const cardioName = k => (CARDIO.find(c => c.k === k) || { n: k }).n;
 const WATER_MAX = 10000;
 const STRETCHES = window.FT_STRETCHES || [];
 const CATS = window.FT_CATEGORIES || [];
-const CAT_COLOR = { 'Protein': '#b6f36a', 'Karbonhidrat': '#5fe3d0', 'Süt ürünü': '#e9f1ff', 'Takviye': '#c9a7ff', 'Sebze & meyve': '#7be07b', 'Yağ': '#ffb27a', 'Sos & diğer': '#ff8f8f' };
+const CAT_COLOR = { 'Protein': '#b6f36a', 'Karbonhidrat': '#5fe3d0', 'Süt ürünü': '#e9f1ff', 'Takviye': '#c9a7ff', 'Atıştırmalık': '#ffd166', 'Sebze & meyve': '#7be07b', 'Yağ': '#ffb27a', 'Sos & diğer': '#ff8f8f' };
 
 const DEFAULTS = () => ({
   v: 1,
@@ -533,7 +533,7 @@ function drawAddDetail() {
   openSheet(`${sheetHead(editing ? 'Kaydı düzenle' : f.name, editing ? null : 'af-back')}
     <div class="form">
       ${editing ? `<h3 style="font-size:20px;font-weight:800">${esc(f.name)}</h3>` : ''}
-      <p class="small muted">${f.brand ? `<span class="brand-tag" style="margin:0 6px 0 0">${esc(f.brand)}</span>` : ''}100 g: ${fmt(f.kcal)} kcal · P ${fmt(f.p, 1)} g · K ${fmt(f.c, 1)} g · Y ${fmt(f.f, 1)} g</p>
+      <p class="small muted">${f.brand ? `<span class="brand-tag" style="margin:0 6px 0 0">${esc(f.brand)}</span>` : ''}100 g: ${fmt(f.kcal)} kcal · P ${fmt(f.p, 1)} g · K ${fmt(f.c, 1)} g · Y ${fmt(f.f, 1)} g${f.src ? `<br><span style="color:var(--dim)">Kaynak: ${esc(f.src)}</span>` : ''}</p>
       <div class="chips">${MEALS.map(m => `<button class="chip ${AF.meal === m.k ? 'on' : ''}" data-act="af-meal2" data-meal="${m.k}">${m.n}</button>`).join('')}</div>
       <div class="row">
         <label class="f">Miktar<input class="inp big num" id="afQty" data-in="afqty" type="number" inputmode="decimal" min="0" step="any" value="${AF.qty}"></label>
@@ -600,6 +600,7 @@ function openFoodEditor(id, from) {
       <div class="row"><label class="f">Marka<input class="inp" name="brand" value="${esc(f.brand || '')}" placeholder="isteğe bağlı"></label>
         <label class="f">Kategori<select class="inp" name="cat">${CATS.map(c => `<option ${f.cat === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label></div>
       <p class="sec-label" style="margin:4px 0 0">100 g için besin değerleri</p>
+      ${f.src ? `<p class="small muted">Kaynak: ${esc(f.src)}</p>` : ''}
       <div class="grid3">
         <label class="f">Kalori<input class="inp" name="kcal" type="number" inputmode="decimal" step="any" value="${f.kcal}"></label>
         <label class="f">Protein g<input class="inp" name="p" type="number" inputmode="decimal" step="any" value="${f.p}"></label>
@@ -622,7 +623,11 @@ function saveFoodForm(form) {
   const units = $$('.unit-row', form).map(r => ({ n: r.querySelector('[data-u="n"]').value.trim(), g: num(r.querySelector('[data-u="g"]').value) })).filter(u => u.n && u.g > 0);
   const rec = { name, brand: String(fd.get('brand') || '').trim(), cat: fd.get('cat'), kcal: num(fd.get('kcal')), p: num(fd.get('p')), c: num(fd.get('c')), f: num(fd.get('f')), fib: num(fd.get('fib')), units };
   let food;
-  if (id) { food = S.foods.find(x => x.id === id); Object.assign(food, rec); }
+  if (id) {
+    food = S.foods.find(x => x.id === id);
+    const changed = ['kcal', 'p', 'c', 'f'].some(k => Number(food[k]) !== rec[k]);
+    Object.assign(food, rec); if (changed) food.src = 'Senin girdiğin değerler';
+  }
   else { food = { id: 'u-' + uid(), ...rec }; S.foods.push(food); }
   save();
   if (form.dataset.from === 'add') { pickFood(food.id); toast('Besin kaydedildi'); return; }

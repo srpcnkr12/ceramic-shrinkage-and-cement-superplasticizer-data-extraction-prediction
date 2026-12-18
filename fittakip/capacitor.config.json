@@ -1,0 +1,16 @@
+{
+  "appId": "app.fittakip.ios7px",
+  "appName": "FitTakip",
+  "webDir": "www",
+  "backgroundColor": "#060706",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#060706",
+    "scrollEnabled": true
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#b6f36a"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Kök depodaki *.png kuralını bu klasör için geri al (simgeler gerekli)
+!*.png

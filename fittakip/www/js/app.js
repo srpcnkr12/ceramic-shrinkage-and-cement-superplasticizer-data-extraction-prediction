@@ -49,7 +49,8 @@ const ICON = {
   next: '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
-  food: '<svg viewBox="0 0 24 24"><path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8a2 2 0 0 1-2 2M9 3v6"/><path d="M17 21V3c-2 1.5-3 4-3 7s1 4 3 4"/></svg>'
+  food: '<svg viewBox="0 0 24 24"><path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8a2 2 0 0 1-2 2M9 3v6"/><path d="M17 21V3c-2 1.5-3 4-3 7s1 4 3 4"/></svg>',
+  pill: '<svg viewBox="0 0 24 24"><path d="M10.5 20.5a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 7z"/><path d="M7.5 10.5l6 6"/></svg>'
 };
 
 /* ================= Platform (Capacitor / web) ================= */
@@ -90,8 +91,18 @@ const DEFAULTS = () => ({
     meals: { on: true, kahvalti: '12:30', ogle: '16:30', aksam: '21:30' },
     water: { on: true, start: '11:00', end: '23:00', every: 3 },
     weight: { on: false, time: '10:00' },
-    cardio: { on: false, time: '20:00' }
+    cardio: { on: false, time: '20:00' },
+    meds: { on: true }
   },
+  meds: [
+    { id: 'm-cigneme-sabah', name: 'Çiğneme tableti', kind: 'ilac', slot: 'ac', time: '11:30', note: 'Aç karnına, kahvaltıdan önce (sana söylendiği gibi).' },
+    { id: 'm-bagirsak-sabah', name: 'Bağırsak hapı', kind: 'ilac', slot: 'kahvalti', time: '12:30', note: 'Kahvaltıdan hemen sonra.' },
+    { id: 'm-d3k2', name: 'D3K2 damla', kind: 'vitamin', slot: 'ogle', time: '16:30', note: 'Yağ içeren ana öğünle: yağda çözünür, yağla daha iyi emilir. Mideyi yormaz.' },
+    { id: 'm-c', name: 'C vitamini', kind: 'vitamin', slot: 'ogle', time: '16:30', note: 'Asla aç karnına değil; yemeğin ortasında ya da hemen sonunda.' },
+    { id: 'm-bagirsak-aksam', name: 'Bağırsak hapı', kind: 'ilac', slot: 'aksam', time: '21:30', note: 'Akşam yemeğinden hemen sonra.' },
+    { id: 'm-mg', name: 'Magnezyum malat', kind: 'vitamin', slot: 'aksam', time: '21:30', note: 'Yemekle al; aç karnına ishal/kramp yapabilir. Gece tabletinden 2+ saat önce.' },
+    { id: 'm-cigneme-gece', name: 'Çiğneme tableti', kind: 'ilac', slot: 'yatma', time: '23:45', note: 'Yatmadan önce (sana söylendiği gibi).' }
+  ],
   foods: [], seeded: [], days: {}, weights: [], fired: {},
   signedAt: null, lastBuild: null, askedPerm: false
 });
@@ -137,7 +148,7 @@ function save(immediate) {
 }
 function commit() { save(); render(); }
 
-const emptyDay = () => ({ food: [], water: [], cardio: [], stretch: [] });
+const emptyDay = () => ({ food: [], water: [], cardio: [], stretch: [], meds: {} });
 const getDay = d => S.days[d] || emptyDay();
 const ensureDay = d => {
   S.days[d] = merge(emptyDay(), S.days[d] || {});
@@ -187,7 +198,7 @@ function streak() {
 
 /* ================= Arayüz durumu ================= */
 const UI = { date: today(), view: 'ozet', foodTab: 'log', foodQ: '', foodCat: 'Tümü', cType: 'yuruyus', wRange: 90, followToday: true };
-const TABS = ['ozet', 'yemek', 'su', 'kardiyo', 'esneme', 'kilo'];
+const TABS = ['ozet', 'yemek', 'su', 'kardiyo', 'esneme', 'ilac', 'kilo'];
 
 /* ================= Toast & dialog ================= */
 function toast(msg, type = '', action) {
@@ -319,12 +330,15 @@ function render() {
   $('#dateLabel').classList.toggle('today', UI.date === t);
   $('#dayNext').disabled = UI.date >= t;
   $('#datebar').style.visibility = UI.view === 'kilo' ? 'hidden' : '';
+  const mt = $('#tabs a[data-tab="ilac"]');
+  mt.querySelector('.badge')?.remove();
+  if (medsDue(medToday()).some(m => Date.now() - medAt(medToday(), m.time) > 3600000)) mt.insertAdjacentHTML('beforeend', '<span class="badge"></span>');
   $$('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === UI.view));
   const badge = $('#tabs a[data-tab="esneme"]');
   badge.querySelector('.badge')?.remove();
   if (dueStretch()) badge.insertAdjacentHTML('beforeend', '<span class="badge"></span>');
   const v = $('#view');
-  ({ ozet: renderHome, yemek: renderFood, su: renderWater, kardiyo: renderCardio, esneme: renderStretch, kilo: renderWeight }[UI.view] || renderHome)(v);
+  ({ ozet: renderHome, yemek: renderFood, su: renderWater, kardiyo: renderCardio, esneme: renderStretch, ilac: renderMeds, kilo: renderWeight }[UI.view] || renderHome)(v);
 }
 
 /* ---------- Özet ---------- */
@@ -335,6 +349,11 @@ function renderHome(v) {
   const alerts = limitAlerts(t);
   const due = UI.date === today() && dueStretch();
   if (due) alerts.unshift({ type: 'warn', msg: `${slotName(due)} esnemesi (${due}) bekliyor.`, btn: `<button class="btn sm primary" data-act="player">Başlat</button>` });
+  if (UI.date === today()) {
+    const late = medsDue(medToday()).filter(m => Date.now() - medAt(medToday(), m.time) > 3600000);
+    if (late.length) alerts.push({ type: 'warn', msg: `İşaretlenmemiş: ${late.map(m => `${m.time} ${m.name}`).join(', ')}`, btn: `<a class="btn sm" href="#ilac">Aç</a>` });
+  }
+  const mDate = UI.date === today() ? medToday() : UI.date, mDone = S.meds.filter(m => medTaken(mDate, m.id)).length, mNext = mDate === medToday() ? medNext(mDate) : null;
   const kp = t.p * 4, kc = t.c * 4, kf = t.f * 9, kt = kp + kc + kf;
   const share = x => kt ? Math.round(x / kt * 100) : 0;
   const sts = S.notif.stretch.times, doneN = sts.filter(tm => stretchDone(UI.date, tm)).length;
@@ -384,6 +403,9 @@ function renderHome(v) {
       <b class="num">${lw ? fmt(lw.kg, 1) : '–'}<small>kg</small></b>
       <span class="foot">${lw && prevW ? `${lw.kg - prevW.kg > 0 ? '+' : ''}${fmt(lw.kg - prevW.kg, 1)} kg önceki tartıma göre` : 'Tartımını ekle'}</span></a>
   </div>
+  <a class="card mini wide" href="#ilac"><div class="mini-top"><span class="mini-ico lime">${ICON.pill}</span>İlaç &amp; vitamin<span style="margin-left:auto" class="num">${mDone}/${S.meds.length}</span></div>
+    <div class="dots">${S.meds.map(m => `<i class="${medTaken(mDate, m.id) ? 'on' : ''}"></i>`).join('')}</div>
+    <span class="foot">${mDone === S.meds.length ? 'Bugünkü hepsi tamam' : mNext ? `Sıradaki ${mNext.time}: ${esc(mNext.name)}` : 'Zamanı gelenleri işaretle'}</span></a>
   <a class="card mini" href="#yemek" style="gap:12px"><div class="card-head" style="margin:0"><h2>Öğünler</h2><span class="sub">${getDay(UI.date).food.length} kayıt</span></div>
     ${mealK.map(m => `<div><div class="mbar-top"><span>${m.n}</span><span>${fmt(m.kcal)} kcal</span></div>
       <div class="track"><div class="fill" style="width:${m.kcal / maxMeal * 100}%;background:var(--lime)"></div></div></div>`).join('')}
@@ -743,10 +765,11 @@ function notifStatusHTML() {
   if (n.water.on) list.push(`Su: ${waterSlots().join(', ')}`);
   if (n.weight.on) list.push(`Kilo girişi: ${n.weight.time}`);
   if (n.cardio.on) list.push(`Kardiyo kontrolü: ${n.cardio.time}`);
+  if (n.meds && n.meds.on) list.push(`İlaç & vitamin: ${[...new Set(S.meds.map(m => m.time))].sort((a, b) => toMin(a) - toMin(b)).join(', ')}`);
   const perm = NATIVE ? (permState === 'granted' ? '' : `<div class="alert warn" style="margin-bottom:10px">${ICON.alert}<span>Bildirim izni yok.</span><button class="btn sm primary" data-act="perm">İzin ver</button></div>`)
     : (('Notification' in window) && Notification.permission !== 'granted' ? `<div class="alert warn" style="margin-bottom:10px">${ICON.alert}<span>Tarayıcıda bildirimler yalnızca uygulama açıkken çalışır.</span><button class="btn sm primary" data-act="perm">İzin ver</button></div>` : '');
   return `${perm}${list.length ? `<ul class="list">${list.map(x => `<li><span class="mini-ico lime">${ICON.bell}</span><div class="grow"><b>${esc(x)}</b></div></li>`).join('')}</ul>` : '<p class="muted">Tüm hatırlatıcılar kapalı.</p>'}
-    <p class="small muted" style="margin-top:10px">Öğün, su, kilo ve kardiyo bildirimleri yalnızca o gün kayıt girmediysen gelir.</p>`;
+    <p class="small muted" style="margin-top:10px">Öğün, su, ilaç, kilo ve kardiyo bildirimleri yalnızca o gün kayıt girmediysen gelir.</p>`;
 }
 
 /* Oynatıcı */
@@ -810,6 +833,97 @@ function finishRoutine() {
     <h3 class="p-name">Harika, bitti!</h3><p class="muted">${slotName(occ.time)} esnemesi (${occ.time}) ${dateLabel(occ.date).toLowerCase()} için işaretlendi.<br>Seri: ${streak()} gün</p>
     <button class="btn primary" data-act="sheet-close">Kapat</button></div>`;
   render();
+}
+
+/* ---------- İlaç & vitamin ---------- */
+const SLOTS = [
+  { k: 'ac', n: 'Uyanınca · aç karnına' }, { k: 'kahvalti', n: 'Kahvaltı sonrası' }, { k: 'ogle', n: 'Öğle yemeğiyle' },
+  { k: 'aksam', n: 'Akşam yemeği sonrası' }, { k: 'yatma', n: 'Yatmadan önce' }
+];
+const slotLabel = k => (SLOTS.find(s => s.k === k) || { n: k }).n;
+/* Gece 05:00'e kadar alınanlar bir önceki güne sayılır (geç yatma) */
+const medToday = () => new Date().getHours() < 5 ? addDays(today(), -1) : today();
+const medDate = () => UI.followToday ? medToday() : UI.date;
+const medAt = (date, time) => { const x = parseYmd(toMin(time) < 300 ? addDays(date, 1) : date); const [h, m] = time.split(':').map(Number); x.setHours(h, m, 0, 0); return x; };
+const medTaken = (date, id) => !!(getDay(date).meds || {})[id];
+const medGroups = () => SLOTS.map(s => ({ ...s, items: S.meds.filter(m => m.slot === s.k).sort((a, b) => toMin(a.time) - toMin(b.time)) })).filter(g => g.items.length);
+function medsDue(date) {
+  const now = new Date();
+  return S.meds.filter(m => !medTaken(date, m.id) && medAt(date, m.time) <= now).sort((a, b) => toMin(a.time) - toMin(b.time));
+}
+function medNext(date) {
+  const now = new Date();
+  return S.meds.filter(m => !medTaken(date, m.id) && medAt(date, m.time) > now).sort((a, b) => medAt(date, a.time) - medAt(date, b.time))[0];
+}
+function renderMeds(v) {
+  const date = medDate(), total = S.meds.length, done = S.meds.filter(m => medTaken(date, m.id)).length;
+  const isNow = date === medToday(), due = isNow ? medsDue(date) : [], nx = isNow ? medNext(date) : null;
+  v.innerHTML = `
+  <div class="page-title wide"><div><h1>İlaç &amp; vitamin</h1><p>${dateLabel(date)}${date !== UI.date ? ' (gece 05:00’e kadar önceki gün sayılır)' : ''}</p></div>
+    <button class="btn sm" data-act="meds-edit">Düzenle</button></div>
+  <section class="card med-hero wide">
+    <div class="ring sm">${ringSVG(total ? done / total : 0, 'var(--lime)', 18)}<div class="ring-center"><b class="num">${done}/${total}</b><span>alındı</span></div></div>
+    <div class="med-hero-txt">
+      ${done === total && total ? '<b class="lime">Bugünkü hepsi tamam</b><span>Harika gidiyorsun.</span>'
+        : due.length ? `<b class="warn">${due.length} tanesi zamanı geçti</b><span>${due.map(m => `${m.time} ${esc(m.name)}`).join(' · ')}</span>`
+        : nx ? `<b>Sıradaki: ${nx.time}</b><span>${esc(slotLabel(nx.slot))} · ${esc(nx.name)}</span>` : `<b>${total - done} kaldı</b><span>Aldıkça işaretle.</span>`}
+    </div>
+  </section>
+  ${medGroups().map(g => {
+    const allDone = g.items.every(m => medTaken(date, m.id));
+    return `<section class="card meal">
+      <div class="meal-head"><span class="slot-time num">${g.items[0].time}</span><h2>${esc(g.n)}</h2>
+        ${allDone ? `<span class="lime small" style="font-weight:800">Tamam</span>` : `<button class="btn sm" data-act="med-slot" data-slot="${g.k}">Hepsini aldım</button>`}</div>
+      <ul class="items">${g.items.map(m => { const t = (getDay(date).meds || {})[m.id]; return `<li class="item med ${t ? 'taken' : ''}" data-act="med-toggle" data-id="${esc(m.id)}">
+        <span class="mcheck">${t ? ICON.check : ''}</span>
+        <div class="item-main"><b>${esc(m.name)}<span class="tag ${m.kind === 'vitamin' ? 'neck' : ''}">${m.kind === 'vitamin' ? 'Vitamin' : 'İlaç'}</span></b>
+          <span class="mnote">${t ? `${hhmm(new Date(t))} alındı · ` : `${m.time} · `}${esc(m.note || '')}</span></div></li>`; }).join('')}</ul>
+    </section>`;
+  }).join('') || `<section class="card wide"><div class="empty">${ICON.pill}Listen boş. Düzenle'den ekle.</div></section>`}
+  <section class="card wide">
+    <div class="card-head"><h2>Hassas mide için düzen</h2></div>
+    <ul class="tips">
+      <li><b>Aç karnına vitamin yok.</b> Çiğneme tableti dışında her şey yemekle ya da yemekten hemen sonra.</li>
+      <li><b>D3K2 en yağlı öğünle.</b> Yağda çözünür; yağ içeren yemekle alınınca kandaki D3 belirgin şekilde daha yüksek çıkıyor. Öğle (pirinç-tavuk-zeytinyağı) ya da yumurta-tereyağlı kahvaltı uygun.</li>
+      <li><b>C vitamini yemeğin ortasında.</b> Askorbik asit aç midede yakabilir. Yakmaya devam ederse tamponlu form (kalsiyum ya da sodyum askorbat) seç veya dozu ikiye böl. Günde 1000 mg’ı aşma.</li>
+      <li><b>Magnezyum malat yemekle.</b> Aç karnına ishal ve kramp yapabiliyor. Akşam yemeği sonrası iyi bir yer.</li>
+      <li><b>Çiğneme tabletiyle arayı aç.</b> Tablet antiasitse (ör. Rennie, Gaviscon) magnezyum ve C vitaminini ondan yaklaşık 2 saat uzak tut. Bu düzende en yakın aralık 2 saatin üzerinde.</li>
+      <li><b>İlaç saatlerini değiştirmedim.</b> Çiğneme tableti ve bağırsak hapı, sana söylendiği gibi duruyor. Tabletin ne olduğunu eczacına teyit ettirmeni öneririm.</li>
+    </ul>
+    <p class="small muted" style="margin-top:12px">Saatler senin öğün saatlerine göre değişebilir: Düzenle’den her birinin saatini değiştir, bildirimler kendiliğinden güncellenir. Bu bilgiler genel öneridir; doktor/eczacı tavsiyesinin yerini tutmaz.</p>
+  </section>`;
+}
+function toggleMed(id, date) {
+  const d = ensureDay(date); d.meds = d.meds || {};
+  if (d.meds[id]) delete d.meds[id]; else { d.meds[id] = date === medToday() ? Date.now() : stampFor(date); beep(990, 0.1, 1); }
+  commit();
+  if (S.meds.length && S.meds.every(m => medTaken(date, m.id))) toast('Bugünkü tüm ilaç ve vitaminler tamam');
+}
+function openMedsList() {
+  openSheet(`${sheetHead('İlaç & vitamin listesi')}
+    <div style="display:grid;gap:4px">${medGroups().map(g => `<p class="sec-label">${esc(g.n)}</p>${g.items.map(m => `<button class="food-row" data-act="med-edit" data-id="${esc(m.id)}">
+      <span class="fi" style="background:var(--lime-soft);color:var(--lime)">${esc(m.time)}</span>
+      <span class="fm"><b>${esc(m.name)}</b><span>${m.kind === 'vitamin' ? 'Vitamin' : 'İlaç'}</span></span></button>`).join('')}`).join('')}
+    <button class="btn primary block" data-act="med-edit" style="margin-top:14px">${ICON.plus}Yeni ekle</button></div>`, { full: true });
+}
+function openMedEditor(id) {
+  const m = id ? S.meds.find(x => x.id === id) : { name: '', kind: 'vitamin', slot: 'ogle', time: '16:30', note: '' };
+  openSheet(`${sheetHead(id ? 'Düzenle' : 'Yeni ilaç / vitamin', 'meds-edit')}
+    <form class="form" id="medForm" data-id="${esc(id || '')}">
+      <label class="f">Ad<input class="inp" id="mdName" required value="${esc(m.name)}" placeholder="Örn. Omega-3"></label>
+      <div class="row"><label class="f">Tür<select class="inp" id="mdKind"><option value="vitamin" ${m.kind === 'vitamin' ? 'selected' : ''}>Vitamin / takviye</option><option value="ilac" ${m.kind === 'ilac' ? 'selected' : ''}>İlaç</option></select></label>
+        <label class="f">Saat<input class="inp" type="time" id="mdTime" value="${esc(m.time)}"></label></div>
+      <label class="f">Ne zaman<select class="inp" id="mdSlot">${SLOTS.map(s => `<option value="${s.k}" ${m.slot === s.k ? 'selected' : ''}>${esc(s.n)}</option>`).join('')}</select></label>
+      <label class="f">Not<input class="inp" id="mdNote" value="${esc(m.note || '')}" placeholder="Örn. yemekle, 1 tablet"></label>
+      <div class="row">${id ? `<button type="button" class="btn danger" data-act="med-del" style="flex:0 0 auto">Sil</button>` : ''}<button class="btn primary block">Kaydet</button></div>
+    </form>`, { full: true });
+}
+function saveMedForm(form) {
+  const id = form.dataset.id, name = $('#mdName').value.trim();
+  if (!name) { toast('Ad gerekli', 'bad'); return; }
+  const rec = { name, kind: $('#mdKind').value, time: $('#mdTime').value || '12:00', slot: $('#mdSlot').value, note: $('#mdNote').value.trim() };
+  if (id) Object.assign(S.meds.find(x => x.id === id), rec); else S.meds.push({ id: 'm-' + uid(), ...rec });
+  save(); render(); openMedsList(); toast('Kaydedildi');
 }
 
 /* ---------- Kilo ---------- */
@@ -922,6 +1036,7 @@ function openSettings(sec) {
         <label class="f">Aralık<select class="inp" id="nWi">${[1, 1.5, 2, 3, 4].map(h => `<option value="${h}" ${n.water.every === h ? 'selected' : ''}>${fmt(h, 1)} saat</option>`).join('')}</select></label></div>
       ${sw('nWeight', 'Kilo girilmediyse hatırlat', n.weight.on)}
       <label class="f">Kilo saati${tIn('nWt', n.weight.time)}</label>
+      ${sw('nMeds', 'İlaç & vitamin hatırlatıcısı (saatler İlaç sayfasında)', n.meds && n.meds.on)}
       ${sw('nCardio', 'Kardiyo girilmediyse hatırlat', n.cardio.on)}
       <label class="f">Kardiyo saati${tIn('nCt', n.cardio.time)}</label>
       <div class="row" style="flex-wrap:wrap"><button type="button" class="btn sm" data-act="perm">${ICON.bell}İzin ver</button><button type="button" class="btn sm" data-act="notif-test">Test bildirimi</button>
@@ -955,8 +1070,9 @@ function saveSettings() {
   n.water = { on: g('nWater').checked, start: g('nWs').value || '11:00', end: g('nWe').value || '23:00', every: num(g('nWi').value) || 3 };
   n.weight = { on: g('nWeight').checked, time: g('nWt').value || '10:00' };
   n.cardio = { on: g('nCardio').checked, time: g('nCt').value || '20:00' };
+  n.meds = { on: g('nMeds').checked };
   closeSheet(); commit(); toast('Ayarlar kaydedildi');
-  if (NATIVE && permState !== 'granted' && (n.stretch.on || n.meals.on || n.water.on)) requestPerm();
+  if (NATIVE && permState !== 'granted' && (n.stretch.on || n.meals.on || n.water.on || n.meds.on)) requestPerm();
 }
 
 /* ================= Bildirim planlayıcı ================= */
@@ -986,6 +1102,12 @@ function planDay(date) {
       out.push({ code: 30 + i, at: at(tm), title: 'Su içme vakti', body: have ? `Şu ana kadar ${L(have)} içtin; bu saatte hedefin ~${L(expected)}. Bir bardak iç ve logla.` : `Bugün henüz su loglamadın. Hedefin ${L(target)}; bir bardakla başla.`, route: 'su' });
     });
   }
+  if (n.meds && n.meds.on) SLOTS.forEach((sl, i) => {
+    const open = S.meds.filter(m => m.slot === sl.k && !medTaken(date, m.id));
+    if (!open.length) return;
+    const first = open.reduce((a, m) => toMin(m.time) < toMin(a.time) ? m : a);
+    out.push({ code: 60 + i, at: medAt(date, first.time), title: `${sl.n}: ${open.map(m => m.name).join(', ')}`, body: `${open.map(m => m.note ? `${m.name}: ${m.note}` : m.name).join(' ')} Aldıysan uygulamadan işaretle.`, route: 'ilac' });
+  });
   if (n.weight.on && !S.weights.some(w => w.date === date)) out.push({ code: 50, at: at(n.weight.time), title: 'Tartılma zamanı', body: 'Bugünkü kilonu girmedin. Aç karnına tartılıp ekle.', route: 'kilo' });
   if (n.cardio.on && !d.cardio.length) out.push({ code: 51, at: at(n.cardio.time), title: 'Kardiyo yaptın mı?', body: 'Bugün kardiyo kaydı yok. Yaptıysan dakika ve kaloriyi gir.', route: 'kardiyo' });
   const base = Number(date.replace(/-/g, '').slice(2)) * 100;
@@ -998,9 +1120,13 @@ async function rescheduleNative() {
   const now = Date.now() + 15000;
   let list = [];
   for (let i = 0; i < 5; i++) list.push(...planDay(addDays(today(), i)));
-  list = list.filter(x => x.at.getTime() > now).sort((a, b) => a.at - b.at).slice(0, 58);
-  // Uygulama 5 gün açılmazsa hatırlatıcılar biter: son gün bir "aç" bildirimi
-  const keep = parseYmd(addDays(today(), 5)); keep.setHours(13, 0, 0, 0);
+  list = list.filter(x => x.at.getTime() > now).sort((a, b) => a.at - b.at);
+  // iOS en fazla 64 bekleyen bildirim tutar: en yakın 58'i planla
+  const dropped = list[58];
+  list = list.slice(0, 58);
+  // Uygulama uzun süre açılmazsa hatırlatıcılar biter: o noktada bir "aç" bildirimi
+  let keep = parseYmd(addDays(today(), 5)); keep.setHours(13, 0, 0, 0);
+  if (dropped) keep = dropped.at;
   list.push({ id: 900001, at: keep, title: 'FitTakip seni özledi', body: 'Hatırlatıcıların devam etmesi için uygulamayı bir kez aç.', route: 'ozet' });
   const sw = signingWarnAt();
   if (sw && sw.getTime() > now) list.push({ id: 900002, at: sw, title: 'Uygulama imzası yarın doluyor', body: "Mac'te Terminal'de 'npm run ios' çalıştır ve Xcode'da Çalıştır'a bas. Verilerin silinmez.", route: 'ozet' });
@@ -1135,6 +1261,15 @@ const ACT = {
     S.weights = S.weights.filter(x => x.date !== date); commit();
     toast(`${dShort(date)} tartımı silindi`, '', { label: 'Geri al', fn: () => { S.weights.push(w); commit(); } });
   },
+  'med-toggle': b => toggleMed(b.dataset.id, medDate()),
+  'med-slot': b => { const date = medDate(), d = ensureDay(date); d.meds = d.meds || {}; S.meds.filter(m => m.slot === b.dataset.slot && !d.meds[m.id]).forEach(m => { d.meds[m.id] = date === medToday() ? Date.now() : stampFor(date); }); beep(990, 0.1, 1); commit(); if (S.meds.every(m => medTaken(date, m.id))) toast('Bugünkü tüm ilaç ve vitaminler tamam'); },
+  'meds-edit': () => openMedsList(),
+  'med-edit': b => openMedEditor(b.dataset.id),
+  'med-del': async () => {
+    const id = $('#medForm').dataset.id, m = S.meds.find(x => x.id === id);
+    if (!(await ask('Silinsin mi?', `${m.name} (${m.time}) listeden kaldırılacak.`, 'Sil', true))) return;
+    S.meds = S.meds.filter(x => x.id !== id); save(); render(); openMedsList();
+  },
   'perm': () => requestPerm(),
   'notif-test': () => testNotif(),
   'ics': () => { download('fittakip-hatirlatici.ics', makeICS(), 'text/calendar'); toast('Takvim dosyası indirildi; açıp takvimine ekle.'); },
@@ -1190,6 +1325,7 @@ document.addEventListener('submit', e => {
   const id = e.target.id;
   if (id === 'foodForm') saveFoodForm(e.target);
   else if (id === 'setForm') saveSettings();
+  else if (id === 'medForm') saveMedForm(e.target);
   else if (id === 'waterForm') { const v = $('#waterCustom').value; if (num(v) > 0) addWater(v); }
   else if (id === 'cardioForm') {
     const min = num($('#cMin').value), kcal = num($('#cKcal').value);

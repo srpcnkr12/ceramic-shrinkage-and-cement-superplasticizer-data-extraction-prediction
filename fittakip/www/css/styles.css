@@ -98,7 +98,7 @@ main {
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 46px; padding: 0 18px; border-radius: 14px; border: 1px solid var(--line);
-  background: var(--s2); font-weight: 700; font-size: 15px; white-space: nowrap;
+  background: var(--s2); font-weight: 700; font-size: 15px; white-space: nowrap; color: var(--ink); text-decoration: none;
 }
 .btn:hover { background: var(--s3); }
 .btn.primary { background: var(--lime); color: #071006; border-color: var(--lime); }
@@ -292,14 +292,14 @@ select.inp { background-image: linear-gradient(45deg, transparent 50%, var(--mut
 /* ---------- Alt menü ---------- */
 .tabs {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
-  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
   padding: 6px 6px calc(6px + var(--safe-b));
   background: rgba(10, 12, 10, .92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
   border-top: 1px solid var(--line);
 }
 .tabs a {
   display: grid; justify-items: center; gap: 3px; padding: 7px 0 5px; border-radius: 14px;
-  color: var(--dim); text-decoration: none; font-size: 11px; font-weight: 700; position: relative; transition: color .2s;
+  color: var(--dim); text-decoration: none; font-size: 10.5px; white-space: nowrap; font-weight: 700; position: relative; transition: color .2s;
 }
 .tabs a svg { width: 24px; height: 24px; transition: transform .2s; }
 .tabs a.on { color: var(--lime); }
@@ -307,7 +307,7 @@ select.inp { background-image: linear-gradient(45deg, transparent 50%, var(--mut
 .tabs a.on::before { content: ""; position: absolute; top: -7px; width: 26px; height: 3px; border-radius: 0 0 4px 4px; background: var(--lime); }
 .tabs a .badge { position: absolute; top: 4px; right: calc(50% - 18px); width: 8px; height: 8px; border-radius: 50%; background: var(--bad); box-shadow: 0 0 0 2px var(--bg); }
 @media (min-width: 760px) {
-  .tabs { left: 50%; right: auto; transform: translateX(-50%); width: 560px; bottom: 14px; border: 1px solid var(--line); border-radius: 22px; padding: 6px; }
+  .tabs { left: 50%; right: auto; transform: translateX(-50%); width: 640px; bottom: 14px; border: 1px solid var(--line); border-radius: 22px; padding: 6px; }
   .toasts { bottom: 100px; }
 }
 
@@ -406,6 +406,24 @@ select.inp { background-image: linear-gradient(45deg, transparent 50%, var(--mut
 .p-ctrl .main { width: 76px; height: 76px; background: var(--lime); color: #071006; border: 0; }
 .p-ctrl .main svg { fill: currentColor; stroke: none; width: 28px; height: 28px; }
 .p-next { font-size: 13px; color: var(--dim); font-weight: 700; }
+
+/* ---------- İlaç ---------- */
+.med-hero { display: flex; align-items: center; gap: 18px; }
+.ring.sm { width: 112px; max-width: 112px; margin: 0; flex: none; }
+.ring.sm .ring-center b { font-size: 26px; }
+.med-hero-txt { display: grid; gap: 4px; }
+.med-hero-txt b { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+.med-hero-txt span { color: var(--mute); font-size: 14px; font-weight: 600; }
+.slot-time { font-weight: 800; font-size: 13px; color: var(--lime); background: var(--lime-soft); border-radius: 9px; padding: 4px 8px; }
+.item.med { align-items: flex-start; }
+.item.med .item-main b { white-space: normal; }
+.mnote { white-space: normal; line-height: 1.4; margin-top: 2px; }
+.mcheck { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--dim); display: grid; place-items: center; flex: none; transition: background .2s, border-color .2s; }
+.mcheck svg { width: 17px; height: 17px; fill: none; stroke: #071006; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.item.med.taken .mcheck { background: var(--lime); border-color: var(--lime); }
+.item.med.taken .item-main b { color: var(--mute); text-decoration: line-through; text-decoration-color: var(--dim); }
+.tips { margin: 0; padding-left: 18px; display: grid; gap: 10px; font-size: 14px; color: var(--mute); }
+.tips b { color: var(--ink); }
 
 /* ---------- Kilo ---------- */
 .w-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) auto; gap: 10px; align-items: end; }

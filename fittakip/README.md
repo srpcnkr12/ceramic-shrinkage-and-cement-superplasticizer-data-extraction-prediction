@@ -1,6 +1,6 @@
 # FitTakip – iPhone uygulaması
 
-Kendi beslenme ve antrenman takibin için kişisel bir iPhone uygulaması. Siyah zemin üzerine açık yeşil tema, alt menüden 6 sayfa:
+Kendi beslenme ve antrenman takibin için kişisel bir iPhone uygulaması. Siyah zemin üzerine açık yeşil tema, alt menüden 7 sayfa:
 
 | Sayfa | Ne yapar |
 |---|---|
@@ -9,6 +9,7 @@ Kendi beslenme ve antrenman takibin için kişisel bir iPhone uygulaması. Siyah
 | **Su** | Hızlı ekleme butonları, günlük en fazla 10 L, hedef çizgili şişe, 7 günlük grafik |
 | **Kardiyo** | Tür + dakika + kalori girişi, kilona göre kalori tahmini, 7 günlük grafik |
 | **Esneme** | Boyun ağırlıklı tüm vücut rutini (18 hareket, ~14 dk), sayaçlı rehber, 12:00 ve 00:00 seansları, seri sayacı |
+| **İlaç** | Günlük ilaç ve vitamin listesi; zamanına göre gruplu, dokunarak tik at. Hassas mideye göre vitamin saatleri ve açıklamaları |
 | **Kilo** | Tartım girişi, değişim grafiği (30 gün / 3 ay / 1 yıl / tümü), artış-azalış tablosu, hedef kilo |
 
 **Gerçek iPhone bildirimleri** (uygulama kapalıyken de gelir):
@@ -16,6 +17,7 @@ Kendi beslenme ve antrenman takibin için kişisel bir iPhone uygulaması. Siyah
 - Esneme: 12:00 ve 00:00
 - Öğün kontrolü: kahvaltı 12:30, öğle 16:30, akşam 21:30. O öğünü logladıysan bildirim gelmez.
 - Su: 11:00 – 23:00 arası 3 saatte bir. Su hedefinin gerisindeysen gelir, yetiştiysen gelmez.
+- İlaç & vitamin: her saat dilimi için, işaretlemediysen gelir
 - Kilo ve kardiyo hatırlatıcıları (isteğe bağlı, varsayılan kapalı)
 - Uygulama imzasının bitmesine 1 gün kala hatırlatma (aşağıya bak)
 
@@ -93,6 +95,18 @@ npm run ios        # sonra Xcode'da ▶ Run
 - **Ayarlar > Yedekle** düğmesi bir JSON yedeği oluşturur. Yedeği **Dosyalar > iPhone'umda > FitTakip** altında bulursun.
 - **Yedeği geri yükle** ile bu dosyayı (ya da başka bir cihazdan aldığın yedeği) geri alabilirsin.
 
+## İlaç ve vitamin düzeni (varsayılan)
+
+| Saat | Ne zaman | Ne |
+|---|---|---|
+| 11:30 | Uyanınca, aç karnına | Çiğneme tableti |
+| 12:30 | Kahvaltı sonrası | Bağırsak hapı |
+| 16:30 | Öğle yemeğiyle | D3K2 damla, C vitamini |
+| 21:30 | Akşam yemeği sonrası | Bağırsak hapı, Magnezyum malat |
+| 23:45 | Yatmadan önce | Çiğneme tableti |
+
+İlaç saatleri sana söylendiği gibi duruyor. Vitaminler ise hassas mide için yemeklere dağıtıldı ve çiğneme tabletinden en az ~2 saat uzak tutuldu. Saatler varsayılan; **İlaç > Düzenle**'den kendi öğün saatlerine göre değiştir. Gece 05:00'e kadar işaretlenenler bir önceki güne sayılır. Bu bilgiler genel öneridir, doktor ya da eczacı tavsiyesinin yerini tutmaz.
+
 ## Besin veritabanı
 
 Hazır gelen besinler (değerler 100 g içindir):
@@ -100,7 +114,7 @@ basmati pirinç (çiğ/pişmiş), %7 yağlı kıyma, yulaf, Sek kuark, Proteinoc
 
 > Markalı ürünlerin değerleri yaklaşıktır. **Yemek > Besinler** sekmesinde ürüne dokunup ambalaj etiketindeki değerleri gir. Kendi porsiyonlarını da ekleyebilirsin, örneğin “1 ölçek = 32 g”.
 
-Varsayılan besinler `www/js/foods.js` dosyasında, esneme rutini de aynı dosyada.
+Varsayılan besinler ve esneme rutini `www/js/foods.js` dosyasında, varsayılan ilaç listesi `www/js/app.js` içindeki `DEFAULTS` bölümünde.
 
 ## Bilgisayarda tarayıcıda denemek
 
